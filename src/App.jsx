@@ -1,5 +1,6 @@
 import Navbar from "./components/sections/Navbar";
 import Home from "./components/pages/Home";
+import Footer from "./components/sections/Footer";
 import "./css/frontend-lite.min.css";
 import "./css/general.css";
 import "./css/navbar.css";
@@ -12,6 +13,7 @@ function App() {
 		<div>
 			<Navbar />
 			<Home />
+			<Footer />
 		</div>
 	);
 }
