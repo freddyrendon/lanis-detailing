@@ -1,0 +1,167 @@
+@import url("general.css");
+
+.elementor-element {
+	--widgets-spacing: 20px 20px;
+}
+.elementor *,
+.elementor :after,
+.elementor :before {
+	box-sizing: border-box;
+}
+.elementor-element,
+.elementor-lightbox {
+	--swiper-theme-color: #000;
+	--swiper-navigation-size: 44px;
+	--swiper-pagination-bullet-size: 6px;
+	--swiper-pagination-bullet-horizontal-gap: 6px;
+}
+
+.elementor-element,
+.elementor-lightbox {
+	--swiper-theme-color: #000;
+	--swiper-navigation-size: 44px;
+	--swiper-pagination-bullet-size: 6px;
+	--swiper-pagination-bullet-horizontal-gap: 6px;
+}
+.elementor-245 .elementor-element.elementor-element-3a4dbba {
+	--display: flex;
+	--flex-direction: row;
+	--container-widget-width: calc(
+		(1 - var(--container-widget-flex-grow)) * 100%
+	);
+	--container-widget-height: 100%;
+	--container-widget-flex-grow: 1;
+	--container-widget-align-self: stretch;
+	--justify-content: space-between;
+	--align-items: center;
+	--background-transition: 0.3s;
+	--padding-block-start: 20px;
+	--padding-block-end: 20px;
+	--padding-inline-start: 10px;
+	--padding-inline-end: 10px;
+}
+
+:is(.elementor-section-wrap, [data-elementor-id]) > .e-con {
+	--margin-inline-end: auto;
+	--margin-inline-start: auto;
+	max-width: min(100%, var(--width));
+}
+
+.e-con {
+	--container-max-width: 1140px;
+}
+
+.e-con {
+	--bc-margin-block-start: var(--margin-top);
+	--bc-margin-block-end: var(--margin-bottom);
+	--bc-margin-inline-start: var(--margin-left);
+	--bc-margin-inline-end: var(--margin-right);
+	--bc-padding-block-start: var(--padding-top);
+	--bc-padding-block-end: var(--padding-bottom);
+	--bc-padding-inline-start: var(--padding-left);
+	--bc-padding-inline-end: var(--padding-right);
+}
+
+.e-con-boxed.e-flex {
+	flex-direction: column;
+	flex-wrap: nowrap;
+	justify-content: normal;
+	align-items: normal;
+	align-content: normal;
+}
+
+.e-con.e-flex {
+	--flex-direction: column;
+	--flex-basis: auto;
+	--flex-grow: 0;
+	--flex-shrink: 1;
+	flex: var(--flex-grow) var(--flex-shrink) var(--flex-basis);
+}
+
+.e-con-boxed {
+	text-align: initial;
+	gap: initial;
+}
+
+.e-con,
+.e-con > .e-con-inner {
+	display: var(--display);
+}
+
+.e-con.e-flex > .e-con-inner {
+	flex-wrap: var(--flex-wrap);
+	justify-content: var(--justify-content);
+	align-items: var(--align-items);
+	align-content: var(--align-content);
+	flex-basis: auto;
+	flex-grow: 1;
+	flex-shrink: 1;
+	align-self: auto;
+}
+
+.e-con > .e-con-inner > .elementor-widget > .elementor-widget-container,
+.e-con > .elementor-widget > .elementor-widget-container {
+	height: 100%;
+}
+
+.elementor-element .elementor-widget-container {
+	transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s,
+		transform var(--e-transform-transition-duration, 0.4s);
+}
+
+.e-transform .elementor-widget-container {
+	transform: perspective(var(--e-transform-perspective, 0))
+		rotate(var(--e-transform-rotateZ, 0)) rotateX(var(--e-transform-rotateX, 0))
+		rotateY(var(--e-transform-rotateY, 0))
+		translate(var(--e-transform-translate, 0))
+		translateX(var(--e-transform-translateX, 0))
+		translateY(var(--e-transform-translateY, 0))
+		scaleX(
+			calc(
+				var(--e-transform-flipX, 1) *
+					var(--e-transform-scaleX, var(--e-transform-scale, 1))
+			)
+		)
+		scaleY(
+			calc(
+				var(--e-transform-flipY, 1) *
+					var(--e-transform-scaleY, var(--e-transform-scale, 1))
+			)
+		)
+		skewX(var(--e-transform-skewX, 0)) skewY(var(--e-transform-skewY, 0));
+	transform-origin: var(--e-transform-origin-y) var(--e-transform-origin-x);
+}
+
+.elementor
+	.elementor-element.elementor-widget-n-tabs
+	> .elementor-widget-container
+	> .e-n-tabs[data-touch-mode="false"]
+	> .e-n-tabs-heading
+	.e-n-tab-title[aria-selected="false"]:hover {
+	background-color: var(--n-tabs-title-background-color-hover);
+	background-image: none;
+}
+
+.elementor
+	.elementor-element.elementor-widget-n-tabs
+	> .elementor-widget-container
+	> .e-n-tabs
+	> .e-n-tabs-heading
+	.e-n-tab-title[aria-selected="true"],
+.elementor
+	.elementor-element.elementor-widget-n-tabs
+	> .elementor-widget-container
+	> .e-n-tabs[data-touch-mode="true"]
+	> .e-n-tabs-heading
+	.e-n-tab-title[aria-selected="false"]:hover {
+	background-color: var(--n-tabs-title-background-color-active);
+	background-image: none;
+}
+
+.elementor-element,
+.elementor-lightbox {
+	--swiper-theme-color: #000;
+	--swiper-navigation-size: 44px;
+	--swiper-pagination-bullet-size: 6px;
+	--swiper-pagination-bullet-horizontal-gap: 6px;
+}
