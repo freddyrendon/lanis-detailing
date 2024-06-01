@@ -1,3 +1,8 @@
+.elementor-element.e-flex.e-con-boxed.e-con.e-parent {
+	z-index: 1000;
+	/* Or any positive value you prefer */
+}
+
 .elementor-268 .elementor-element.elementor-element-24ff5d5 {
 	--display: flex;
 	--flex-direction: column;

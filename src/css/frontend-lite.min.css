@@ -611,7 +611,7 @@
 	gap: var(--gap);
 }
 .elementor-invisible {
-	visibility: hidden;
+	/* visibility: hidden; */
 }
 .elementor-align-center {
 	text-align: center;
