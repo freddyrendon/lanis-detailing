@@ -1,7 +1,7 @@
-import React from "react";
+import React, { useEffect } from "react";
 // import "/src/css/animate.css";
 // import "/src/css/elementor-post-268.css";
-// import "/src/css/frontend-lite.min.css";
+import "/src/css/frontend-lite.min.css";
 // import "/src/css/elementor-post-3.css";
 import "/src/css/topbar.css";
 

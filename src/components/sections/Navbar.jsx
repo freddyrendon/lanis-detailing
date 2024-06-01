@@ -2,6 +2,8 @@ import React from "react";
 import "/src/css/elementor-post-245.css";
 import "/src/css/frontend.css";
 import "/src/css/navbar.css";
+import "/src/css/ekit-widget-styles.css";
+import "/src/css/frontend-lite.min.css";
 
 const Navbar = () => {
 	return (

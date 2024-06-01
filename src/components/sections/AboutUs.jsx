@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useEffect } from "react";
 // import "/src/css/animate.css";
+import "/src/css/frontend-lite.min.css";
 
 const AboutUs = () => {
 	return (
