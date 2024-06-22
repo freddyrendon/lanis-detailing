@@ -11,7 +11,7 @@
 	--padding-inline-start: 0px;
 	--padding-inline-end: 0px;
 }
-.elementor-268
+/* .elementor-268
 	.elementor-element.elementor-element-24ff5d5:not(
 		.elementor-motion-effects-element-type-background
 	),
@@ -23,7 +23,8 @@
 	background-position: top center;
 	background-repeat: no-repeat;
 	background-size: cover;
-}
+} */
+
 .elementor-268 .elementor-element.elementor-element-24ff5d5,
 .elementor-268 .elementor-element.elementor-element-24ff5d5::before {
 	--border-transition: 0.3s;
@@ -546,28 +547,7 @@ body.rtl .elementor-268 .elementor-element.elementor-element-130ff57 {
 	letter-spacing: var(--e-global-typography-a5d7854-letter-spacing);
 	word-spacing: var(--e-global-typography-a5d7854-word-spacing);
 }
-.elementor-268 .elementor-element.elementor-element-396a090 {
-	--display: flex;
-	--background-transition: 0.3s;
-	--padding-block-start: 24px;
-	--padding-block-end: 24px;
-	--padding-inline-start: 24px;
-	--padding-inline-end: 24px;
-}
-.elementor-268
-	.elementor-element.elementor-element-396a090:not(
-		.elementor-motion-effects-element-type-background
-	),
-.elementor-268
-	.elementor-element.elementor-element-396a090
-	> .elementor-motion-effects-container
-	> .elementor-motion-effects-layer {
-	background-color: var(--e-global-color-secondary);
-}
-.elementor-268 .elementor-element.elementor-element-396a090,
-.elementor-268 .elementor-element.elementor-element-396a090::before {
-	--border-transition: 0.3s;
-}
+
 .elementor-268
 	.elementor-element.elementor-element-b2364a5
 	.elementor-image-box-wrapper {

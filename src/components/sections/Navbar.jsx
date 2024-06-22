@@ -1,9 +1,13 @@
 import React from "react";
-import "/src/css/elementor-post-245.css";
-import "/src/css/frontend.css";
 import "/src/css/navbar.css";
-import "/src/css/ekit-widget-styles.css";
-import "/src/css/frontend-lite.min.css";
+
+const handleMenu = () => {
+	const menuContainer = document.getElementById("ekit-megamenu-header");
+	const menuOverlay = document.querySelector(".elementskit-menu-overlay");
+
+	menuContainer.classList.toggle("active");
+	menuOverlay.classList.toggle("active");
+};
 
 const Navbar = () => {
 	return (
@@ -52,7 +56,8 @@ const Navbar = () => {
 									<button
 										className="elementskit-menu-hamburger elementskit-menu-toggler"
 										type="button"
-										aria-label="hamburger-icon">
+										aria-label="hamburger-icon"
+										onClick={handleMenu}>
 										<span className="elementskit-menu-hamburger-icon"></span>
 										<span className="elementskit-menu-hamburger-icon"></span>
 										<span className="elementskit-menu-hamburger-icon"></span>
@@ -87,7 +92,6 @@ const Navbar = () => {
 													href="#"
 													className="ekit-menu-nav-link ekit-menu-dropdown-toggle">
 													Service
-													<i className="fa-solid fa-chevron-down"></i>
 												</a>
 												<ul className="elementskit-dropdown elementskit-submenu-panel">
 													<li
@@ -114,7 +118,7 @@ const Navbar = () => {
 											<div className="elementskit-site-title">
 												<a
 													className="elementskit-nav-logo"
-													href="https://kit.nirmanavisual.com/kedas"
+													href="/"
 													target="_self"
 													rel="">
 													<img src="" title="" alt="" />
@@ -122,12 +126,16 @@ const Navbar = () => {
 											</div>
 											<button
 												className="elementskit-menu-close elementskit-menu-toggler"
-												type="button">
+												type="button"
+												onClick={handleMenu}>
 												X
 											</button>
 										</div>
 									</div>
-									<div className="elementskit-menu-overlay elementskit-menu-offcanvas-elements elementskit-menu-toggler ekit-nav-menu--overlay"></div>
+
+									<div
+										className="elementskit-menu-overlay elementskit-menu-offcanvas-elements elementskit-menu-toggler ekit-nav-menu--overlay"
+										onClick={handleMenu}></div>
 								</div>
 							</div>
 						</div>

@@ -1,9 +1,10 @@
-import React, { useEffect } from "react";
+import React from "react";
 import Topbar from "../sections/Topbar";
-import WeatherWidget from "../sections/WeatherWidget";
+
 import AboutUs from "../sections/AboutUs";
 import Services from "../sections/Services";
-// import "/src/css/elementor-post-268.css";
+import Pricing from "../sections/Pricing";
+import StandOut from "../sections/StandOut";
 
 const Home = () => {
 	return (
@@ -19,9 +20,10 @@ const Home = () => {
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
 				<Topbar />
-				<WeatherWidget />
 				<AboutUs />
 				<Services />
+				<Pricing />
+				<StandOut />
 			</div>
 		</div>
 	);

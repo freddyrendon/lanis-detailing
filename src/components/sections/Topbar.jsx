@@ -1,16 +1,20 @@
-import React, { useEffect } from "react";
-// import "/src/css/animate.css";
-// import "/src/css/elementor-post-268.css";
-import "/src/css/frontend-lite.min.css";
-// import "/src/css/elementor-post-3.css";
+import React from "react";
+import withIntersectionObserver from "/src/hooks/withIntersectionObserver";
+import WeatherWidget from "./WeatherWidget";
 import "/src/css/topbar.css";
 
 const Topbar = () => {
+	const topbarStyle = {
+		backgroundImage: 'url("/images/Hero-BG.png")',
+		backgroundPosition: "top center",
+		backgroundRepeat: "no-repeat",
+		backgroundSize: "cover",
+	};
 	return (
-		<div className="e-con-inner">
+		<div className="e-con-inner topbar" style={topbarStyle}>
 			<div
 				className="elementor-element elementor-element-f6853c3 e-flex e-con-boxed e-con e-child"
-				data-id="f6853c3"
+				data-id="f6853c3 "
 				data-element_type="container"
 				data-settings='{"content_width":"boxed"}'>
 				<div className="e-con-inner">
@@ -20,18 +24,19 @@ const Topbar = () => {
 						data-element_type="container"
 						data-settings='{"content_width":"full"}'>
 						<div
+							data-settings='{"animation":"fadeInLeft"}'
 							className="elementor-element elementor-element-ba15b96 elementor-widget elementor-widget-heading animated fadeInLeft"
 							data-id="ba15b96"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInLeft"}'
 							data-widget_type="heading.default">
 							<div className="elementor-widget-container"></div>
 						</div>
+
 						<div
+							data-settings='{"animation":"fadeInLeft"}'
 							className="elementor-element elementor-element-a9d19dd elementor-widget__width-initial elementor-widget elementor-widget-heading animated fadeInLeft"
 							data-id="a9d19dd"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInLeft"}'
 							data-widget_type="heading.default">
 							<div className="elementor-widget-container">
 								<img
@@ -60,10 +65,10 @@ const Topbar = () => {
 						data-settings='{"content_width":"boxed"}'>
 						<div className="e-con-inner">
 							<div
+								data-settings='{"animation":"fadeInRight"}'
 								className="elementor-element elementor-element-3d3df9c elementor-widget elementor-widget-text-editor animated fadeInRight"
 								data-id="3d3df9c"
 								data-element_type="widget"
-								data-settings='{"_animation":"fadeInRight"}'
 								data-widget_type="text-editor.default">
 								<div className="elementor-widget-container">
 									<p>
@@ -79,10 +84,10 @@ const Topbar = () => {
 								</div>
 							</div>
 							<div
+								data-settings='{"animation":"fadeInRight"}'
 								className="elementor-element elementor-element-f676bd7 elementor-mobile-align-center elementor-widget elementor-widget-button animated fadeInRight"
 								data-id="f676bd7"
 								data-element_type="widget"
-								data-settings='{"_animation":"fadeInRight"}'
 								data-widget_type="button.default">
 								<div className="elementor-widget-container">
 									<div className="elementor-button-wrapper">
@@ -100,8 +105,9 @@ const Topbar = () => {
 					</div>
 				</div>
 			</div>
+			<WeatherWidget />
 		</div>
 	);
 };
 
-export default Topbar;
+export default withIntersectionObserver(Topbar);

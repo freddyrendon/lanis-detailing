@@ -1,6 +1,5 @@
-import React, { useEffect } from "react";
-// import "/src/css/animate.css";
-import "/src/css/frontend-lite.min.css";
+import React from "react";
+import withIntersectionObserver from "/src/hooks/withIntersectionObserver";
 
 const AboutUs = () => {
 	return (
@@ -18,10 +17,10 @@ const AboutUs = () => {
 					data-settings='{"content_width":"boxed"}'>
 					<div className="e-con-inner">
 						<div
+							data-settings='{"animation":"fadeInDown"}'
 							className="elementor-element elementor-element-130ff57 elementor-absolute elementor-hidden-mobile elementor-widget elementor-widget-image animated fadeInDown"
 							data-id="130ff57"
 							data-element_type="widget"
-							data-settings='{"_position":"absolute","_animation":"fadeInDown"}'
 							data-widget_type="image.default">
 							<div className="elementor-widget-container">
 								<img
@@ -39,12 +38,13 @@ const AboutUs = () => {
 								/>
 							</div>
 						</div>
+
 						<div
 							className="elementor-element elementor-element-ddcddc6 elementor-widget elementor-widget-image animated fadeInLeft"
 							data-id="ddcddc6"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInLeft"}'
-							data-widget_type="image.default">
+							data-widget_type="image.default"
+							data-settings='{"animation":"fadeInLeft"}'>
 							<div className="elementor-widget-container">
 								<img
 									loading="lazy"
@@ -75,32 +75,34 @@ const AboutUs = () => {
 							className="elementor-element elementor-element-9b5d6e1 elementor-widget elementor-widget-heading animated fadeInRight"
 							data-id="9b5d6e1"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInRight"}'
-							data-widget_type="heading.default">
+							data-widget_type="heading.default"
+							data-settings='{"animation":"fadeInRight"}'>
 							<div className="elementor-widget-container">
 								<h2 className="elementor-heading-title elementor-size-default">
 									About us
 								</h2>
 							</div>
 						</div>
+
 						<div
 							className="elementor-element elementor-element-d843e39 elementor-widget__width-inherit elementor-widget elementor-widget-heading animated fadeInRight"
 							data-id="d843e39"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInRight"}'
-							data-widget_type="heading.default">
+							data-widget_type="heading.default"
+							data-settings='{"animation":"fadeInRight"}'>
 							<div className="elementor-widget-container">
 								<h2 className="elementor-heading-title elementor-size-default">
 									More than Just a Car Wash
 								</h2>
 							</div>
 						</div>
+
 						<div
 							className="elementor-element elementor-element-05655e8 elementor-widget elementor-widget-text-editor animated fadeInRight"
 							data-id="05655e8"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInRight"}'
-							data-widget_type="text-editor.default">
+							data-widget_type="text-editor.default"
+							data-settings='{"animation":"fadeInRight"}'>
 							<div className="elementor-widget-container">
 								<p>
 									At Lani's, we're not just in the business of auto detailing -
@@ -112,12 +114,13 @@ const AboutUs = () => {
 								</p>
 							</div>
 						</div>
+
 						<div
 							className="elementor-element elementor-element-274ff5f elementor-mobile-align-center elementor-widget elementor-widget-button animated fadeInUp"
 							data-id="274ff5f"
 							data-element_type="widget"
-							data-settings='{"_animation":"fadeInUp"}'
-							data-widget_type="button.default">
+							data-widget_type="button.default"
+							data-settings='{"animation":"fadeInUp"}'>
 							<div className="elementor-widget-container">
 								<div className="elementor-button-wrapper">
 									<a
@@ -137,4 +140,4 @@ const AboutUs = () => {
 	);
 };
 
-export default AboutUs;
+export default withIntersectionObserver(AboutUs);
