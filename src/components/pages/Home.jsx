@@ -21,13 +21,11 @@ const Home = () => {
 				data-element_type="container"
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
-				<Navbar />
 				<Topbar />
 				<AboutUs />
 				<Services />
 				<Pricing />
 				<StandOut />
-				<Footer />
 			</div>
 		</div>
 	);

@@ -16,9 +16,7 @@ const Contact = () => {
 				data-element_type="container"
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
-				<Navbar />
                 <ContactPage />
-				<Footer />
 			</div>
 		</div>
 	);

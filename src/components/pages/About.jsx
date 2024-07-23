@@ -15,11 +15,9 @@ const About = () => {
 				data-element_type="container"
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
-				<Navbar />
 				<div>
 					<h1>This is the About Page</h1>
 				</div>
-				<Footer />
 			</div>
 		</div>
 	);

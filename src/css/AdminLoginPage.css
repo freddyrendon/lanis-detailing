@@ -1,65 +1,129 @@
-.login-container {
-    width: 100%;
+/* Base styles */
+.admin-login-container {
+    background-color: black;
+    color: blue;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
-    background-color: black;
-    color: white;
+    align-items: center;
+    padding: 1rem;
+    /* Padding to prevent content from touching edges on small screens */
 }
 
-.login-title {
-    font-size: 2.5em;
-    margin-bottom: 20px;
-    color: white;
+.admin-login-header {
+    margin-bottom: 2rem;
+    /* Space between title and form */
 }
 
-.login-form {
+.admin-login-form-container {
+    background-color: #1a1a1a;
+    /* Slightly lighter black for form background */
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
     width: 100%;
     max-width: 400px;
-    background-color: #222;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    /* Maximum width for larger screens */
+    box-sizing: border-box;
+    /* Include padding in width calculation */
 }
 
-.login-field {
-    margin-bottom: 15px;
+.admin-login-form {
+    display: flex;
+    flex-direction: column;
+    /* Stack form fields vertically */
 }
 
-.login-field label {
+.admin-login-form label {
     display: block;
-    font-size: 1em;
-    margin-bottom: 5px;
+    margin-bottom: 1rem;
+    color: blue;
 }
 
-.login-field input {
+.admin-login-form input {
     width: 100%;
-    padding: 10px;
-    font-size: 1em;
+    padding: 0.75rem;
+    margin-top: 0.5rem;
     border: 1px solid #333;
+    /* Darker border for input fields */
     border-radius: 4px;
     background-color: #333;
+    /* Slightly lighter black for input background */
     color: white;
+    box-sizing: border-box;
+    /* Include padding in width calculation */
 }
 
-.login-error {
-    color: #ff4d4d;
-    margin-bottom: 15px;
-}
-
-.login-button {
-    width: 100%;
-    padding: 10px;
-    font-size: 1em;
-    background-color: #007bff;
+.admin-login-form button {
+    background-color: blue;
     color: white;
     border: none;
+    padding: 0.75rem 1.5rem;
     border-radius: 4px;
     cursor: pointer;
+    font-size: 1rem;
+    margin-top: 1rem;
+    display: block;
+    /* Ensures button takes full width */
+    width: 100%;
 }
 
-.login-button:hover {
-    background-color: #0056b3;
+.admin-login-form button:hover {
+    background-color: darkblue;
+    /* Darker blue on hover */
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+    .admin-login-form-container {
+        padding: 1.5rem;
+    }
+
+    .admin-login-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .admin-login-form label,
+    .admin-login-form input,
+    .admin-login-form button {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-login-form-container {
+        padding: 1rem;
+    }
+
+    .admin-login-header h1 {
+        font-size: 1.55rem;
+    }
+
+    .admin-login-form label,
+    .admin-login-form input,
+    .admin-login-form button {
+        font-size: 0.8rem;
+    }
+}
+
+/* Additional styles for Go Back button */
+.go-back-button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    /* Space between button and form */
+    display: block;
+    width: 100%;
+    /* Full width for smaller screens */
+}
+
+.go-back-button:hover {
+    background-color: darkblue;
+    /* Darker blue on hover */
 }

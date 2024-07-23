@@ -1,45 +1,56 @@
 import React, { useState } from 'react';
-import { useAuth } from '../auth/AuthContext';
-import '../../css/AdminLoginPage.css';
+import { useNavigate } from 'react-router-dom';
+import { useAuth } from '../auth/AuthContext'; // Import your authentication context
+import "../../css/AdminLoginPage.css";
 
 const AdminLoginPage = () => {
-    const { login } = useAuth();
     const [username, setUsername] = useState('');
     const [password, setPassword] = useState('');
-    const [error, setError] = useState('');
+    const navigate = useNavigate();
+    const { login } = useAuth(); // Assuming you have a login function in your auth context
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
-        if (login(username, password)) {
-            window.location.href = '/adminpage'; // Redirect to admin page on success
+    const handleSubmit = (event) => {
+        event.preventDefault();
+
+        if (username === 'REDACTED_USER' && password === 'REDACTED_PASS') {
+            login(); // Set authentication state to true
+            navigate('/adminpage'); // Redirect to admin page
         } else {
-            setError('Invalid username or password');
+            alert('Invalid credentials');
         }
+    };
+
+    const handleGoBack = () => {
+        navigate('/'); // Redirect to home page
     };
 
     return (
         <div className="admin-login-container">
-            <h1 className="admin-login-title">Admin Login</h1>
-            <form className="admin-login-form" onSubmit={handleSubmit}>
-                <label htmlFor="username">Username:</label>
-                <input
-                    type="text"
-                    id="username"
-                    value={username}
-                    onChange={(e) => setUsername(e.target.value)}
-                    required
-                />
-                <label htmlFor="password">Password:</label>
-                <input
-                    type="password"
-                    id="password"
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                    required
-                />
-                {error && <p className="error-message">{error}</p>}
-                <button type="submit">Login</button>
-            </form>
+            <div className="admin-login-header">
+                <h1>Admin Login</h1>
+            </div>
+            <div className="admin-login-form-container">
+                <form onSubmit={handleSubmit} className="admin-login-form">
+                    <label>
+                        Username:
+                        <input
+                            type="text"
+                            value={username}
+                            onChange={(e) => setUsername(e.target.value)}
+                        />
+                    </label>
+                    <label>
+                        Password:
+                        <input
+                            type="password"
+                            value={password}
+                            onChange={(e) => setPassword(e.target.value)}
+                        />
+                    </label>
+                    <button type="submit">Login</button>
+                </form>
+                <button className="go-back-button" onClick={handleGoBack}>Go Back</button>
+            </div>
         </div>
     );
 };

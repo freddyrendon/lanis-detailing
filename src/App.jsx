@@ -1,52 +1,9 @@
-// import React from "react";
-// import { BrowserRouter as Router, Route, withRouter } from "react-router-dom";
-
-// // Home
-// const Home = React.lazy(() => import("./components/pages/Home"));
-// const Services = React.lazy(() => import("./components/pages/Services"));
-
-// import "./css/animate.css";
-
-// const ScrollToTop = withRouter(({ children, location: { pathname } }) => {
-// 	useLayoutEffect(() => {
-// 		window.scrollTo(0, 0);
-// 	}, [pathname]);
-
-// 	return children || null;
-// });
-
-// function App() {
-// 	return (
-// 		<Router basename={"/"}>
-// 			<Suspense fallback={<div></div>}>
-// 				<ScrollToTop>
-// 					{/* Home */}
-// 					<Route exact path="/" component={Home} />
-
-// 					{/* Services */}
-// 					<Route exact path="/services" component={Services} />
-// 					{/* Cart */}
-// 					{/* <Route exact path="/cart" component={Cart} /> */}
-
-// 					{/* Checkout */}
-// 					{/* <Route exact path="/checkout" component={Checkout} /> */}
-
-// 					{/* Contact */}
-// 					{/* <Route exact path="/contact" component={Contact} /> */}
-// 				</ScrollToTop>
-// 			</Suspense>
-// 		</Router>
-// 	);
-// }
-
-// export default App;
-
 import React, { Suspense, useLayoutEffect } from "react";
 import {
-	BrowserRouter as Router,
-	Route,
-	Routes,
-	useLocation,
+  BrowserRouter as Router,
+  Route,
+  Routes,
+  useLocation,
 } from "react-router-dom";
 
 // Lazy loading components
@@ -55,53 +12,74 @@ const Services = React.lazy(() => import("./components/pages/Services"));
 
 import "./css/animate.css";
 import About from "./components/pages/About";
-import FAQ from "./components/pages/FAQ"
-import Contact from "./components/pages/Contact"
+import FAQ from "./components/pages/FAQ";
+import Contact from "./components/pages/Contact";
 import AdminLoginPage from "./components/pages/AdminLoginPage";
 import AdminPage from "./components/pages/AdminPage";
+import { AuthProvider } from "./components/auth/AuthContext";
+import ProtectedRoute from "./components/auth/ProtectedRoute";
+import Navbar from "./components/sections/Navbar";
+import Footer from "./components/sections/Footer";
 
 const ScrollToTop = ({ children }) => {
-	const { pathname } = useLocation();
+  const { pathname } = useLocation();
 
-	useLayoutEffect(() => {
-		window.scrollTo(0, 0);
-	}, [pathname]);
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
 
-	return children || null;
+  return children || null;
+};
+
+// Component to conditionally render Navbar and Footer
+const Layout = ({ children }) => {
+  const location = useLocation();
+  const hideHeaderFooter =
+    location.pathname === "/admin" || location.pathname === "/adminpage";
+
+  return (
+    <>
+      {!hideHeaderFooter && <Navbar />}
+      <main>{children}</main>
+      {!hideHeaderFooter && <Footer />}
+    </>
+  );
 };
 
 function App() {
-	//// navbar and footer on everypage
-	return (
-		<Router basename="/">
-			<Suspense fallback={<div>Loading...</div>}>
-				<ScrollToTop>
-					<Routes>
-						{/* Home */}
-						<Route path="/" element={<Home />} />
-						{/* Services */}
-						<Route path="/services" element={<Services />} />
-						{/* { About } */}
-						<Route path="/about" element={<About />} />
-						{/* { FAQ } */}
-						<Route path="/faq" element={<FAQ />} />
-						{/* { contact } */}
-						<Route path="/contact" element={<Contact />} />
-							{/* { admin } */}
-						<Route path="/admin" element={<AdminLoginPage />} />
-							{/* { adminpage } */}
-						<Route path="/adminpage" element={<AdminPage />} />
-						{/* Cart */}
-						{/* <Route path="/cart" element={<Cart />} /> */}
-						{/* Checkout */}
-						{/* <Route path="/checkout" element={<Checkout />} /> */}
-						{/* Contact */}
-						{/* <Route path="/contact" element={<Contact />} /> */}
-					</Routes>
-				</ScrollToTop>
-			</Suspense>
-		</Router>
-	);
+  return (
+    <Router basename="/">
+      <AuthProvider>
+        <Suspense fallback={<div>Loading...</div>}>
+          <ScrollToTop>
+            <Routes>
+              {/* Admin Login and Protected Admin Page */}
+              <Route path="/admin" element={<AdminLoginPage />} />
+              <Route
+                path="/adminpage"
+                element={<ProtectedRoute element={AdminPage} />}
+              />
+              {/* Other Routes */}
+              <Route
+                path="/*"
+                element={
+                  <Layout>
+                    <Routes>
+                      <Route path="/" element={<Home />} />
+                      <Route path="/services" element={<Services />} />
+                      <Route path="/about" element={<About />} />
+                      <Route path="/faq" element={<FAQ />} />
+                      <Route path="/contact" element={<Contact />} />
+                    </Routes>
+                  </Layout>
+                }
+              />
+            </Routes>
+          </ScrollToTop>
+        </Suspense>
+      </AuthProvider>
+    </Router>
+  );
 }
 
 export default App;
