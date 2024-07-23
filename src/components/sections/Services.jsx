@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import withIntersectionObserver from "/src/hooks/withIntersectionObserver";
 import "/src/css/services.css";
 import services from "../data/services.json";
@@ -99,13 +100,13 @@ const Services = () => {
 					data-widget_type="button.default">
 					<div className="elementor-widget-container">
 						<div className="elementor-button-wrapper">
-							<a
+							<Link
 								className="elementor-button elementor-button-link elementor-size-sm"
-								href="#">
+								to="/services">
 								<span className="elementor-button-content-wrapper">
 									<span className="elementor-button-text">More services</span>
 								</span>
-							</a>
+							</Link>
 						</div>
 					</div>
 				</div>

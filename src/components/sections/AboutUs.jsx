@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from 'react-router-dom';
 import withIntersectionObserver from "/src/hooks/withIntersectionObserver";
 
 const AboutUs = () => {
@@ -123,13 +124,13 @@ const AboutUs = () => {
 							data-settings='{"animation":"fadeInUp"}'>
 							<div className="elementor-widget-container">
 								<div className="elementor-button-wrapper">
-									<a
+									<Link
 										className="elementor-button elementor-button-link elementor-size-sm"
-										href="#">
+										to="/about">
 										<span className="elementor-button-content-wrapper">
 											<span className="elementor-button-text">Learn more</span>
 										</span>
-									</a>
+									</Link>
 								</div>
 							</div>
 						</div>

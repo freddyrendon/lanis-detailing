@@ -8,7 +8,7 @@ import {
 
 // Lazy loading components
 const Home = React.lazy(() => import("./components/pages/Home"));
-const Services = React.lazy(() => import("./components/pages/Services"));
+const Services = React.lazy(() => import("./components/pages/ServicesPage"));
 
 import "./css/animate.css";
 import About from "./components/pages/About";
@@ -21,7 +21,6 @@ import ProtectedRoute from "./components/auth/ProtectedRoute";
 import Navbar from "./components/sections/Navbar";
 import Footer from "./components/sections/Footer";
 import Cart from "./components/cart/Cart";
-import Products from "./components/cart/Products";
 import { CartProvider } from "./components/cart/CartContext";
 
 const ScrollToTop = ({ children }) => {
@@ -75,7 +74,6 @@ function App() {
                         <Route path="/faq" element={<FAQ />} />
                         <Route path="/contact" element={<Contact />} />
                         <Route path="/cart" element={<Cart />} />
-                        <Route path="/products" element={<Products />} />
                       </Routes>
                     </Layout>
                   }

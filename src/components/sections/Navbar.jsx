@@ -15,7 +15,18 @@ const handleMenu = () => {
 
 // Navbar component
 const Navbar = () => {
-  const { isCartModalActive, toggleCartModal, cartItems, removeItemFromCart } = useCart(); // Use context
+  const { cartItems, isCartModalActive, toggleCartModal } = useCart();
+  const [isMenuActive, setMenuActive] = useState(false);
+
+  // Toggle cart modal visibility
+  const handleCartClick = () => {
+    toggleCartModal();
+  };
+
+  // Toggle menu visibility
+  const handleMenuToggle = () => {
+    setMenuActive(!isMenuActive);
+  };
 
   return (
     <div className="ekit-template-content-markup ekit-template-content-header ekit-template-content-theme-support">
@@ -64,14 +75,14 @@ const Navbar = () => {
                     className="elementskit-menu-hamburger elementskit-menu-toggler"
                     type="button"
                     aria-label="hamburger-icon"
-                    onClick={handleMenu}>
+                    onClick={handleMenuToggle}>
                     <span className="elementskit-menu-hamburger-icon"></span>
                     <span className="elementskit-menu-hamburger-icon"></span>
                     <span className="elementskit-menu-hamburger-icon"></span>
                   </button>
                   <div
                     id="ekit-megamenu-header"
-                    className="elementskit-menu-container elementskit-menu-offcanvas-elements elementskit-navbar-nav-default ekit-nav-menu-one-page-no ekit-nav-dropdown-hover">
+                    className={`elementskit-menu-container elementskit-menu-offcanvas-elements elementskit-navbar-nav-default ekit-nav-menu-one-page-no ekit-nav-dropdown-hover ${isMenuActive ? 'active' : ''}`}>
                     <ul
                       id="menu-header"
                       className="elementskit-navbar-nav elementskit-menu-po-center submenu-click-on-icon">
@@ -116,15 +127,15 @@ const Navbar = () => {
                       <button
                         className="elementskit-menu-close elementskit-menu-toggler"
                         type="button"
-                        onClick={handleMenu}>
+                        onClick={handleMenuToggle}>
                         X
                       </button>
                     </div>
                   </div>
 
                   <div
-                    className="elementskit-menu-overlay elementskit-menu-offcanvas-elements elementskit-menu-toggler ekit-nav-menu--overlay"
-                    onClick={handleMenu}></div>
+                    className={`elementskit-menu-overlay elementskit-menu-offcanvas-elements elementskit-menu-toggler ekit-nav-menu--overlay ${isMenuActive ? 'active' : ''}`}
+                    onClick={handleMenuToggle}></div>
                 </div>
               </div>
             </div>
@@ -135,9 +146,10 @@ const Navbar = () => {
               data-widget_type="button.default">
               <div className="elementor-widget-container">
                 <div className="elementor-button-wrapper">
-                  <span
+                  <button
                     className="elementor-button elementor-button-link elementor-size-sm cart-icon"
-                    onClick={toggleCartModal}>
+                    onClick={handleCartClick}>
+                    <span className="cart-count">{cartItems.length}</span>
                     {/* SVG Code */}
                     <svg
                       width="24px"
@@ -153,19 +165,14 @@ const Navbar = () => {
                         strokeLinejoin="round"
                       />
                     </svg>
-                  </span>
+                  </button>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-      <Cart 
-        isCartModalActive={isCartModalActive} 
-        toggleCartModal={toggleCartModal} 
-        cartItems={cartItems}  // Pass cartItems from context
-        removeItemFromCart={removeItemFromCart}  // Pass removeItemFromCart from context
-      />
+      <Cart isCartModalActive={isCartModalActive} toggleCartModal={toggleCartModal} />
     </div>
   );
 };

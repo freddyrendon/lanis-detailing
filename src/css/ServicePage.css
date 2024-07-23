@@ -1,31 +1,31 @@
-.products-container {
+.Services-container {
     padding: 20px;
 }
 
-.products-list {
+.Services-list {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
 }
 
-.product-card {
+.Service-card {
     border: 1px solid #ccc;
     padding: 10px;
     border-radius: 5px;
     width: 200px;
 }
 
-.product-card h2 {
+.Service-card h2 {
     font-size: 18px;
     margin: 0;
 }
 
-.product-card p {
+.Service-card p {
     font-size: 16px;
     margin: 5px 0;
 }
 
-.product-card button {
+.Service-card button {
     background-color: #007bff;
     color: white;
     border: none;
@@ -34,6 +34,6 @@
     border-radius: 3px;
 }
 
-.product-card button:hover {
+.Service-card button:hover {
     background-color: #0056b3;
 }

@@ -1,4 +1,4 @@
-import React, { createContext, useState, useContext } from 'react';
+import React, { createContext, useState, useContext } from "react";
 
 // Create a Context for the cart
 const CartContext = createContext();
@@ -13,15 +13,24 @@ export const CartProvider = ({ children }) => {
   };
 
   const removeItemFromCart = (itemToRemove) => {
-    setCartItems((prevItems) => prevItems.filter(item => item.id !== itemToRemove.id));
+    setCartItems((prevItems) =>
+      prevItems.filter((item) => item.id !== itemToRemove.id)
+    );
   };
 
   const toggleCartModal = () => {
-    setCartModalActive(prev => !prev);
+    setCartModalActive((prev) => !prev);
   };
 
   return (
-    <CartContext.Provider value={{ cartItems, addItemToCart, removeItemFromCart, isCartModalActive, toggleCartModal }}>
+    <CartContext.Provider
+      value={{
+        cartItems,
+        addItemToCart,
+        removeItemFromCart,
+        isCartModalActive,
+        toggleCartModal,
+      }}>
       {children}
     </CartContext.Provider>
   );
