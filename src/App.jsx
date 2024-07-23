@@ -54,6 +54,9 @@ const Home = React.lazy(() => import("./components/pages/Home"));
 const Services = React.lazy(() => import("./components/pages/Services"));
 
 import "./css/animate.css";
+import About from "./components/pages/About";
+import FAQ from "./components/pages/FAQ"
+import Contact from "./components/pages/Contact"
 
 const ScrollToTop = ({ children }) => {
 	const { pathname } = useLocation();
@@ -76,6 +79,12 @@ function App() {
 						<Route path="/" element={<Home />} />
 						{/* Services */}
 						<Route path="/services" element={<Services />} />
+						{/* { About } */}
+						<Route path="/about" element={<About />} />
+						{/* { FAQ } */}
+						<Route path="/faq" element={<FAQ />} />
+						{/* { contact } */}
+						<Route path="/contact" element={<Contact />} />
 						{/* Cart */}
 						{/* <Route path="/cart" element={<Cart />} /> */}
 						{/* Checkout */}
