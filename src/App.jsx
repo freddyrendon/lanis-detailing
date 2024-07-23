@@ -57,6 +57,8 @@ import "./css/animate.css";
 import About from "./components/pages/About";
 import FAQ from "./components/pages/FAQ"
 import Contact from "./components/pages/Contact"
+import AdminLoginPage from "./components/pages/AdminLoginPage";
+import AdminPage from "./components/pages/AdminPage";
 
 const ScrollToTop = ({ children }) => {
 	const { pathname } = useLocation();
@@ -85,6 +87,10 @@ function App() {
 						<Route path="/faq" element={<FAQ />} />
 						{/* { contact } */}
 						<Route path="/contact" element={<Contact />} />
+							{/* { admin } */}
+						<Route path="/admin" element={<AdminLoginPage />} />
+							{/* { adminpage } */}
+						<Route path="/adminpage" element={<AdminPage />} />
 						{/* Cart */}
 						{/* <Route path="/cart" element={<Cart />} /> */}
 						{/* Checkout */}
