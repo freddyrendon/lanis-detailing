@@ -1,5 +1,7 @@
-import React, { useState } from "react";
+import React, { useState, useContext } from "react";
 import { Link } from "react-router-dom";
+import Cart from "../cart/Cart";
+import { useCart } from "../cart/CartContext";  // Import CartContext
 import "/src/css/navbar.css";
 
 // Function to handle menu toggling
@@ -13,12 +15,7 @@ const handleMenu = () => {
 
 // Navbar component
 const Navbar = () => {
-  const [isCartModalActive, setCartModalActive] = useState(false);
-
-  // Toggle cart modal visibility
-  const toggleCartModal = () => {
-    setCartModalActive(!isCartModalActive);
-  };
+  const { isCartModalActive, toggleCartModal, cartItems, removeItemFromCart } = useCart(); // Use context
 
   return (
     <div className="ekit-template-content-markup ekit-template-content-header ekit-template-content-theme-support">
@@ -163,41 +160,13 @@ const Navbar = () => {
           </div>
         </div>
       </div>
-      <CartModal isActive={isCartModalActive} toggleModal={toggleCartModal} />
+      <Cart 
+        isCartModalActive={isCartModalActive} 
+        toggleCartModal={toggleCartModal} 
+        cartItems={cartItems}  // Pass cartItems from context
+        removeItemFromCart={removeItemFromCart}  // Pass removeItemFromCart from context
+      />
     </div>
-  );
-};
-
-// CartModal component
-const CartModal = ({ isActive, toggleModal }) => {
-  return (
-    <>
-      <div
-        className={`cart-overlay ${isActive ? "active" : ""}`}
-        onClick={toggleModal}></div>
-      <div className={`cart-modal ${isActive ? "active" : ""}`}>
-        <div className="cart-modal-header">
-          <span>Cart</span>
-          <span className="cart-modal-close" onClick={toggleModal}>
-            X
-          </span>
-        </div>
-        <div className="cart-modal-body">
-          <div className="cart-item">
-            <p>Item 1</p>
-            <p>$10.00</p>
-          </div>
-          <div className="cart-item">
-            <p>Item 2</p>
-            <p>$20.00</p>
-          </div>
-          <div className="cart-total">
-            <p>Total: $30.00</p>
-          </div>
-          <button className="checkout-button">Proceed to Checkout</button>
-        </div>
-      </div>
-    </>
   );
 };
 

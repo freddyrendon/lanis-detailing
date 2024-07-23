@@ -20,6 +20,9 @@ import { AuthProvider } from "./components/auth/AuthContext";
 import ProtectedRoute from "./components/auth/ProtectedRoute";
 import Navbar from "./components/sections/Navbar";
 import Footer from "./components/sections/Footer";
+import Cart from "./components/cart/Cart";
+import Products from "./components/cart/Products";
+import { CartProvider } from "./components/cart/CartContext";
 
 const ScrollToTop = ({ children }) => {
   const { pathname } = useLocation();
@@ -49,35 +52,39 @@ const Layout = ({ children }) => {
 function App() {
   return (
     <Router basename="/">
-      <AuthProvider>
-        <Suspense fallback={<div>Loading...</div>}>
-          <ScrollToTop>
-            <Routes>
-              {/* Admin Login and Protected Admin Page */}
-              <Route path="/admin" element={<AdminLoginPage />} />
-              <Route
-                path="/adminpage"
-                element={<ProtectedRoute element={AdminPage} />}
-              />
-              {/* Other Routes */}
-              <Route
-                path="/*"
-                element={
-                  <Layout>
-                    <Routes>
-                      <Route path="/" element={<Home />} />
-                      <Route path="/services" element={<Services />} />
-                      <Route path="/about" element={<About />} />
-                      <Route path="/faq" element={<FAQ />} />
-                      <Route path="/contact" element={<Contact />} />
-                    </Routes>
-                  </Layout>
-                }
-              />
-            </Routes>
-          </ScrollToTop>
-        </Suspense>
-      </AuthProvider>
+      <CartProvider>
+        <AuthProvider>
+          <Suspense fallback={<div>Loading...</div>}>
+            <ScrollToTop>
+              <Routes>
+                {/* Admin Login and Protected Admin Page */}
+                <Route path="/admin" element={<AdminLoginPage />} />
+                <Route
+                  path="/adminpage"
+                  element={<ProtectedRoute element={AdminPage} />}
+                />
+                {/* Other Routes */}
+                <Route
+                  path="/*"
+                  element={
+                    <Layout>
+                      <Routes>
+                        <Route path="/" element={<Home />} />
+                        <Route path="/services" element={<Services />} />
+                        <Route path="/about" element={<About />} />
+                        <Route path="/faq" element={<FAQ />} />
+                        <Route path="/contact" element={<Contact />} />
+                        <Route path="/cart" element={<Cart />} />
+                        <Route path="/products" element={<Products />} />
+                      </Routes>
+                    </Layout>
+                  }
+                />
+              </Routes>
+            </ScrollToTop>
+          </Suspense>
+        </AuthProvider>
+      </CartProvider>
     </Router>
   );
 }

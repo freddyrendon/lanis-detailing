@@ -1,0 +1,90 @@
+/* Cart Modal */
+.cart-modal {
+    position: fixed;
+    top: 0;
+    right: -50%;
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.3);
+    transition: right 0.3s ease;
+    z-index: 1001;
+}
+
+.cart-modal.active {
+    right: 0;
+}
+
+.cart-modal-close {
+    cursor: pointer;
+    font-size: 20px;
+    color: black;
+    background-color: #007bff;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    border-radius: 3px;
+    padding: 8px;
+    margin-left: 12px;
+    margin-right: 12px;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart-modal-close:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+.cart-title {
+    color: black !important;
+    font-size: 24px;
+    /* Adjust the font size as needed */
+    font-weight: bold;
+    /* Optionally make the title bold */
+    margin: 20px;
+    /* Add margin if needed */
+}
+
+.cart-empty {
+    color: black; 
+}
+
+.cart-item {
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.cart-total {
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.checkout-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+}
+
+.checkout-button:hover {
+    background-color: #45a049;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .cart-modal {
+        width: 100%;
+        right: -100%;
+    }
+
+    .cart-modal.active {
+        right: 0;
+    }
+}

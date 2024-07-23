@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../auth/AuthContext'; // Import your authentication context
 import "../../css/AdminLoginPage.css";
+import { Helmet } from "react-helmet";
 
 const AdminLoginPage = () => {
     const [username, setUsername] = useState('');
@@ -26,6 +27,10 @@ const AdminLoginPage = () => {
 
     return (
         <div className="admin-login-container">
+            <Helmet>
+                <title>Admin Login | Lani's Auto Detailing</title>
+                <meta name="description" content="Admin login page for Lani Auto Detailing. Please enter your credentials to access the admin area." />
+            </Helmet>
             <div className="admin-login-header">
                 <h1>Admin Login</h1>
             </div>
