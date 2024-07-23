@@ -1,0 +1,42 @@
+[
+	{
+		"dataSettings": "{\"animation\":\"fadeInRight\",\"animation_delay\":1000}",
+		"outerClass": "81d47b7",
+		"animationName": "fadeInRight delay-1s",
+		"innerClass": "1d68d3d",
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Foam Car Wash",
+		"text": "Pamper your car with a lavish foam wash, leaving it gleaming and shielded.",
+		"linkClass": "a1043e7"
+	},
+	{
+		"dataSettings": "{\"animation\":\"zoomIn\"}",
+		"outerClass": "396a090",
+		"animationName": "zoomIn",
+		"innerClass": "b2364a5",
+		"icon": "/images/Our-Service-Icon.png",
+		"title": "Interior Detailing",
+		"text": "Treat yourself and your car to a luxurious interior detailing session.",
+		"linkClass": "124b333"
+	},
+	{
+		"dataSettings": "{\"animation\":\"zoomIn\"}",
+		"outerClass": "d7459ce",
+		"animationName": "zoomIn",
+		"innerClass": "4ffde51",
+		"icon": "/images/Our-Service-Icon2.png",
+		"title": "Body Scratch Remover",
+		"text": "Bid farewell to scratches and imperfections with our scratch removal service.",
+		"linkClass": "797ff9c"
+	},
+	{
+		"dataSettings": "{\"animation\":\"fadeInLeft\",\"animation_delay\":1000}",
+		"outerClass": "4ee7bef",
+		"animationName": "fadeInLeft delay-1s",
+		"innerClass": "elementor-element elementor-element-b392e50 elementor-position-top elementor-widget elementor-widget-image-box",
+		"icon": "/images/Our-Service-Icon4.png",
+		"title": "Car Engine Wash",
+		"text": "Ensure your engine's health with our comprehensive engine wash solution.",
+		"linkClass": "797ff9c"
+	}
+]

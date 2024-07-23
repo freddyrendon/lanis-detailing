@@ -9,7 +9,6 @@ function App() {
 		<div>
 			<Navbar />
 			<Home />
-			<StandOut />
 			<Footer />
 		</div>
 	);

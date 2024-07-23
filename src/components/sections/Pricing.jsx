@@ -107,6 +107,7 @@ const Pricing = () => {
 						</div>
 					</div>
 				</div>
+
 				<div
 					className="elementor-element elementor-element-e49de23 e-con-full e-flex e-con e-child animated fadeInLeft"
 					data-id="e49de23"
@@ -154,6 +155,7 @@ const Pricing = () => {
 							</p>
 						</div>
 					</div>
+
 					<div
 						className="elementor-element elementor-element-fb8a338 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list"
 						data-id="fb8a338"
@@ -252,6 +254,7 @@ const Pricing = () => {
 						</div>
 					</div>
 				</div>
+
 				<div
 					className="elementor-element elementor-element-34e40bf e-con-full e-flex e-con e-child"
 					data-id="34e40bf"

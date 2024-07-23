@@ -23,6 +23,7 @@ const Home = () => {
 				<AboutUs />
 				<Services />
 				<Pricing />
+
 				<StandOut />
 			</div>
 		</div>

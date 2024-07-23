@@ -1,5 +1,6 @@
 import React from "react";
 import withIntersectionObserver from "/src/hooks/withIntersectionObserver";
+import standout from "../data/standout.json";
 
 const StandOut = () => {
 	return (
@@ -10,12 +11,6 @@ const StandOut = () => {
 			data-settings='{"background_background":"classic","content_width":"boxed"}'
 			data-core-v316-plus="true">
 			<div className="e-con-inner">
-				{/* <div
-					className="elementor-element elementor-element-9b1c46d elementor-widget elementor-widget-heading animated fadeInDown"
-					data-id="9b1c46d"
-					data-element_type="widget"
-					data-settings='{"animation":"fadeInDown"}'
-					data-widget_type="heading.default"></div> */}
 				<div
 					className="elementor-element elementor-element-94b12dc elementor-widget elementor-widget-heading animated fadeInUp"
 					data-id="94b12dc"
@@ -40,124 +35,44 @@ const StandOut = () => {
 						</h2>
 					</div>
 				</div>
+
 				<div
 					className="elementor-element elementor-element-a0c869e e-flex e-con-boxed e-con e-child"
 					data-id="a0c869e"
 					data-element_type="container"
 					data-settings='{"content_width":"boxed"}'>
 					<div className="e-con-inner">
-						<div
-							data-settings='{"animation":"zoomIn"}'
-							className="elementor-element elementor-element-206b988 elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-position-top elementor-widget elementor-widget-image-box animated zoomIn"
-							data-id="206b988"
-							data-element_type="widget"
-							data-widget_type="image-box.default">
-							<div className="elementor-widget-container">
-								<div className="elementor-image-box-wrapper">
-									<figure className="elementor-image-box-img">
-										<img
-											loading="lazy"
-											decoding="async"
-											width="72"
-											height="72"
-											src="/images/mechanic.png"
-											className="attachment-full size-full wp-image-134"
-											alt=""
-										/>
-									</figure>
-									<div className="elementor-image-box-content">
-										<h3 className="elementor-image-box-title">Professional</h3>
-										<p className="elementor-image-box-description">
-											Approach with mindfulness
-										</p>
+						{standout.map((item, i) => (
+							<div
+								data-settings='{"animation":"zoomIn"}'
+								className={`elementor-element elementor-element-${item.outerClass} elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-position-top elementor-widget elementor-widget-image-box animated zoomIn`}
+								data-element_type="widget"
+								data-widget_type="image-box.default">
+								<div className="elementor-widget-container">
+									<div className="elementor-image-box-wrapper">
+										<figure className="elementor-image-box-img">
+											<img
+												loading="lazy"
+												decoding="async"
+												width="72"
+												height="72"
+												src={item.icon}
+												className="attachment-full size-full wp-image-134"
+												alt=""
+											/>
+										</figure>
+										<div className="elementor-image-box-content">
+											<h3 className="elementor-image-box-title">
+												{item.title}
+											</h3>
+											<p className="elementor-image-box-description">
+												{item.text}
+											</p>
+										</div>
 									</div>
 								</div>
 							</div>
-						</div>
-						<div
-							className="elementor-element elementor-element-2f40a15 elementor-widget__width-initial elementor-position-top elementor-widget elementor-widget-image-box animated zoomIn"
-							data-id="2f40a15"
-							data-element_type="widget"
-							data-settings='{"animation":"zoomIn"}'
-							data-widget_type="image-box.default">
-							<div className="elementor-widget-container">
-								<div className="elementor-image-box-wrapper">
-									<figure className="elementor-image-box-img">
-										<img
-											loading="lazy"
-											decoding="async"
-											width="72"
-											height="72"
-											src="/images/car-shampoo.png"
-											className="attachment-full size-full wp-image-132"
-											alt=""
-										/>
-									</figure>
-									<div className="elementor-image-box-content">
-										<h3 className="elementor-image-box-title">Eco-friendly</h3>
-										<p className="elementor-image-box-description">
-											Gentle on the environment products
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div
-							className="elementor-element elementor-element-49c5c88 elementor-widget__width-initial elementor-position-top elementor-widget elementor-widget-image-box animated zoomIn"
-							data-id="49c5c88"
-							data-element_type="widget"
-							data-settings='{"animation":"zoomIn"}'
-							data-widget_type="image-box.default">
-							<div className="elementor-widget-container">
-								<div className="elementor-image-box-wrapper">
-									<figure className="elementor-image-box-img">
-										<img
-											loading="lazy"
-											decoding="async"
-											width="72"
-											height="72"
-											src="/images/glass-coating.png"
-											className="attachment-full size-full wp-image-133"
-											alt=""
-										/>
-									</figure>
-									<div className="elementor-image-box-content">
-										<h3 className="elementor-image-box-title">Quality</h3>
-										<p className="elementor-image-box-description">
-											Standards guaranteeing satisfaction
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
-						<div
-							className="elementor-element elementor-element-a38be58 elementor-widget__width-initial elementor-position-top elementor-widget elementor-widget-image-box animated zoomIn"
-							data-id="a38be58"
-							data-element_type="widget"
-							data-settings='{"animation":"zoomIn"}'
-							data-widget_type="image-box.default">
-							<div className="elementor-widget-container">
-								<div className="elementor-image-box-wrapper">
-									<figure className="elementor-image-box-img">
-										<img
-											loading="lazy"
-											decoding="async"
-											width="72"
-											height="72"
-											src="/images/pressure-washer.png"
-											className="attachment-full size-full wp-image-135"
-											alt=""
-										/>
-									</figure>
-									<div className="elementor-image-box-content">
-										<h3 className="elementor-image-box-title">Efficiency</h3>
-										<p className="elementor-image-box-description">
-											Quick, timely services
-										</p>
-									</div>
-								</div>
-							</div>
-						</div>
+						))}
 					</div>
 				</div>
 				<div

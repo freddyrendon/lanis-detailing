@@ -1,0 +1,26 @@
+[
+	{
+		"outerClass": "206b988",
+		"icon": "/images/mechanic.png",
+		"title": "Professional",
+		"text": "Approach with mindfulness"
+	},
+	{
+		"outerClass": "2f40a15",
+		"icon": "/images/car-shampoo.png",
+		"title": "Eco-friendly",
+		"text": "Gentle on the environment products"
+	},
+	{
+		"outerClass": "49c5c88",
+		"icon": "/images/glass-coating.png",
+		"title": "Quality",
+		"text": "Standards guaranteeing satisfaction"
+	},
+	{
+		"outerClass": "a38be58",
+		"icon": "/images/pressure-washer.png",
+		"title": "Efficiency",
+		"text": "Quick, timely services"
+	}
+]
