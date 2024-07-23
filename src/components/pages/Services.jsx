@@ -1,4 +1,6 @@
 import React from "react";
+import Navbar from "../sections/Navbar"
+import Footer from "../sections/Footer"
 
 const Services = () => {
 	return (
@@ -14,7 +16,9 @@ const Services = () => {
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
 				<Navbar />
-
+				<div>
+					<h1>This is the Service Page</h1>
+				</div>
 				<Footer />
 			</div>
 		</div>

@@ -66,6 +66,7 @@ const ScrollToTop = ({ children }) => {
 };
 
 function App() {
+	//// navbar and footer on everypage
 	return (
 		<Router basename="/">
 			<Suspense fallback={<div>Loading...</div>}>
