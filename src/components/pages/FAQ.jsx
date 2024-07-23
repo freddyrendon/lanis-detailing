@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "../sections/Navbar"
 import Footer from "../sections/Footer"
+import FAQPage from "../sections/FAQ";
 
 const FAQ = () => {
 	return (
@@ -16,9 +17,7 @@ const FAQ = () => {
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
 				<Navbar />
-				<div>
-					<h1>This is the FAQ Page</h1>
-				</div>
+                <FAQPage/>
 				<Footer />
 			</div>
 		</div>
