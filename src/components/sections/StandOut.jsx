@@ -44,6 +44,7 @@ const StandOut = () => {
 					<div className="e-con-inner">
 						{standout.map((item, i) => (
 							<div
+								key={i}
 								data-settings='{"animation":"zoomIn"}'
 								className={`elementor-element elementor-element-${item.outerClass} elementor-widget__width-initial elementor-widget-mobile__width-initial elementor-position-top elementor-widget elementor-widget-image-box animated zoomIn`}
 								data-element_type="widget"
