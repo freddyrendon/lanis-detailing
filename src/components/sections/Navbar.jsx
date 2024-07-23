@@ -15,7 +15,7 @@ const handleMenu = () => {
 
 // Navbar component
 const Navbar = () => {
-  const { cartItems, isCartModalActive, toggleCartModal } = useCart();
+  const { cartItems, isCartModalActive, toggleCartModal, removeItemFromCart } = useCart();
   const [isMenuActive, setMenuActive] = useState(false);
 
   // Toggle cart modal visibility
@@ -171,8 +171,13 @@ const Navbar = () => {
             </div>
           </div>
         </div>
+        <Cart
+          isCartModalActive={isCartModalActive}
+          toggleCartModal={toggleCartModal}
+          cartItems={cartItems}
+          removeItemFromCart={removeItemFromCart}
+        />
       </div>
-      <Cart isCartModalActive={isCartModalActive} toggleCartModal={toggleCartModal} />
     </div>
   );
 };

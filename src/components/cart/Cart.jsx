@@ -1,14 +1,13 @@
 import React from "react";
 import "../../css/Cart.css";
 
+
 const Cart = ({
   isCartModalActive,
   toggleCartModal,
-  cartItems = [],
+  cartItems = [], // Default value here
   removeItemFromCart,
 }) => {
-  React.useEffect(() => {}, [isCartModalActive, cartItems]);
-
   const calculateTotal = () => {
     return cartItems.reduce((total, item) => total + item.price, 0).toFixed(2);
   };

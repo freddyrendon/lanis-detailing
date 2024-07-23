@@ -1,39 +1,63 @@
-.Services-container {
-    padding: 20px;
+/* ServicePage.css */
+
+body {
+    background-color: black;
+    color: #3498db;
+    /* Blue lettering */
+    font-family: Arial, sans-serif;
 }
 
-.Services-list {
+.services-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.services-list {
     display: flex;
     flex-wrap: wrap;
     gap: 20px;
+    justify-content: center;
 }
 
-.Service-card {
-    border: 1px solid #ccc;
-    padding: 10px;
-    border-radius: 5px;
-    width: 200px;
+.service-card {
+    background-color: #1c1c1c;
+    /* Dark grey for contrast */
+    border: 1px solid #3498db;
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.Service-card h2 {
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.service-card h2 {
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #ffffff;
     font-size: 18px;
-    margin: 0;
+    margin-bottom: 15px;
 }
 
-.Service-card p {
-    font-size: 16px;
-    margin: 5px 0;
-}
-
-.Service-card button {
-    background-color: #007bff;
-    color: white;
+.service-card button {
+    background-color: #3498db;
+    color: #ffffff;
     border: none;
-    padding: 10px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 4px;
     cursor: pointer;
-    border-radius: 3px;
+    transition: background-color 0.2s;
 }
 
-.Service-card button:hover {
-    background-color: #0056b3;
+.service-card button:hover {
+    background-color: #2980b9;
 }
