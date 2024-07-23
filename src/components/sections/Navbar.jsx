@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "/src/css/navbar.css";
 
 const handleMenu = () => {
@@ -84,16 +85,20 @@ const Navbar = () => {
 													About
 												</a>
 											</li>
+
+											{/* {" "} */}
 											<li
 												id="menu-item-596"
 												className="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-596 nav-item elementskit-dropdown-has relative_position elementskit-dropdown-menu-default_width elementskit-mobile-builder-content"
 												data-vertical-menu="750px">
-												<a
-													href="#"
-													className="ekit-menu-nav-link ekit-menu-dropdown-toggle">
-													Service
-												</a>
-												<ul className="elementskit-dropdown elementskit-submenu-panel">
+												<Link to={"/services/"}>
+													<a
+														href="#"
+														className="ekit-menu-nav-link ekit-menu-dropdown-toggle">
+														Services
+													</a>
+												</Link>
+												{/* <ul className="elementskit-dropdown elementskit-submenu-panel">
 													<li
 														id="menu-item-262"
 														className="menu-item menu-item-type-custom menu-item-object-custom menu-item-262 nav-item elementskit-mobile-builder-content"
@@ -111,7 +116,7 @@ const Navbar = () => {
 															Service Details
 														</a>
 													</li>
-												</ul>
+												</ul> */}
 											</li>
 										</ul>
 										<div className="elementskit-nav-identity-panel">

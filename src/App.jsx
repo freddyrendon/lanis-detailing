@@ -1,16 +1,90 @@
-import Navbar from "./components/sections/Navbar";
-import Home from "./components/pages/Home";
-import Footer from "./components/sections/Footer";
+// import React from "react";
+// import { BrowserRouter as Router, Route, withRouter } from "react-router-dom";
+
+// // Home
+// const Home = React.lazy(() => import("./components/pages/Home"));
+// const Services = React.lazy(() => import("./components/pages/Services"));
+
+// import "./css/animate.css";
+
+// const ScrollToTop = withRouter(({ children, location: { pathname } }) => {
+// 	useLayoutEffect(() => {
+// 		window.scrollTo(0, 0);
+// 	}, [pathname]);
+
+// 	return children || null;
+// });
+
+// function App() {
+// 	return (
+// 		<Router basename={"/"}>
+// 			<Suspense fallback={<div></div>}>
+// 				<ScrollToTop>
+// 					{/* Home */}
+// 					<Route exact path="/" component={Home} />
+
+// 					{/* Services */}
+// 					<Route exact path="/services" component={Services} />
+// 					{/* Cart */}
+// 					{/* <Route exact path="/cart" component={Cart} /> */}
+
+// 					{/* Checkout */}
+// 					{/* <Route exact path="/checkout" component={Checkout} /> */}
+
+// 					{/* Contact */}
+// 					{/* <Route exact path="/contact" component={Contact} /> */}
+// 				</ScrollToTop>
+// 			</Suspense>
+// 		</Router>
+// 	);
+// }
+
+// export default App;
+
+import React, { Suspense, useLayoutEffect } from "react";
+import {
+	BrowserRouter as Router,
+	Route,
+	Routes,
+	useLocation,
+} from "react-router-dom";
+
+// Lazy loading components
+const Home = React.lazy(() => import("./components/pages/Home"));
+const Services = React.lazy(() => import("./components/pages/Services"));
 
 import "./css/animate.css";
 
+const ScrollToTop = ({ children }) => {
+	const { pathname } = useLocation();
+
+	useLayoutEffect(() => {
+		window.scrollTo(0, 0);
+	}, [pathname]);
+
+	return children || null;
+};
+
 function App() {
 	return (
-		<div>
-			<Navbar />
-			<Home />
-			<Footer />
-		</div>
+		<Router basename="/">
+			<Suspense fallback={<div>Loading...</div>}>
+				<ScrollToTop>
+					<Routes>
+						{/* Home */}
+						<Route path="/" element={<Home />} />
+						{/* Services */}
+						<Route path="/services" element={<Services />} />
+						{/* Cart */}
+						{/* <Route path="/cart" element={<Cart />} /> */}
+						{/* Checkout */}
+						{/* <Route path="/checkout" element={<Checkout />} /> */}
+						{/* Contact */}
+						{/* <Route path="/contact" element={<Contact />} /> */}
+					</Routes>
+				</ScrollToTop>
+			</Suspense>
+		</Router>
 	);
 }
 

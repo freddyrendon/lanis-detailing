@@ -5,6 +5,8 @@ import AboutUs from "../sections/AboutUs";
 import Services from "../sections/Services";
 import Pricing from "../sections/Pricing";
 import StandOut from "../sections/StandOut";
+import Navbar from "../sections/Navbar";
+import Footer from "../sections/Footer";
 
 const Home = () => {
 	return (
@@ -19,12 +21,13 @@ const Home = () => {
 				data-element_type="container"
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
+				<Navbar />
 				<Topbar />
 				<AboutUs />
 				<Services />
 				<Pricing />
-
 				<StandOut />
+				<Footer />
 			</div>
 		</div>
 	);
