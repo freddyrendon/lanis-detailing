@@ -259,9 +259,11 @@ const Navbar = () => {
                         id="menu-item-254"
                         className="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-254 nav-item elementskit-mobile-builder-content active"
                         data-vertical-menu="750px">
-                        <a href="#" className="ekit-menu-nav-link active">
-                          Home
-                        </a>
+							<Link to={"/"}>
+                        		<a href="#" className="ekit-menu-nav-link active">
+                          			Home
+                        		</a>
+							</Link>
                       </li>
                       <li
                         id="menu-item-255"
