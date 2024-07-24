@@ -7,7 +7,7 @@ const ContactPage = () => {
       <h1 className="page-title">Contact Us</h1>
       <div className="container">
         <div className="left-container">
-          <h1>Get in Touch</h1>
+          <h1>Get In Touch</h1>
           <p>Contact during business hours to schedule at</p>
           <div className="contact-info">
             <div className="phone">
