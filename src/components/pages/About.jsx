@@ -28,10 +28,10 @@ const About = () => {
                 <meta name="description" content="Learn more about Lani Auto Detailing, our mission, and our team." />
             </Helmet>
             <div className="about-container">
+                <h2 className="about-title">About Us</h2>
                 {sections.map((section, index) => (
                     <div className={`about-section ${index % 2 !== 0 ? 'reverse' : ''}`} key={index}>
                         <div className="about-text">
-                            {index === 0 && <h2>About Us</h2>}
                             <p>{section.text}</p>
                         </div>
                         <div className="about-image">
