@@ -1,31 +1,23 @@
-import React, { useState, useContext } from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import Cart from "../cart/Cart";
-import { useCart } from "../cart/CartContext";  // Import CartContext
+import { useCart } from "../cart/CartContext"; 
 import "/src/css/navbar.css";
 
-// Function to handle menu toggling
-const handleMenu = () => {
-  const menuContainer = document.getElementById("ekit-megamenu-header");
-  const menuOverlay = document.querySelector(".elementskit-menu-overlay");
-
-  menuContainer.classList.toggle("active");
-  menuOverlay.classList.toggle("active");
-};
-
-// Navbar component
 const Navbar = () => {
   const { cartItems, isCartModalActive, toggleCartModal, removeItemFromCart } = useCart();
   const [isMenuActive, setMenuActive] = useState(false);
 
-  // Toggle cart modal visibility
   const handleCartClick = () => {
     toggleCartModal();
   };
 
-  // Toggle menu visibility
   const handleMenuToggle = () => {
     setMenuActive(!isMenuActive);
+  };
+
+  const handleLinkClick = () => {
+    setMenuActive(false);
   };
 
   return (
@@ -87,29 +79,29 @@ const Navbar = () => {
                       id="menu-header"
                       className="elementskit-navbar-nav elementskit-menu-po-center submenu-click-on-icon">
                       <li id="menu-item-254" className="menu-item ...">
-                        <Link to={"/"} className="ekit-menu-nav-link active">
+                        <Link to={"/"} className="ekit-menu-nav-link active" onClick={handleLinkClick}>
                           Home
                         </Link>
                       </li>
                       <li id="menu-item-255" className="menu-item ...">
-                        <Link to={"/about/"} className="ekit-menu-nav-link">
+                        <Link to={"/about/"} className="ekit-menu-nav-link" onClick={handleLinkClick}>
                           About
                         </Link>
                       </li>
                       <li id="menu-item-596" className="menu-item ...">
                         <Link
                           to={"/services/"}
-                          className="ekit-menu-nav-link ekit-menu-dropdown-toggle">
+                          className="ekit-menu-nav-link ekit-menu-dropdown-toggle" onClick={handleLinkClick}>
                           Services
                         </Link>
                       </li>
                       <li id="menu-item-597" className="menu-item ...">
-                        <Link to={"/faq/"} className="ekit-menu-nav-link">
+                        <Link to={"/faq/"} className="ekit-menu-nav-link" onClick={handleLinkClick}>
                           FAQ
                         </Link>
                       </li>
                       <li id="menu-item-598" className="menu-item ...">
-                        <Link to={"/contact/"} className="ekit-menu-nav-link">
+                        <Link to={"/contact/"} className="ekit-menu-nav-link" onClick={handleLinkClick}>
                           Contact
                         </Link>
                       </li>
@@ -150,7 +142,6 @@ const Navbar = () => {
                     className="elementor-button elementor-button-link elementor-size-sm cart-icon"
                     onClick={handleCartClick}>
                     <span className="cart-count">{cartItems.length}</span>
-                    {/* SVG Code */}
                     <svg
                       width="24px"
                       height="24px"
