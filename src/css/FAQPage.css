@@ -1,79 +1,234 @@
 .faq-container {
-    width: 100%;
-    min-height: 100vh;
-    padding: 20px;
-    background-color: black; /* Black background */
-    color: white; /* Default text color */
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+	width: 100%;
+	/* min-height: 100vh; */
+	/* padding: 20px; */
+	/* background-color: black; */
+	/* color: white; */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
 }
 
 .faq-title {
-    font-size: 2.5em; /* Large title size for emphasis */
-    margin-bottom: 20px;
-    color: white; /* White color for the title */
+	font-size: 1.5em; /* Large title size for emphasis */
+	/* margin-bottom: 20px; */
+	color: white; /* White color for the title */
 }
 
 .faq-item {
-    margin-bottom: 20px;
-    width: 100%;
-    max-width: 800px; /* Max width to limit container size */
-    text-align: left; /* Align text to the left within the item */
+	margin-bottom: 20px;
+	width: 100%;
+	max-width: 800px;
+	padding: 10px;
 }
 
 .faq-question {
-    font-size: 1.3em; /* Larger for readability */
-    font-weight: bold;
-    color: #a3c2c2; /* Pastel blue for questions */
-    margin-bottom: 10px;
+	font-size: 1.3em; /* Larger for readability */
+	font-weight: bold;
+	flex: 1; /* Allow the label to take up available space */
+	/* margin-bottom: 10px; */
 }
 
 .faq-answer {
-    font-size: 1.1em; /* Adjusted for readability */
-    color: #e0e0e0; /* Light gray for answers to provide contrast */
+	font-size: 1.1em; /* Adjusted for readability */
+	color: #e0e0e0; /* Light gray for answers to provide contrast */
+}
+
+.faq-item li {
+	display: inline-block;
+	width: 100%;
+	max-width: 800px; /* This ensures that each list item is the same width */
+}
+
+.m-d.expand-list {
+	text-align: center;
+}
+
+.m-d.expand-list > li {
+	padding: 15px 20px;
+	height: 4rem;
+	max-width: 80%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #252727;
+	background: #262a2b;
+	margin-bottom: 10px;
+	position: relative;
+	overflow: hidden;
+	list-style-type: none;
+
+	display: inline-block;
+}
+
+/* the horizontal bar across the top of the list item including plus or minus*/
+.m-d input {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+}
+
+/* the horizontal bar across the top of the list item including plus or minus*/
+.m-d input[class^="tab"] {
+	width: 100%;
+	height: 40px;
+	position: absolute;
+	left: 0;
+	top: 0;
+}
+
+.m-d label[class^="tab"]:hover,
+.m-d input[class^="tab"]:hover,
+.open-close-icon i {
+	cursor: pointer;
+}
+
+/* header/label for list item */
+.m-d label[class^="tab"] {
+	font-weight: bold;
+	font-size: 20px;
+	/* opacity: 0.2; */
+	color: #b7b7b7;
+}
+
+.open-close-icon i {
+	color: #056ced;
+}
+
+/* paragraph of content */
+.m-d .faq-answer {
+	height: auto;
+
+	font-size: 15px;
+	max-height: 0;
+
+	line-height: 18px;
+	padding: 0 30px;
+
+	color: #b7b7b7;
+	transform: translateY(20px);
+	transition: all 180ms ease-in-out 0ms;
+}
+
+.m-d li[data-md-content="500"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 500px;
+	transition: all 250ms ease-in-out 0ms;
+}
+
+.m-d li[data-md-content=""] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 1000px;
+	transition: all 250ms ease-in-out 0ms;
+}
+
+.m-d input[class^="tab"]:checked ~ .faq-answer {
+	margin-bottom: 20px;
+}
+
+.m-d .open-close-icon {
+	display: inline-block;
+	position: absolute;
+	right: 30px;
+	transform: translatey(10px);
+}
+.m-d .open-close-icon i {
+	position: absolute;
+	left: 0;
+}
+.m-d .open-close-icon .fa-minus {
+	transform: rotate(-90deg);
+	transition: transform 150ms ease-in-out 0ms;
+}
+.m-d input[class^="tab"]:checked ~ .open-close-icon .fa-minus {
+	transform: rotate(0deg);
+	transition: transform 150ms ease-in-out 0ms;
+}
+.m-d .open-close-icon .fa-plus {
+	opacity: 1;
+	transform: rotate(-90deg);
+	transition: opacity 50ms linear 0ms, transform 150ms ease-in-out 0ms;
+}
+.m-d input[class^="tab"]:checked ~ .open-close-icon .fa-plus {
+	opacity: 0;
+	transform: rotate(0deg);
+	transition: opacity 50ms linear 0ms, transform 150ms ease-in-out 0ms;
 }
 
 /* Responsive Styles */
 @media (max-width: 1024px) {
-    .faq-title {
-        font-size: 2em; /* Blue title for mid-size screens */
-    }
+	.faq-title {
+		font-size: 2em; /* Blue title for mid-size screens */
+	}
 
-    .faq-question {
-        font-size: 1.1em;
-    }
+	.faq-question {
+		font-size: 1.1em;
+	}
 
-    .faq-answer {
-        font-size: 1em;
-    }
+	.faq-answer {
+		font-size: 1em;
+	}
 }
 
 @media (max-width: 768px) {
-    .faq-title {
-        font-size: 1.8em; /* Blue title for mobile phones */
-    }
+	.faq-title {
+		font-size: 1.8em; /* Blue title for mobile phones */
+	}
 
-    .faq-question {
-        font-size: 1em;
-    }
+	.faq-question {
+		font-size: 1em;
+	}
 
-    .faq-answer {
-        font-size: 0.95em;
-    }
+	.faq-answer {
+		font-size: 0.95em;
+	}
 }
 
 @media (max-width: 480px) {
-    .faq-title {
-        font-size: 1.6em; /* Blue title for very small screens */
-    }
+	.faq-title {
+		font-size: 1.6em; /* Blue title for very small screens */
+	}
 
-    .faq-question {
-        font-size: 0.9em;
-    }
+	.faq-question {
+		font-size: 0.9em;
+	}
 
-    .faq-answer {
-        font-size: 0.85em;
-    }
+	.faq-answer {
+		font-size: 0.85em;
+	}
 }
+/* .m-d li[data-md-content="600"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 600px;
+	transition: all 250ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="700"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 700px;
+	transition: all 300ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="800"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 800px;
+	transition: all 300ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="900"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 900px;
+	transition: all 300ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="1000"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 1000px;
+	transition: all 350ms ease-in-out 0ms;
+} */
+
+/* .m-d li[data-md-content="100"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 100px;
+	transition: all 150ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="200"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 200px;
+	transition: all 200ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="300"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 300px;
+	transition: all 250ms ease-in-out 0ms;
+}
+.m-d li[data-md-content="400"] input[class^="tab"]:checked ~ .faq-answer {
+	max-height: 400px;
+	transition: all 250ms ease-in-out 0ms;
+} */

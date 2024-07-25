@@ -95,6 +95,19 @@ a:not([href]):not([tabindex]):hover {
 	text-decoration: none;
 }
 
+.elementor-icon-list-item {
+	list-style: none;
+}
+
+a {
+	text-decoration: none; /* Remove underline */
+	color: inherit; /* Inherit color from parent element */
+	font-weight: normal; /* Remove default boldness */
+	background: none; /* Remove any default background */
+	border: none; /* Remove any default border */
+	cursor: pointer; /* Optional: change cursor to pointer */
+}
+
 .elementor-icon {
 	display: inline-block;
 	line-height: 1;
@@ -482,4 +495,3 @@ ul li {
 .elementor-shape-circle .elementor-icon.elementor-social-icon {
 	border-radius: 50%;
 }
-
