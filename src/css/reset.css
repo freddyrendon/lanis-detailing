@@ -38,6 +38,27 @@ body {
 	line-height: 1.5;
 }
 
+dd,
+dl,
+dt,
+li,
+ol,
+ul {
+	margin-block-start: 0;
+	margin-block-end: 0;
+	border: 0;
+	outline: 0;
+	font-size: 100%;
+	vertical-align: baseline;
+	background: transparent;
+}
+
+ul,
+ul li {
+	margin: 0;
+	padding: 0;
+}
+
 /* Set shorter line heights on headings and interactive elements */
 h1,
 h2,
@@ -58,9 +79,14 @@ h4 {
 }
 
 /* A elements that don't have a class get default styles */
-a:not([class]) {
+/* a:not([class]) {
 	text-decoration-skip-ink: auto;
 	color: currentColor;
+} */
+
+a {
+	color: inherit; /* Inherit color from parent element */
+	text-decoration: none; /* Remove underline */
 }
 
 /* Make images easier to work with */

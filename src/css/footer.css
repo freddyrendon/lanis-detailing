@@ -71,15 +71,6 @@
 	--grid-row-gap: -5px;
 }
 
-/* .elementor-263 .elementor-element.elementor-element-93c5ad6 .elementor-grid {
-	display: grid;
-	grid-template-columns: auto auto;
-	grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
-	--grid-template-columns: repeat(0, auto);
-	grid-column-gap: 13px;
-	grid-row-gap: 10px;
-} */
-
 .elementor-263
 	.elementor-element.elementor-element-93c5ad6
 	.elementor-social-icon {
@@ -210,13 +201,6 @@ a:not([href]):not([tabindex]):hover {
 	fill: var(--e-global-color-secondary);
 }
 
-/* .elementor-263
-	.elementor-element.elementor-element-e34c6aa
-	.elementor-icon-list-item:hover
-	.elementor-icon-list-icon
-	i {
-	color: var(--e-global-color-secondary);
-} */
 .elementor-263
 	.elementor-element.elementor-element-e34c6aa
 	.elementor-icon-list-item:hover
@@ -275,33 +259,22 @@ a:not([href]):not([tabindex]):hover {
 	padding: 0;
 }
 
-dd,
-dl,
-dt,
-li,
-ol,
-ul {
-	margin-block-start: 0;
-	margin-block-end: 0;
-	border: 0;
-	outline: 0;
-	font-size: 100%;
-	vertical-align: baseline;
-	background: transparent;
+/* Ensure padding or margin is consistent for the icons */
+.elementor-icon-list-icon {
+	margin-right: 10px; /* Adjust this value as needed */
+	display: inline-block; /* Ensure it behaves properly within inline content */
 }
 
-ul,
-ul li {
-	margin: 0;
-	padding: 0;
+/* Optional: Ensure the list items have consistent alignment */
+.elementor-icon-list-item {
+	display: flex;
+	align-items: center;
 }
 
 .elementor-263 .elementor-element.elementor-element-e34c6aa {
 	--e-icon-list-icon-size: 15px;
 	--icon-vertical-offset: 0px;
-	/* width: var(--container-widget-width, 107.86%); */
-	/* max-width: 107.86%; */
-	/* --container-widget-width: 107.86%; */
+
 	--container-widget-flex-grow: 0;
 }
 

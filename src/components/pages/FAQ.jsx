@@ -2,7 +2,9 @@
 import React from "react";
 import { Helmet } from "react-helmet";
 import faq from "../data/faq.json";
-import "../../css/FAQPage.css";
+// import "../../css/FAQPage.css";
+import "../../css/faq.css";
+
 
 const FAQ = () => {
 	// Toggle checkbox state

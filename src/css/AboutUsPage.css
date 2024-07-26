@@ -1,155 +1,153 @@
 .about-page .about-title {
-    font-size: 56px;
-    color: #056ced;
-    text-align: center;
-    margin-bottom: 40px;
-    /* Additional styling if needed */
+	font-size: 56px;
+	color: #056ced;
+	text-align: center;
+	margin-bottom: 40px;
+	/* Additional styling if needed */
 }
 
 .about-page {
-    font-family: Arial, sans-serif;
-    color: #ffffffe3;
-    background-color: #06090d;
+	color: #ffffffe3;
+	background-color: #06090d;
 }
 
 .about-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 20px;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
 }
 
 .about-page .about-container {
-    background-color: #06090d;
+	background-color: #06090d;
 }
 
 .about-section {
-    display: flex;
-    align-items: center;
-    margin-bottom: 40px;
+	display: flex;
+	align-items: center;
+	margin-bottom: 40px;
 }
 
 .about-section.reverse {
-    flex-direction: row-reverse;
+	flex-direction: row-reverse;
 }
 
 .about-text {
-    flex: 1;
-    padding: 20px;
+	flex: 1;
+	padding: 20px;
 }
 
 .about-text h2 {
-    font-size: 36px;
-    color: #0000FF;
+	font-size: 36px;
+	color: #0000ff;
 }
 
 .about-text p {
-    font-size: 16px;
-    line-height: 1.6;
+	font-size: 16px;
+	line-height: 1.6;
 }
 
 .about-image {
-    flex: 1;
-    padding: 20px;
-    text-align: center;
+	flex: 1;
+	padding: 20px;
+	text-align: center;
 }
 
 .about-image img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
 }
 
 /* Media Queries */
 @media (max-width: 1200px) {
-    .about-container {
-        padding: 10px;
-    }
+	.about-container {
+		padding: 10px;
+	}
 
-    .about-page .about-title {
-        font-size: 32px;
-    }
+	.about-page .about-title {
+		font-size: 32px;
+	}
 
-    .about-text h2 {
-        font-size: 32px;
-    }
+	.about-text h2 {
+		font-size: 32px;
+	}
 
-    .about-text p {
-        font-size: 15px;
-    }
+	.about-text p {
+		font-size: 15px;
+	}
 }
 
 @media (max-width: 992px) {
-    .about-page .about-title {
-        font-size: 28px;
-    }
+	.about-page .about-title {
+		font-size: 28px;
+	}
 
-    .about-text h2 {
-        font-size: 28px;
-    }
+	.about-text h2 {
+		font-size: 28px;
+	}
 
-    .about-text p {
-        font-size: 14px;
-    }
+	.about-text p {
+		font-size: 14px;
+	}
 }
 
 @media (max-width: 768px) {
-    .about-section {
-        flex-direction: column;
-        text-align: center;
-    }
+	.about-section {
+		flex-direction: column;
+		text-align: center;
+	}
 
-    .about-section.reverse {
-        flex-direction: column;
-    }
+	.about-section.reverse {
+		flex-direction: column;
+	}
 
-    .about-text,
-    .about-image {
-        padding: 10px;
-    }
+	.about-text,
+	.about-image {
+		padding: 10px;
+	}
 
-    .about-page .about-title {
-        font-size: 24px;
-    }
+	.about-page .about-title {
+		font-size: 24px;
+	}
 
-    .about-text h2 {
-        font-size: 24px;
-    }
+	.about-text h2 {
+		font-size: 24px;
+	}
 
-    .about-text p {
-        font-size: 14px;
-    }
+	.about-text p {
+		font-size: 14px;
+	}
 }
 
 @media (max-width: 576px) {
-    .about-page .about-title {
-        font-size: 20px;
-    }
+	.about-page .about-title {
+		font-size: 20px;
+	}
 
-    .about-text h2 {
-        font-size: 20px;
-    }
+	.about-text h2 {
+		font-size: 20px;
+	}
 
-    .about-text p {
-        font-size: 13px;
-    }
+	.about-text p {
+		font-size: 13px;
+	}
 }
 
 @media (max-width: 375px) {
+	/* iPhone 14 width */
+	.about-page .about-title {
+		font-size: 18px;
+	}
 
-    /* iPhone 14 width */
-    .about-page .about-title {
-        font-size: 18px;
-    }
+	.about-text h2 {
+		font-size: 18px;
+	}
 
-    .about-text h2 {
-        font-size: 18px;
-    }
+	.about-text p {
+		font-size: 12px;
+	}
 
-    .about-text p {
-        font-size: 12px;
-    }
-
-    .about-image img {
-        border-radius: 4px;
-    }
+	.about-image img {
+		border-radius: 4px;
+	}
 }
