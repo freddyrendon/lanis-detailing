@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import ServiceContent from "../sections/ServiceContent";
 import "/src/css/Tabs.css";
 
 const Tabs = () => {
@@ -9,7 +10,7 @@ const Tabs = () => {
 			case "packages":
 				return <div>Packages Content</div>;
 			case "services":
-				return <div>Services Content</div>;
+				return <ServiceContent />;
 			case "addons":
 				return <div>Add-ons Content</div>;
 			default:
