@@ -25,7 +25,8 @@ const ServicesPage = () => {
 				/>
 			</Helmet>
 			<div className="services-container">
-				<h2>Services</h2>
+				<h2 className="main-heading">Services</h2>
+					<Tabs />
 				<div className="services-list">
 					{services.map((service) => (
 						<div key={service.id} className="service-card">
@@ -37,7 +38,6 @@ const ServicesPage = () => {
 						</div>
 					))}
 				</div>
-				<Tabs />
 			</div>
 		</div>
 	);

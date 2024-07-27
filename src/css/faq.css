@@ -7,9 +7,9 @@
 	background-color: rgba(4, 7, 9, 1);
 }
 
-.faq-title {
-	font-size: 1.5em;
-	color: white;
+.faq-container .faq-title {
+	font-size: 56px;
+	color: #056ced;
 }
 
 .faq-item {

@@ -1,5 +1,10 @@
 /* ServicePage.css */
 
+.services-container .main-heading {
+	font-size: 56px;
+	color: #056ced;
+}
+
 body {
 	background-color: black;
 	color: #3498db;
