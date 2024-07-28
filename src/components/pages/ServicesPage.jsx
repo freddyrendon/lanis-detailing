@@ -31,7 +31,7 @@ const ServicesPage = () => {
 				/>
 			</Helmet>
 			<div className="tabs-container">
-				<h2 className="main-heading">Services</h2>
+				<h2 className="main-page-title">Services</h2>
 				<div className="tabs">
 					<div
 						className={`tab ${activeTab === "packages" ? "active" : ""}`}

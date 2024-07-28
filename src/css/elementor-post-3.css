@@ -6,8 +6,15 @@
 	--widgets-spacing: 20px 20px;
 }
 
+.elementor-align-center {
+	text-align: center;
+}
 
-
+.main-page-title {
+	margin-bottom: 5rem;
+	text-align: center;
+	color: #056ced;
+}
 
 .elementor-kit-3 button,
 .elementor-kit-3 input[type="button"],
@@ -36,7 +43,7 @@
 }
 
 .elementor-kit-3 h2 {
-	color: var(--e-global-color-primary);
+	/* color: var(--e-global-color-primary); */
 	font-family: var(--e-global-typography-primary-font-family), Sans-serif;
 	font-size: var(--e-global-typography-primary-font-size);
 	font-weight: var(--e-global-typography-primary-font-weight);
@@ -44,7 +51,7 @@
 }
 
 .elementor-kit-3 h3 {
-	color: var(--e-global-color-accent);
+	/* color: var(--e-global-color-accent); */
 	font-family: var(--e-global-typography-f3026f6-font-family), Sans-serif;
 	font-size: var(--e-global-typography-f3026f6-font-size);
 	font-weight: var(--e-global-typography-f3026f6-font-weight);

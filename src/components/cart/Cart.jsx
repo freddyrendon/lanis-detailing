@@ -46,7 +46,7 @@ const Cart = ({
 				<p className="subtotal-amount">${calculateTotal()}</p>
 			</div>
 			<a
-				className="checkout-button"
+				className="checkout-button elementor-align-center"
 				onClick={() => alert("Checkout functionality is not yet implemented.")}>
 				Checkout
 			</a>

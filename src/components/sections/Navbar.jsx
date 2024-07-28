@@ -160,9 +160,7 @@ const Navbar = () => {
 							data-widget_type="button.default">
 							<div className="elementor-widget-container">
 								<div className="elementor-button-wrapper">
-									<a
-										className="elementor-button elementor-button-link elementor-size-sm cart-icon"
-										onClick={handleCartClick}>
+									<a className=" cart-icon" onClick={handleCartClick}>
 										<span className="cart-count">{cartItems.length}</span>
 										<svg
 											width="24px"

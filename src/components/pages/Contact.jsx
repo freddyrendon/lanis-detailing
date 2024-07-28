@@ -12,10 +12,10 @@ const Contact = () => {
 					content="Get in touch with us for more information about our auto detailing services or to schedule an appointment."
 				/>
 			</Helmet>
-			<div className="page-container">
-				<h1 className="page-title">Contact Us</h1>
+			<div className="page-container elementor-align-center">
+				<h2 className="main-page-title">Contact Us</h2>
 				<div className="container">
-					<div className="left-container">
+					<div className="left-container elementor-align-center">
 						<h1 className="left-title">Get In Touch</h1>
 						<p>Contact during business hours to schedule at</p>
 						<div className="contact-info">
@@ -34,7 +34,7 @@ const Contact = () => {
 								<a href="mailto:test123@aa.io">Send Email</a>
 							</p>
 						</div>
-						<div className="business-hours">
+						<div className="business-hours elementor-align-center">
 							<h2 className="business-hours-title">Business Hours</h2>
 							<p>Monday – Saturday 9:30AM – 7:30PM</p>
 							<p>Sunday 12:00PM – 5:00PM</p>
@@ -42,9 +42,9 @@ const Contact = () => {
 					</div>
 					<div className="right-container">
 						<div className="form-box">
-							<h2 className="form-title">
+							<h3 className="form-title elementor-align-center">
 								Ask Us About Our Car Detailing Services
-							</h2>
+							</h3>
 							<form action="/send-message" method="post">
 								<label htmlFor="name">Name:</label>
 								<input

@@ -5,7 +5,6 @@ import faq from "../data/faq.json";
 // import "../../css/FAQPage.css";
 import "../../css/faq.css";
 
-
 const FAQ = () => {
 	// Toggle checkbox state
 	const handleIconClick = (event) => {
@@ -41,7 +40,7 @@ const FAQ = () => {
 				data-settings='{"background_background":"classic","content_width":"boxed"}'
 				data-core-v316-plus="true">
 				<div className="faq-container">
-					<h2 className="faq-title">FAQs</h2>
+					<h2 className="main-page-title">FAQs</h2>
 					<ul className="m-d expand-list faq-item">
 						{faq.map((item, idx) => (
 							<li data-md-content="500" key={idx}>
