@@ -1,0 +1,112 @@
+[
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Odor Elimination",
+        "text": "Eliminates unpleasant odors from the car interior.",
+        "price": 19.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Rain Repellent Application",
+        "text": "Applies a rain repellent to the windshield and windows for better visibility.",
+        "price": 14.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Leather Conditioning",
+        "text": "Conditions and protects leather seats, keeping them soft and supple.",
+        "price": 29.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Air Freshener",
+        "text": "Adds a pleasant scent to the car interior.",
+        "price": 4.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Wax Sealant",
+        "text": "Adds a protective wax layer to the car's exterior for added shine and protection.",
+        "price": 39.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Dashboard Conditioning",
+        "text": "Conditions and protects the dashboard and interior trim, preventing cracking and fading.",
+        "price": 19.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Spot Stain Removal",
+        "text": "Targets specific stains on upholstery or carpets, lifting them effectively.",
+        "price": 24.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Pet Hair Removal",
+        "text": "Removes pet hair from the car interior effectively.",
+        "price": 29.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Trim Restoration",
+        "text": "Restores the appearance of exterior trim, bringing back its original look.",
+        "price": 24.99,
+        "linkClass": "124b333"
+    },
+    {
+        "dataSettings": "{\"animation\":\"zoomIn\"}",
+        "outerClass": "",
+        "animationName": "zoomIn",
+        "innerClass": "b2364a5",
+        "icon": "/images/Our-Service-Icon.png",
+        "title": "Child Car Seat Cleaning",
+        "text": "Steam clean and disinfect with steam and no harsh chemicals.",
+        "price": 75.00,
+        "linkClass": "124b333"
+    }
+]
