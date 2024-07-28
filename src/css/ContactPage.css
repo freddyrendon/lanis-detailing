@@ -23,11 +23,7 @@
 
 /* Existing styles */
 
-body {
-	font-family: Arial, sans-serif;
-	margin: 0;
-	padding: 0;
-}
+
 
 .page-container {
 	display: flex;
@@ -160,7 +156,7 @@ textarea:focus {
 	outline: none;
 }
 
-button {
+.message-button {
 	margin-top: 15px;
 	padding: 10px;
 	border: none;
@@ -172,7 +168,7 @@ button {
 	/* Reduced size */
 }
 
-button:hover {
+.message-button:hover {
 	background-color: #0056b3;
 }
 

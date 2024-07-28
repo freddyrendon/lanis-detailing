@@ -1,23 +1,66 @@
 /* ServicePage.css */
 
-.services-container .main-heading {
-	font-size: 56px;
+.tabs-container .main-heading {
+	/* font-size: 56px; */
 	color: #056ced;
+	text-align: center;
+	margin-bottom: 2.5rem;
 }
 
-body {
+.tabs-container {
+	width: 100%;
+}
+
+.tabs {
+	display: flex;
+	justify-content: space-around;
+
+	background-color: #1c1c1c;
+	border-top-left-radius: 1rem;
+	border-top-right-radius: 1rem;
+}
+
+.tab {
+	flex-grow: 1;
+	text-align: center;
+	padding: .938rem 0;
+	cursor: pointer;
+	font-size: 1.2em;
+}
+
+.tab:first-child {
+	border-top-left-radius: .625rem;
+}
+
+.tab:last-child {
+	border-top-right-radius: .625rem;
+}
+
+.tab.active {
 	background-color: black;
-	color: #3498db;
-	/* Blue lettering */
-	font-family: Arial, sans-serif;
+	border-bottom: .125rem solid #007bff;
+	font-weight: bold;
 }
 
-.services-container {
+.tab-content {
+	padding: 1.25rem;
+	/* background-color: #1c1c1c; */
+	background-color: black;
+}
+
+/* body {
+
+	color: #3498db;
+
+	font-family: Arial, sans-serif;
+} */
+
+/* .services-container {
 	padding: 20px;
 	text-align: center;
-}
+} */
 
-.services-list {
+/* .services-list {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 20px;
@@ -26,7 +69,7 @@ body {
 
 .service-card {
 	background-color: #1c1c1c;
-	/* Dark grey for contrast */
+
 	border: 1px solid #3498db;
 	border-radius: 8px;
 	padding: 20px;
@@ -34,9 +77,9 @@ body {
 	text-align: center;
 	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 	transition: transform 0.2s, box-shadow 0.2s;
-}
+} */
 
-.service-card:hover {
+/* .service-card:hover {
 	transform: translateY(-5px);
 	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
@@ -65,4 +108,4 @@ body {
 .service-card button:hover {
 	color: #2980b9;
 	background-color: #ffffff;
-}
+} */

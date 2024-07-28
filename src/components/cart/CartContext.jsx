@@ -5,35 +5,45 @@ const CartContext = createContext();
 
 // Provider component
 export const CartProvider = ({ children }) => {
-  const [cartItems, setCartItems] = useState([]);
-  const [isCartModalActive, setCartModalActive] = useState(false);
+	const [cartItems, setCartItems] = useState([]);
+	const [isCartModalActive, setCartModalActive] = useState(false);
 
-  const addItemToCart = (item) => {
-    setCartItems((prevItems) => [...prevItems, item]);
-  };
+	// const addItemToCart = (item) => {
+	// 	setCartItems((prevItems) => [...prevItems, item]);
+	// };
 
-  const removeItemFromCart = (itemToRemove) => {
-    setCartItems((prevItems) =>
-      prevItems.filter((item) => item.id !== itemToRemove.id)
-    );
-  };
+	const addItemToCart = (item) => {
+		setCartItems((prevItems) => {
+			// Check if the item already exists in the cart
+			if (prevItems.find((cartItem) => cartItem.id === item.id)) {
+				return prevItems; // Return the previous items if item is already in the cart
+			}
+			return [...prevItems, item]; // Add item if it does not exist in the cart
+		});
+	};
 
-  const toggleCartModal = () => {
-    setCartModalActive((prev) => !prev);
-  };
+	const removeItemFromCart = (itemToRemove) => {
+		setCartItems((prevItems) =>
+			prevItems.filter((item) => item.id !== itemToRemove.id)
+		);
+	};
 
-  return (
-    <CartContext.Provider
-      value={{
-        cartItems,
-        addItemToCart,
-        removeItemFromCart,
-        isCartModalActive,
-        toggleCartModal,
-      }}>
-      {children}
-    </CartContext.Provider>
-  );
+	const toggleCartModal = () => {
+		setCartModalActive((prev) => !prev);
+	};
+
+	return (
+		<CartContext.Provider
+			value={{
+				cartItems,
+				addItemToCart,
+				removeItemFromCart,
+				isCartModalActive,
+				toggleCartModal,
+			}}>
+			{children}
+		</CartContext.Provider>
+	);
 };
 
 // Custom hook to use cart context
