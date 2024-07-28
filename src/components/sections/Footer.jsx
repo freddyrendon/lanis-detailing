@@ -9,6 +9,15 @@ import {
 import { faChevronRight } from "@fortawesome/free-solid-svg-icons";
 import "/src/css/footer.css";
 
+const socialIcons = [
+	{ logo: faFacebook, name: "Facebook" },
+	{ logo: faYoutube, name: "Youtube" },
+	{ logo: faTwitter, name: "Twitter" },
+	{ logo: faInstagram, name: "Instagram" },
+];
+
+const links = ["About", "Services", "FAQ", "Contact"];
+
 const Footer = () => {
 	return (
 		<div className="ekit-template-content-markup ekit-template-content-footer ekit-template-content-theme-support">
@@ -53,45 +62,22 @@ const Footer = () => {
 								data-widget_type="social-icons.default">
 								<div className="elementor-widget-container">
 									<div className="elementor-social-icons-wrapper elementor-grid">
-										<span className="elementor-grid-item">
-											<a
-												className="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-float elementor-repeater-item-0878103"
-												target="_blank"
-												rel="noopener noreferrer">
-												<span className="elementor-screen-only">Instagram</span>
-												<FontAwesomeIcon
-													icon={faInstagram}
-													aria-hidden="true"
-												/>
-											</a>
-										</span>
-										<span className="elementor-grid-item">
-											<a
-												className="elementor-icon elementor-social-icon elementor-social-icon-twitter elementor-animation-float elementor-repeater-item-0878103"
-												target="_blank"
-												rel="noopener noreferrer">
-												<span className="elementor-screen-only">Twitter</span>
-												<FontAwesomeIcon icon={faTwitter} aria-hidden="true" />
-											</a>
-										</span>
-										<span className="elementor-grid-item">
-											<a
-												className="elementor-icon elementor-social-icon elementor-social-icon-facebook elementor-animation-float elementor-repeater-item-d0ef4fc"
-												target="_blank"
-												rel="noopener noreferrer">
-												<span className="elementor-screen-only">Facebook</span>
-												<FontAwesomeIcon icon={faFacebook} aria-hidden="true" />
-											</a>
-										</span>
-										<span className="elementor-grid-item">
-											<a
-												className="elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-animation-float elementor-repeater-item-0878103"
-												target="_blank"
-												rel="noopener noreferrer">
-												<span className="elementor-screen-only">Youtube</span>
-												<FontAwesomeIcon icon={faYoutube} aria-hidden="true" />
-											</a>
-										</span>
+										{socialIcons.map((icon, idx) => (
+											<span className="elementor-grid-item" key={idx}>
+												<a
+													className="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-float elementor-repeater-item-0878103"
+													target="_blank"
+													rel="noopener noreferrer">
+													<span className="elementor-screen-only">
+														{icon.name}
+													</span>
+													<FontAwesomeIcon
+														icon={icon.logo}
+														aria-hidden="true"
+													/>
+												</a>
+											</span>
+										))}
 									</div>
 								</div>
 							</div>
@@ -126,52 +112,24 @@ const Footer = () => {
 								data-widget_type="icon-list.default">
 								<div className="elementor-widget-container">
 									<ul className="elementor-icon-list-items">
-										<li className="elementor-icon-list-item">
-											<a href="/faq" className="elementor-icon-list-link">
-												<span className="elementor-icon-list-icon">
-													<i>
-														<FontAwesomeIcon
-															icon={faChevronRight}
-															aria-hidden="true"
-															className="chevron-right-icon"
-														/>
-													</i>
-												</span>
-												<span className="elementor-icon-list-text">FAQ</span>
-											</a>
-										</li>
-										<li className="elementor-icon-list-item">
-											<a href="/contact" className="elementor-icon-list-link">
-												<span className="elementor-icon-list-icon">
-													<i>
-														<FontAwesomeIcon
-															icon={faChevronRight}
-															aria-hidden="true"
-															className="chevron-right-icon"
-														/>
-													</i>
-												</span>
-												<span className="elementor-icon-list-text">
-													Contact
-												</span>
-											</a>
-										</li>
-										<li className="elementor-icon-list-item">
-											<a href="/services" className="elementor-icon-list-link">
-												<span className="elementor-icon-list-icon">
-													<i>
-														<FontAwesomeIcon
-															icon={faChevronRight}
-															aria-hidden="true"
-															className="chevron-right-icon"
-														/>
-													</i>
-												</span>
-												<span className="elementor-icon-list-text">
-													Services
-												</span>
-											</a>
-										</li>
+										{links.map((link, idx) => (
+											<li className="elementor-icon-list-item" key={idx}>
+												<a href="/faq" className="elementor-icon-list-link">
+													<span className="elementor-icon-list-icon">
+														<i>
+															<FontAwesomeIcon
+																icon={faChevronRight}
+																aria-hidden="true"
+																className="chevron-right-icon"
+															/>
+														</i>
+													</span>
+													<span className="elementor-icon-list-text">
+														{link}
+													</span>
+												</a>
+											</li>
+										))}
 									</ul>
 								</div>
 							</div>
