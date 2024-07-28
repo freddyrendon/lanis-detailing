@@ -44,9 +44,9 @@
 	-moz-user-select: none;
 	user-select: none;
 } */
-.elementor-editor-active .elementor-popup-modal {
+/* .elementor-editor-active .elementor-popup-modal {
 	background-color: initial;
-}
+} */
 
 /* .dialog-type-alert .dialog-widget-content,
 .dialog-type-confirm .dialog-widget-content {
@@ -346,9 +346,42 @@
 	height: 37px;
 	line-height: 37px;
 } */
+.e-logo-wrapper {
+	background: var(--e-a-bg-logo);
+	display: inline-block;
+	padding: 0.75em;
+	border-radius: 50%;
+	line-height: 1;
+}
+
+.elementor *,
+.elementor :after,
+.elementor :before {
+	box-sizing: border-box;
+}
+
+.elementor a {
+	box-shadow: none;
+	text-decoration: none;
+}
+
+
 
 .elementor-hidden {
 	display: none;
+}
+
+.elementor hr {
+	margin: 0;
+	background-color: transparent;
+}
+
+.elementor img {
+	height: auto;
+	max-width: 80%;
+	border: none;
+	border-radius: 0;
+	box-shadow: none;
 }
 
 .elementor-screen-only,
@@ -366,6 +399,10 @@
 	border: 0;
 }
 
+.elementor .elementor-widget:not(.elementor-widget-text-editor):not(.elementor-widget-theme-post-content) figure {
+	margin: 0;
+}
+
 /* .elementor-clearfix:after {
 	content: "";
 	display: block;
@@ -374,46 +411,15 @@
 	height: 0;
 } */
 
-.e-logo-wrapper {
-	background: var(--e-a-bg-logo);
-	display: inline-block;
-	padding: 0.75em;
-	border-radius: 50%;
-	line-height: 1;
-}
+
 
 /* .e-logo-wrapper i {
 	color: var(--e-a-color-logo);
 	font-size: 1em;
 } */
 
-.elementor *,
-.elementor :after,
-.elementor :before {
-	box-sizing: border-box;
-}
 
-.elementor a {
-	box-shadow: none;
-	text-decoration: none;
-}
 
-.elementor hr {
-	margin: 0;
-	background-color: transparent;
-}
-
-.elementor img {
-	height: auto;
-	max-width: 80%;
-	border: none;
-	border-radius: 0;
-	box-shadow: none;
-}
-
-.elementor .elementor-widget:not(.elementor-widget-text-editor):not(.elementor-widget-theme-post-content) figure {
-	margin: 0;
-}
 
 /* .elementor embed,
 .elementor iframe,
@@ -426,49 +432,12 @@
 	border: none;
 } */
 
-.elementor .elementor-background,
-.elementor .elementor-background-holder,
-.elementor .elementor-background-video-container {
-	height: 100%;
-	width: 100%;
-	top: 0;
-	left: 0;
-	position: absolute;
-	overflow: hidden;
-	z-index: 0;
-	direction: ltr;
-}
 
-.elementor .elementor-background-video-container {
-	transition: opacity 1s;
-	pointer-events: none;
-}
 
-.elementor .elementor-background-video-container.elementor-loading {
-	opacity: 0;
-}
-
-.elementor .elementor-background-video-embed {
-	max-width: none;
-}
-
-.elementor .elementor-background-video,
-.elementor .elementor-background-video-embed,
-.elementor .elementor-background-video-hosted {
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	transform: translate(-50%, -50%);
-}
-
-.elementor .elementor-background-video {
-	max-width: none;
-}
-
-.elementor .elementor-html5-video {
+/* .elementor .elementor-html5-video {
 	-o-object-fit: cover;
 	object-fit: cover;
-}
+} */
 
 .elementor .elementor-background-overlay,
 .elementor .elementor-background-slideshow {

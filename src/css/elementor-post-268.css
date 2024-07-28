@@ -1553,7 +1553,7 @@ body:not(.rtl) .elementor-268 .elementor-element.elementor-element-dd13dbc .elem
 .elementor-268 .elementor-element.elementor-element-e976b1d>.e-con-inner>.elementor-background-slideshow::before,
 .elementor-268 .elementor-element.elementor-element-e976b1d>.elementor-motion-effects-container>.elementor-motion-effects-layer::before {
 	--background-overlay: "";
-	background-image: url("https://kit.nirmanavisual.com/kedas/wp-content/uploads/sites/49/2023/10/why-choose-us-BG-.png");
+	background-image: url("/images/why-choose-us-BG.png");
 	background-position: top center;
 	background-repeat: no-repeat;
 	background-size: cover;

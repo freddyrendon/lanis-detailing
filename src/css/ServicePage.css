@@ -14,8 +14,7 @@
 .tabs {
 	display: flex;
 	justify-content: space-around;
-
-	background-color: #1c1c1c;
+	/* background-color: #1c1c1c; */
 	border-top-left-radius: 1rem;
 	border-top-right-radius: 1rem;
 }
@@ -37,7 +36,7 @@
 }
 
 .tab.active {
-	background-color: black;
+	/* background-color: black; */
 	border-bottom: .125rem solid #007bff;
 	font-weight: bold;
 }
@@ -45,7 +44,7 @@
 .tab-content {
 	padding: 1.25rem;
 	/* background-color: #1c1c1c; */
-	background-color: black;
+	/* background-color: black; */
 }
 
 /* body {

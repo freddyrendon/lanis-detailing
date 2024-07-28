@@ -4,7 +4,7 @@
 	flex-direction: column;
 	align-items: center;
 	text-align: center;
-	background-color: rgba(4, 7, 9, 1);
+	/* background-color: rgba(4, 7, 9, 1); */
 }
 
 .faq-container .faq-title {
@@ -23,7 +23,8 @@
 	font-size: 1.2em;
 	font-weight: bold;
 	flex: 1;
-	padding-right: 40px; /* Ensure there is space for the icons */
+	padding-right: 40px;
+	/* Ensure there is space for the icons */
 	display: inline-block;
 }
 
@@ -49,7 +50,7 @@
 	text-align: center;
 }
 
-.m-d.expand-list > li {
+.m-d.expand-list>li {
 	padding: 15px 20px;
 	max-width: 80%;
 	text-align: center;
@@ -65,8 +66,9 @@
 	display: none;
 }
 
-.m-d input[class^="tab"]:checked ~ .faq-answer {
-	max-height: 500px; /* Adjust as needed */
+.m-d input[class^="tab"]:checked~.faq-answer {
+	max-height: 500px;
+	/* Adjust as needed */
 }
 
 .open-close-icon i {
@@ -76,7 +78,8 @@
 .m-d .open-close-icon {
 	display: inline-block;
 	position: absolute;
-	right: 30px; /* Adjust positioning */
+	right: 30px;
+	/* Adjust positioning */
 	cursor: pointer;
 }
 
@@ -87,12 +90,12 @@
 	transition: transform 0.3s ease-out, opacity 0.3s ease-out;
 }
 
-.m-d input[class^="tab"]:checked ~ .open-close-icon .fa-minus {
+.m-d input[class^="tab"]:checked~.open-close-icon .fa-minus {
 	transform: rotate(0deg);
 	opacity: 1;
 }
 
-.m-d input[class^="tab"]:checked ~ .open-close-icon .fa-plus {
+.m-d input[class^="tab"]:checked~.open-close-icon .fa-plus {
 	transform: rotate(90deg);
 	opacity: 0;
 }
@@ -102,10 +105,13 @@
 	.faq-title {
 		font-size: 2em;
 	}
+
 	.faq-question {
 		font-size: 1.1em;
-		padding-right: 50px; /* Adjust for larger padding on smaller screens */
+		padding-right: 50px;
+		/* Adjust for larger padding on smaller screens */
 	}
+
 	.faq-answer {
 		font-size: 1em;
 	}
@@ -115,10 +121,13 @@
 	.faq-title {
 		font-size: 1.8em;
 	}
+
 	.faq-question {
 		font-size: 1em;
-		padding-right: 60px; /* Adjust for larger padding on smaller screens */
+		padding-right: 60px;
+		/* Adjust for larger padding on smaller screens */
 	}
+
 	.faq-answer {
 		font-size: 0.95em;
 	}
@@ -128,10 +137,13 @@
 	.faq-title {
 		font-size: 1.6em;
 	}
+
 	.faq-question {
 		font-size: 0.9em;
-		padding-right: 70px; /* Adjust for larger padding on smaller screens */
+		padding-right: 70px;
+		/* Adjust for larger padding on smaller screens */
 	}
+
 	.faq-answer {
 		font-size: 0.85em;
 	}

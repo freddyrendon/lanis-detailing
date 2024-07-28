@@ -16,7 +16,12 @@ const socialIcons = [
 	{ logo: faInstagram, name: "Instagram" },
 ];
 
-const links = ["About", "Services", "FAQ", "Contact"];
+const links = [
+	{ name: "About", href: "/about" },
+	{ name: "Services", href: "/services" },
+	{ name: "FAQ", href: "/faq" },
+	{ name: "Contact", href: "/contact" },
+];
 
 const Footer = () => {
 	return (
@@ -114,7 +119,9 @@ const Footer = () => {
 									<ul className="elementor-icon-list-items">
 										{links.map((link, idx) => (
 											<li className="elementor-icon-list-item" key={idx}>
-												<a href="/faq" className="elementor-icon-list-link">
+												<a
+													href={link.href}
+													className="elementor-icon-list-link">
 													<span className="elementor-icon-list-icon">
 														<i>
 															<FontAwesomeIcon
@@ -125,7 +132,7 @@ const Footer = () => {
 														</i>
 													</span>
 													<span className="elementor-icon-list-text">
-														{link}
+														{link.name}
 													</span>
 												</a>
 											</li>
