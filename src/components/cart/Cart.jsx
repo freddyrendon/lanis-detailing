@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from 'react-router-dom';
 import "../../css/Cart.css";
 
 const Cart = ({
@@ -9,6 +10,17 @@ const Cart = ({
 }) => {
 	const calculateTotal = () => {
 		return cartItems.reduce((total, item) => total + item.price, 0).toFixed(2);
+	};
+
+	const navigate = useNavigate();
+
+	const handleCheckout = () => {
+		if (cartItems.length === 0) {
+			alert("Your cart is empty. Please add items to proceed.");
+			return;
+		}
+		toggleCartModal(); // Close the modal
+		navigate('/bookings'); // Navigate to bookings page
 	};
 
 	return (
@@ -31,10 +43,7 @@ const Cart = ({
 			</ul>
 			<div className="cart-total">
 				<p>Total: ${calculateTotal()}</p>
-				<button
-					onClick={() =>
-						alert("Checkout functionality is not yet implemented.")
-					}>
+				<button onClick={handleCheckout}>
 					Checkout
 				</button>
 			</div>
