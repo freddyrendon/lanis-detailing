@@ -42,9 +42,7 @@ a {
 .elementor-245 .elementor-element.elementor-element-3a4dbba {
 	--display: flex;
 	--flex-direction: row;
-	--container-widget-width: calc(
-		(1 - var(--container-widget-flex-grow)) * 100%
-	);
+	--container-widget-width: calc((1 - var(--container-widget-flex-grow)) * 100%);
 	--container-widget-height: 100%;
 	--container-widget-flex-grow: 1;
 	--container-widget-align-self: stretch;
@@ -81,6 +79,7 @@ a {
 	--flex-grow: 0;
 	--flex-shrink: 0;
 }
+
 .elementor-268 .elementor-element.elementor-element-f866325 {
 	--display: flex;
 	--background-transition: 0.3s;
@@ -92,13 +91,11 @@ a {
 	line-height: 1;
 }
 
-/* .elementor-widget {
+.elementor-widget {
 	position: relative;
-} */
+}
 
-.elementor-widget-heading
-	.elementor-heading-title[class*="elementor-size-"]
-	> a {
+.elementor-widget-heading .elementor-heading-title[class*="elementor-size-"]>a {
 	color: inherit;
 	font-size: inherit;
 	line-height: inherit;
@@ -125,26 +122,22 @@ a {
 }
 
 /*! elementor - v3.18.0 - 20-12-2023 */
-.elementor-widget-text-editor.elementor-drop-cap-view-stacked
-	.elementor-drop-cap {
+.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap {
 	background-color: #69727d;
 	color: #fff;
 }
 
-.elementor-widget-text-editor.elementor-drop-cap-view-framed
-	.elementor-drop-cap {
+.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap {
 	color: #69727d;
 	border: 3px solid;
 	background-color: transparent;
 }
 
-.elementor-widget-text-editor:not(.elementor-drop-cap-view-default)
-	.elementor-drop-cap {
+.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap {
 	margin-top: 8px;
 }
 
-.elementor-widget-text-editor:not(.elementor-drop-cap-view-default)
-	.elementor-drop-cap-letter {
+.elementor-widget-text-editor:not(.elementor-drop-cap-view-default) .elementor-drop-cap-letter {
 	width: 1em;
 	height: 1em;
 }
@@ -160,12 +153,12 @@ a {
 	display: inline-block;
 }
 
-.topbar {
+/* .topbar {
 	background-image: url("/images/Hero-BG.png");
 	background-position: top center;
 	background-repeat: no-repeat;
 	background-size: cover;
-}
+} */
 
 p {
 	margin-block-start: 0;
@@ -179,28 +172,33 @@ p {
 		font-size: var(--e-global-typography-text-font-size);
 		line-height: var(--e-global-typography-text-line-height);
 	}
+
 	.elementor-kit-3 h1 {
 		font-size: var(--e-global-typography-89e1993-font-size);
 		line-height: var(--e-global-typography-89e1993-line-height);
 		letter-spacing: var(--e-global-typography-89e1993-letter-spacing);
 		word-spacing: var(--e-global-typography-89e1993-word-spacing);
 	}
+
 	.elementor-kit-3 h2 {
 		font-size: var(--e-global-typography-primary-font-size);
 		line-height: var(--e-global-typography-primary-line-height);
 	}
+
 	.elementor-kit-3 h3 {
 		font-size: var(--e-global-typography-f3026f6-font-size);
 		line-height: var(--e-global-typography-f3026f6-line-height);
 		letter-spacing: var(--e-global-typography-f3026f6-letter-spacing);
 		word-spacing: var(--e-global-typography-f3026f6-word-spacing);
 	}
+
 	.elementor-kit-3 h4 {
 		font-size: var(--e-global-typography-4838240-font-size);
 		line-height: var(--e-global-typography-4838240-line-height);
 		letter-spacing: var(--e-global-typography-4838240-letter-spacing);
 		word-spacing: var(--e-global-typography-4838240-word-spacing);
 	}
+
 	.elementor-kit-3 h5 {
 		font-size: var(--e-global-typography-26a49f4-font-size);
 		line-height: var(--e-global-typography-26a49f4-line-height);
@@ -223,7 +221,7 @@ p {
 		line-height: var(--e-global-typography-accent-line-height);
 	}
 
-	.elementor-section.elementor-section-boxed > .elementor-container {
+	.elementor-section.elementor-section-boxed>.elementor-container {
 		max-width: 767px;
 	}
 
@@ -259,9 +257,7 @@ p {
 @media (max-width: 1024px) {
 	.elementor-245 .elementor-element.elementor-element-3a4dbba {
 		--align-items: center;
-		--container-widget-width: calc(
-			(1 - var(--container-widget-flex-grow)) * 100%
-		);
+		--container-widget-width: calc((1 - var(--container-widget-flex-grow)) * 100%);
 	}
 }
 
@@ -274,40 +270,47 @@ p {
 		font-size: var(--e-global-typography-text-font-size);
 		line-height: var(--e-global-typography-text-line-height);
 	}
+
 	.elementor-kit-3 h1 {
 		font-size: var(--e-global-typography-89e1993-font-size);
 		line-height: var(--e-global-typography-89e1993-line-height);
 		letter-spacing: var(--e-global-typography-89e1993-letter-spacing);
 		word-spacing: var(--e-global-typography-89e1993-word-spacing);
 	}
+
 	.elementor-kit-3 h2 {
 		font-size: var(--e-global-typography-primary-font-size);
 		line-height: var(--e-global-typography-primary-line-height);
 	}
+
 	.elementor-kit-3 h3 {
 		font-size: var(--e-global-typography-f3026f6-font-size);
 		line-height: var(--e-global-typography-f3026f6-line-height);
 		letter-spacing: var(--e-global-typography-f3026f6-letter-spacing);
 		word-spacing: var(--e-global-typography-f3026f6-word-spacing);
 	}
+
 	.elementor-kit-3 h4 {
 		font-size: var(--e-global-typography-4838240-font-size);
 		line-height: var(--e-global-typography-4838240-line-height);
 		letter-spacing: var(--e-global-typography-4838240-letter-spacing);
 		word-spacing: var(--e-global-typography-4838240-word-spacing);
 	}
+
 	.elementor-kit-3 h5 {
 		font-size: var(--e-global-typography-26a49f4-font-size);
 		line-height: var(--e-global-typography-26a49f4-line-height);
 		letter-spacing: var(--e-global-typography-26a49f4-letter-spacing);
 		word-spacing: var(--e-global-typography-26a49f4-word-spacing);
 	}
+
 	.elementor-kit-3 h6 {
 		font-size: var(--e-global-typography-f63ea63-font-size);
 		line-height: var(--e-global-typography-f63ea63-line-height);
 		letter-spacing: var(--e-global-typography-f63ea63-letter-spacing);
 		word-spacing: var(--e-global-typography-f63ea63-word-spacing);
 	}
+
 	.elementor-kit-3 button,
 	.elementor-kit-3 input[type="button"],
 	.elementor-kit-3 input[type="submit"],
@@ -315,9 +318,11 @@ p {
 		font-size: var(--e-global-typography-accent-font-size);
 		line-height: var(--e-global-typography-accent-line-height);
 	}
-	.elementor-section.elementor-section-boxed > .elementor-container {
+
+	.elementor-section.elementor-section-boxed>.elementor-container {
 		max-width: 1024px;
 	}
+
 	.e-con {
 		--container-max-width: 1024px;
 	}

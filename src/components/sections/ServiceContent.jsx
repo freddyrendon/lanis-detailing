@@ -33,7 +33,7 @@ const ServiceContent = () => {
 							<button
 								className="card-button"
 								onClick={() => addItemToCart(item)}>
-								Add To Cart
+								Book Now
 							</button>
 						</div>
 					</div>

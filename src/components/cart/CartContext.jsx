@@ -28,6 +28,10 @@ export const CartProvider = ({ children }) => {
 		);
 	};
 
+	const removeAllItemsFromCart = () => {
+		setCartItems([]);
+	};
+
 	const toggleCartModal = () => {
 		setCartModalActive((prev) => !prev);
 	};
@@ -40,6 +44,7 @@ export const CartProvider = ({ children }) => {
 				removeItemFromCart,
 				isCartModalActive,
 				toggleCartModal,
+				removeAllItemsFromCart,
 			}}>
 			{children}
 		</CartContext.Provider>
