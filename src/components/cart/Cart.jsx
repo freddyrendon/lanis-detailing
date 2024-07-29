@@ -59,7 +59,7 @@ const Cart = ({
 			</div>
 			<a
 				className="checkout-button elementor-align-center"
-				onClick={() => alert("Checkout functionality is not yet implemented.")}>
+				onClick={() => handleCheckout()}>
 				Checkout
 			</a>
 		</div>
