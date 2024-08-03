@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link , useNavigate} from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faFacebook,
@@ -25,6 +25,13 @@ const links = [
 ];
 
 const Footer = () => {
+
+  const navigate = useNavigate();
+
+  const handleLinkClick = (href) => {
+    navigate(href);
+  };
+
   return (
     <div className="ekit-template-content-markup ekit-template-content-footer ekit-template-content-theme-support">
       <div
