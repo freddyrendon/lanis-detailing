@@ -1,162 +1,114 @@
 [
-    {
-        "id": 1,
-        "dataSettings": "{\"animation\":\"fadeInRight\",\"animation_delay\":1000}",
-        "outerClass": "border-left",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Headlight Restoration",
-        "text": "Restore dull and yellowing headlights for better visibility while driving.",
-        "price": 100.00
-    },
-    {
-        "id": 2,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "zoomIn",
-        "icon": "/images/Our-Service-Icon.png",
-        "title": "Child Car Seat Cleaning",
-        "text": "Steam clean and disinfect with steam and no harsh chemicals.",
-        "price": 75.00
-    },
-    {
-        "id": 3,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "zoomIn",
-        "icon": "/images/Our-Service-Icon2.png",
-        "title": "Engine Detail",
-        "text": "Remove dirt, oil and grime with pressurized steam and all purpose cleaner.",
-        "price": 100.00
-    },
-    {
-        "id": 4,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInLeft delay-1s",
-        "icon": "/images/Our-Service-Icon4.png",
-        "title": "Undercarriage Cleaning",
-        "text": "Blast away dirt, salt and loose debris from under your vehicle with pressurized water and soap.",
-        "price": 25.00
-    },
-    {
-        "id": 5,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Shampoo All Seat, & Shampoo All Floor Mat",
-        "text": "Comprehensive cleaning of all seats and floor mats.",
-        "price": 139.99
-    },
-    {
-        "id": 6,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "zoomIn",
-        "icon": "/images/Our-Service-Icon.png",
-        "title": "Shampoo All Floors",
-        "text": "Complete shampooing of all floors.",
-        "price": 129.99
-    },
-    {
-        "id": 7,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "zoomIn",
-        "icon": "/images/Our-Service-Icon2.png",
-        "title": "Truck Shampoo",
-        "text": "Shampooing for truck interiors.",
-        "price": 19.99
-    },
-    {
-        "id": 8,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInLeft delay-1s",
-        "icon": "/images/Our-Service-Icon4.png",
-        "title": "Shampoo Mats Only",
-        "text": "Shampooing for individual mats.",
-        "price": 29.99
-    },
-    {
-        "id": 9,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Shampoo Floor & Shampoo Seats",
-        "text": "Combined floor and seat shampooing service.",
-        "price": 129.99
-    },
-    {
-        "id": 10,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Full Interior Detail",
-        "text": "Comprehensive cleaning and detailing of your vehicle's interior.",
-        "price": 124.99
-    },
-    {
-        "id": 11,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Full Exterior Detail",
-        "text": "Complete exterior detailing to restore your vehicle's shine.",
-        "price": 124.99
-    },
-    {
-        "id": 12,
-          "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "2-Step Paint Correction",
-        "text": "*includes a full exterior detail*",
-        "price": 174.99
-    },
-    {
-        "id": 13,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Engine Bay Detailing",
-        "text": "Includes FREE car wash",
-        "price": 49.99
-    },
-    {
-        "id": 14,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "1 Step Paint Correction",
-        "text": "Single-step paint correction for minor imperfections.",
-        "price": 149.99
-    },
-    {
-        "id": 15,
-        "dataSettings": "{\"animation\":\"zoomIn\"}",
-        "outerClass": "",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Ceramic Coating Application",
-        "text": "Contact us prior to booking",
-        "price": 299.99
-    },
-    {
-        "id": 16,
-        "dataSettings": "{\"animation\":\"fadeInRight\",\"animation_delay\":1000}",
-        "outerClass": "border-right",
-        "animationName": "fadeInRight delay-1s",
-        "icon": "/images/Icon-3-Our-Service.png",
-        "title": "Wash & Wax",
-        "text": "Car wash, spray wax",
-        "price": 49.99
-    }
+	{
+		"id": 1,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Headlight Restoration",
+		"text": "Restore dull and yellowing headlights for better visibility while driving.",
+		"price": 100.0
+	},
+	{
+		"id": 2,
+		"icon": "/images/Our-Service-Icon.png",
+		"title": "Child Car Seat Cleaning",
+		"text": "Steam clean and disinfect with steam and no harsh chemicals.",
+		"price": 75.0
+	},
+	{
+		"id": 3,
+		"icon": "/images/Our-Service-Icon2.png",
+		"title": "Engine Detail",
+		"text": "Remove dirt, oil and grime with pressurized steam and all purpose cleaner.",
+		"price": 100.0
+	},
+	{
+		"id": 4,
+		"icon": "/images/Our-Service-Icon4.png",
+		"title": "Undercarriage Cleaning",
+		"text": "Blast away dirt, salt and loose debris from under your vehicle with pressurized water and soap.",
+		"price": 25.0
+	},
+	{
+		"id": 5,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Shampoo All Seat, & Shampoo All Floor Mat",
+		"text": "Comprehensive cleaning of all seats and floor mats.",
+		"price": 139.99
+	},
+	{
+		"id": 6,
+		"icon": "/images/Our-Service-Icon.png",
+		"title": "Shampoo All Floors",
+		"text": "Complete shampooing of all floors.",
+		"price": 129.99
+	},
+	{
+		"id": 7,
+		"icon": "/images/Our-Service-Icon2.png",
+		"title": "Truck Shampoo",
+		"text": "Shampooing for truck interiors.",
+		"price": 19.99
+	},
+	{
+		"id": 8,
+		"icon": "/images/Our-Service-Icon4.png",
+		"title": "Shampoo Mats Only",
+		"text": "Shampooing for individual mats.",
+		"price": 29.99
+	},
+	{
+		"id": 9,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Shampoo Floor & Shampoo Seats",
+		"text": "Combined floor and seat shampooing service.",
+		"price": 129.99
+	},
+	{
+		"id": 10,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Full Interior Detail",
+		"text": "Comprehensive cleaning and detailing of your vehicle's interior.",
+		"price": 124.99
+	},
+	{
+		"id": 11,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Full Exterior Detail",
+		"text": "Complete exterior detailing to restore your vehicle's shine.",
+		"price": 124.99
+	},
+	{
+		"id": 12,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "2-Step Paint Correction",
+		"text": "*includes a full exterior detail*",
+		"price": 174.99
+	},
+	{
+		"id": 13,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Engine Bay Detailing",
+		"text": "Includes FREE car wash",
+		"price": 49.99
+	},
+	{
+		"id": 14,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "1 Step Paint Correction",
+		"text": "Single-step paint correction for minor imperfections.",
+		"price": 149.99
+	},
+	{
+		"id": 15,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Ceramic Coating Application",
+		"text": "Contact us prior to booking",
+		"price": 299.99
+	},
+	{
+		"id": 16,
+		"icon": "/images/Icon-3-Our-Service.png",
+		"title": "Wash & Wax",
+		"text": "Car wash, spray wax",
+		"price": 49.99
+	}
 ]
