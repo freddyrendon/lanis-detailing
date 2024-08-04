@@ -1,9 +1,8 @@
 import React, { useState } from "react";
 import { Helmet } from "react-helmet";
-
-import "../../css/ServicePage.css";
-
 import ServiceContent from "../sections/ServiceContent";
+import AddOnContent from "../sections/AddOnContent";
+import "../../css/ServicePage.css";
 
 const ServicesPage = () => {
 	const [activeTab, setActiveTab] = useState("packages");
@@ -15,7 +14,7 @@ const ServicesPage = () => {
 			case "services":
 				return <ServiceContent />;
 			case "addons":
-				return <div>Add-ons Content</div>;
+				return <AddOnContent />;
 			default:
 				return null;
 		}
