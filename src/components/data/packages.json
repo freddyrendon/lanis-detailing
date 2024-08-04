@@ -1,0 +1,41 @@
+[
+	{
+		"icon": "/images/odor.svg",
+		"title": "Supreme Gleam Bundle",
+		"text": "Experience unparalleled luxury with our Supreme Gleam Bundle. From meticulous interior detailing to flawless exterior polishing, give your car the ultimate shine and protection it deserves.",
+		"services": [
+			"Elite Care Bundle",
+			"Clay Bar Treatment",
+			"High-end Wax/Sealant",
+			"Deep Interior Shampoo & Conditioning",
+			"Engine Bay Cleaning"
+		],
+		"price": 200
+	},
+	{
+		"icon": "/images/odor.svg",
+		"title": "Elite Care Bundle",
+		"text": "Keep your car looking its best with our Elite Care Bundle. This package combines essential detailing services for both interior and exterior, ensuring a refreshed and rejuvenated appearance.",
+		"services": [
+			"Prime Care Bundle",
+			"Air Vents Steam Cleaned",
+			"Full Interior Wipe Down",
+			"Air Freshner",
+			"Blow Out Cracks & Crevices"
+		],
+		"price": 125
+	},
+	{
+		"icon": "/images/odor.svg",
+		"title": "Prime Care Bundle",
+		"text": "Keep your car looking its best with our Elite Care Bundle. This package combines essential detailing services for both interior and exterior, ensuring a refreshed and rejuvenated appearance.",
+		"services": [
+			"Mega Foam Bath Exterior",
+			"Interior Vacuumed",
+			"Chamois Drying",
+			"High Gloss Tire Shine",
+			"All Windows / Rain X (Inside & Outside)"
+		],
+		"price": 65
+	}
+]

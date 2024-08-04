@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Helmet } from "react-helmet";
 import ServiceContent from "../sections/ServiceContent";
 import AddOnContent from "../sections/AddOnContent";
+import PackageContent from "../sections/PackageContent";
 import "../../css/ServicePage.css";
 
 const ServicesPage = () => {
@@ -10,7 +11,7 @@ const ServicesPage = () => {
 	const renderContent = () => {
 		switch (activeTab) {
 			case "packages":
-				return <div>Packages Content</div>;
+				return <PackageContent />;
 			case "services":
 				return <ServiceContent />;
 			case "addons":

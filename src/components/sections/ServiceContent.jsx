@@ -8,34 +8,25 @@ const ServiceContent = () => {
 	return (
 		<div className="cards-container">
 			{services.map((item) => (
-				<div
-					data-settings='{"animation":"fadeInRight","animation_delay":1000}'
-					className={`card-outer ${item.outerClass}`}
-					key={item.id}>
-					<div className="card-inner">
-						<figure className="card-icon-container">
-							<img
-								loading="lazy"
-								decoding="async"
-								width="96"
-								height="96"
-								src={item.icon}
-								className="card-icon"
-								alt=""
-							/>
-						</figure>
-						<div className="card-text">
-							<h4 className="card-title">{item.title}</h4>
-							<p className="card-description">{item.text}</p>
-						</div>
-						<div className="card-price">
-							<p>${item.price.toFixed(2)}</p>
-							<button
-								className="card-button"
-								onClick={() => addItemToCart(item)}>
-								Book Now
-							</button>
-						</div>
+				<div className="card service-card" key={item.id}>
+					<div className="card-header">
+						<img
+							loading="lazy"
+							decoding="async"
+							width="96"
+							height="96"
+							src={item.icon}
+							className="service-icon"
+							alt=""
+						/>
+						<p className="card-title service-title">{item.title}</p>
+					</div>
+					<div className="card-text service-text">
+						<p className="service-desc">{item.text}</p>
+						<p className="card-price">${item.price.toFixed(2)}</p>
+						<button className="card-button" onClick={() => addItemToCart(item)}>
+							Book Now
+						</button>
 					</div>
 				</div>
 			))}

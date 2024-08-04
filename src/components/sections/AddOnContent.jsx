@@ -1,13 +1,13 @@
 import React from "react";
-import addOns from "../data/servicesAddOn.json";
+import addOns from "../data/addons.json";
 import "../../css/addOns.css";
 
 const AddOnContent = () => {
 	return (
-		<div className="addoncards-container">
+		<div className="cards-container">
 			{addOns.map((item, idx) => (
-				<div className="addon-container" key={idx}>
-					<div className="addon-icon-container">
+				<div className="card addon-card" key={idx}>
+					<div className="card-header">
 						<img
 							loading="lazy"
 							decoding="async"
@@ -15,11 +15,11 @@ const AddOnContent = () => {
 							className="addon-icon"
 							alt=""
 						/>
-						<p className="addon-title">{item.title}</p>
+						<p className="card-title addon-title">{item.title}</p>
 					</div>
-					<div className="addon-text">
-						<p>{item.text}</p>
-						<p className="addon-price">${item.price.toFixed(2)}</p>
+					<div className="card-text addon-text">
+						<p className="addon-desc">{item.text}</p>
+						<p className="card-price">${item.price.toFixed(2)}</p>
 						<button
 							className="addon-button"
 							onClick={() => addItemToCart(item)}>
