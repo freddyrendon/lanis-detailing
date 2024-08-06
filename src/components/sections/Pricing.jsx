@@ -124,7 +124,7 @@ const Pricing = () => {
 								decoding="async"
 								width="116"
 								height="116"
-								src="/images/full-deep-Icon.png"
+								src="/images/full_icon.svg"
 								className="attachment-large size-large wp-image-99"
 								alt=""
 							/>
