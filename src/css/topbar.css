@@ -4,11 +4,11 @@ a {
 	color: inherit;
 }
 
-a {
+/* a {
 	background-color: transparent;
 	text-decoration: none;
 	color: #c36;
-}
+} */
 
 .animated {
 	animation-duration: 1.25s;

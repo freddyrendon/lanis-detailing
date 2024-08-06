@@ -6,7 +6,7 @@ import services from "../data/servicesContent.json";
 const ServiceContent = () => {
 	const { addItemToCart } = useCart();
 	return (
-		<div className="cards-container">
+		<div className="cards-container service-container">
 			{services.map((item) => (
 				<div className="card service-card" key={item.id}>
 					<div className="card-header">

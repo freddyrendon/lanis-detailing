@@ -1,15 +1,87 @@
 .pkg-cards-container {
-  display: grid;
+
   grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
-  gap: 1.25rem;
-  padding: 1.25rem;
+
+}
+
+
+.pkg-card {
+  padding: 1.4rem;
+}
+
+
+
+.pkg-title {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+/* .icon-background {
+  background-color: rgba(71, 71, 72, 0.2);
+  border-top-right-radius: 50%;
+  border-top-left-radius: 50%;
+  padding-top: 45px;
+  padding-bottom: 34px;
+  text-align: center;
+  box-shadow: 20px 20px 60px rgba(0, 0, 0, 0.13), -20px -20px 60px rgba(29, 29, 29, 0.08);
+} */
+
+
+.icon-background {
+  background-color: #121212;
+  -webkit-box-shadow: 0px 0px 0px 10px rgba(17, 17, 17, 0.31);
+  -moz-box-shadow: 0px 0px 0px 10px rgba(5, 5, 5, 0.31);
+  box-shadow: 0px 0px 0px 10px rgba(5, 5, 5, 0.31);
+  border-radius: 50%;
+  height: 8rem;
+  width: 8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .pkg-icon {
-  height: 8rem;
-  width: 8rem;
-  background-color: #056ced;
-  margin-bottom: 3.2rem;
-  padding: 1.6rem;
-  border-radius: 50%;
+
+  height: 5rem;
+  width: 5rem;
+
+}
+
+
+.pkg-desc {
+  font-size: 1.2rem;
+}
+
+.pkg-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.pkg-list-item {
+  font-size: 1.1rem;
+
+  display: grid;
+  grid-template-columns: auto 1fr;
+
+  gap: 10px;
+  text-align: left;
+
+}
+
+.pkg-list-icon span {
+
+  grid-column: 2;
+
+}
+
+.pkg-list-icon {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: #056ced;
+  margin-right: 10px;
+  grid-column: 1;
 }

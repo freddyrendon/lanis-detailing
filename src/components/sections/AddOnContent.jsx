@@ -4,7 +4,7 @@ import "../../css/addOns.css";
 
 const AddOnContent = () => {
 	return (
-		<div className="cards-container">
+		<div className="cards-container service-container">
 			{addOns.map((item, idx) => (
 				<div className="card addon-card" key={idx}>
 					<div className="card-header">
