@@ -60,7 +60,7 @@ const Cart = ({
 			<a
 				className="checkout-button elementor-align-center"
 				onClick={() => handleCheckout()}>
-				Checkout
+				Book Now
 			</a>
 		</div>
 	);

@@ -5,17 +5,17 @@ import "../../css/AboutUsPage.css";
 const About = () => {
 	const sections = [
 		{
-			text: "At Lani's Auto Detailing, detailing is done out of passion and love for cars. Located in the heart of Brooklyn, NYC, I focus on protecting and maintaining your vehicle to keep it in tip-top shape. With years of experience and a deep appreciation for all things automotive, I treat every vehicle with the care and attention it deserves, delivering results that speak for themselves.",
+			text: "At Lani's Auto Detailing, we are driven by a passion for cars and a commitment to excellence. Located in the heart of Brooklyn, NYC, our mission is to protect and maintain your vehicle, ensuring it stays in pristine condition. With years of experience and a deep appreciation for all things automotive, we treat every vehicle with the care and attention it deserves, delivering results that truly shine.",
 			imgSrc: "/images/About-Us-foto.png",
 			imgAlt: "Detailing services",
 		},
 		{
-			text: "My name is Kevin Rendon, and I am the founder and sole operator of Lani's Auto Detailing. Growing up in Brooklyn, my passion for cars started at a young age. I began detailing my own car and soon realized the immense satisfaction of seeing a vehicle transform through detailing. This passion led me to start Lani's Auto Detailing, where I bring the same level of care and attention to my clients' vehicles that I gave to my first detailing projects.",
+			text: "At Lani's Auto Detailing, we are dedicated to restoring, protecting, and maintaining your vehicle with the highest standards. Our founder's passion for cars began at a young age, evolving from personal detailing projects to a professional commitment to excellence. This passion drives us to bring the same level of care and attention to every vehicle we service.",
 			imgSrc: "/images/About-Us-foto.png",
-			imgAlt: "Founder Kevin Rendon",
+			imgAlt: "Founder Kevin",
 		},
 		{
-			text: "At Lani's Auto Detailing, my values consist of restoring, protecting, and maintaining my clients' vehicles. I value my clients as they are my number one priority. Client satisfaction is of utmost importance to me. Building trust and maintaining open communication are crucial parts of building relationships with my clients. I believe in continual growth and improvement to offer the best customer service every day.",
+			text: "Our core values are centered around customer satisfaction, trust, and open communication. We prioritize our clients, aiming to build lasting relationships through excellent service and continual improvement. We are committed to offering the best customer experience, ensuring every detail is handled with professionalism and care.",
 			imgSrc: "/images/About-Us-foto.png",
 			imgAlt: "Detailing work",
 		},

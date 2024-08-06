@@ -1,5 +1,5 @@
 import React from "react";
-import { Link , useNavigate} from "react-router-dom";
+import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faFacebook,
@@ -25,13 +25,6 @@ const links = [
 ];
 
 const Footer = () => {
-
-  const navigate = useNavigate();
-
-  const handleLinkClick = (href) => {
-    navigate(href);
-  };
-
   return (
     <div className="ekit-template-content-markup ekit-template-content-footer ekit-template-content-theme-support">
       <div
@@ -79,6 +72,7 @@ const Footer = () => {
                       <span className="elementor-grid-item" key={idx}>
                         <a
                           className="elementor-icon elementor-social-icon elementor-social-icon-instagram elementor-animation-float elementor-repeater-item-0878103"
+                          href={`https://${icon.name.toLowerCase()}.com`}
                           target="_blank"
                           rel="noopener noreferrer">
                           <span className="elementor-screen-only">
@@ -127,18 +121,13 @@ const Footer = () => {
                   <ul className="elementor-icon-list-items">
                     {links.map((link, idx) => (
                       <li className="elementor-icon-list-item" key={idx}>
-                        <Link
-                          to={link.href}
-                          className="elementor-icon-list-link"
-                          onClick={handleLinkClick}>
+                        <Link to={link.href} className="elementor-icon-list-link">
                           <span className="elementor-icon-list-icon">
-                            <i>
-                              <FontAwesomeIcon
-                                icon={faChevronRight}
-                                aria-hidden="true"
-                                className="chevron-right-icon"
-                              />
-                            </i>
+                            <FontAwesomeIcon
+                              icon={faChevronRight}
+                              aria-hidden="true"
+                              className="chevron-right-icon"
+                            />
                           </span>
                           <span className="elementor-icon-list-text">
                             {link.name}
