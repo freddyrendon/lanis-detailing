@@ -1,0 +1,85 @@
+.booking-confirmation {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.booking-confirmation h1 {
+    color: #333;
+    font-size: 24px;
+    /* Adjust font size for larger screens */
+}
+
+.booking-confirmation h2 {
+    color: #555;
+    font-size: 20px;
+    /* Adjust font size for larger screens */
+}
+
+.booking-confirmation p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.booking-confirmation button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.booking-confirmation button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive styles for iPhone 14 and other mobile devices */
+@media (max-width: 767px) {
+    .booking-confirmation {
+        padding: 15px;
+        max-width: 100%;
+    }
+
+    .booking-confirmation h1 {
+        font-size: 20px;
+    }
+
+    .booking-confirmation h2 {
+        font-size: 18px;
+    }
+
+    .booking-confirmation p {
+        font-size: 14px;
+    }
+
+    .booking-confirmation button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Responsive styles for tablets and small desktops */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .booking-confirmation {
+        padding: 20px;
+    }
+
+    .booking-confirmation h1 {
+        font-size: 22px;
+    }
+
+    .booking-confirmation h2 {
+        font-size: 18px;
+    }
+
+    .booking-confirmation p {
+        font-size: 15px;
+    }
+
+    .booking-confirmation button {
+        padding: 10px 18px;
+        font-size: 15px;
+    }
+}

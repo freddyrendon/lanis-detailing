@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from 'react-router-dom';
 import withIntersectionObserver from "/src/hooks/withIntersectionObserver";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCheck } from "@fortawesome/free-solid-svg-icons";
@@ -241,13 +242,13 @@ const Pricing = () => {
 								data-widget_type="button.default">
 								<div className="elementor-widget-container">
 									<div className="elementor-button-wrapper">
-										<a
+										<Link
 											className="elementor-button elementor-button-link elementor-size-sm"
-											href="#">
+											to="/services">
 											<span className="elementor-button-content-wrapper">
 												<span className="elementor-button-text">Book now</span>
 											</span>
-										</a>
+										</Link>
 									</div>
 								</div>
 							</div>
@@ -417,15 +418,13 @@ const Pricing = () => {
 										data-widget_type="button.default">
 										<div className="elementor-widget-container">
 											<div className="elementor-button-wrapper">
-												<a
-													className="elementor-button elementor-button-link elementor-size-sm"
-													href="#">
-													<span className="elementor-button-content-wrapper">
-														<span className="elementor-button-text">
-															Book now
+													<Link
+														className="elementor-button elementor-button-link elementor-size-sm"
+														to="/services">
+														<span className="elementor-button-content-wrapper">
+															<span className="elementor-button-text">Book now</span>
 														</span>
-													</span>
-												</a>
+													</Link>
 											</div>
 										</div>
 									</div>
@@ -579,15 +578,13 @@ const Pricing = () => {
 										data-widget_type="button.default">
 										<div className="elementor-widget-container">
 											<div className="elementor-button-wrapper">
-												<a
+												<Link
 													className="elementor-button elementor-button-link elementor-size-sm"
-													href="#">
+													to="/services">
 													<span className="elementor-button-content-wrapper">
-														<span className="elementor-button-text">
-															Book now
-														</span>
+														<span className="elementor-button-text">Book now</span>
 													</span>
-												</a>
+												</Link>
 											</div>
 										</div>
 									</div>

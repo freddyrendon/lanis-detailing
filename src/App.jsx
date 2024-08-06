@@ -24,6 +24,8 @@ import Footer from "./components/sections/Footer";
 import Cart from "./components/cart/Cart";
 import BookingPage from "./components/pages/BookingCalender";
 import BookingDetailsForm from "./components/pages/BookingForm";
+import BookingConfirmationPage from './components/pages/BookingConfirmationPage';
+import TermsAndConditions from "./components/pages/TermsAndConditions";
 import { CartProvider } from "./components/cart/CartContext";
 
 const ScrollToTop = ({ children }) => {
@@ -79,6 +81,8 @@ function App() {
 												<Route path="/cart" element={<Cart />} />
 												<Route path="/bookings" element={<BookingPage />}></Route>
 												<Route path="/form" element={<BookingDetailsForm />}></Route>
+												<Route path="/booking-confirmation" element={<BookingConfirmationPage />}></Route>
+												<Route path="/terms-and-conditions" element={<TermsAndConditions />}></Route>
 											</Routes>
 										</Layout>
 									}
