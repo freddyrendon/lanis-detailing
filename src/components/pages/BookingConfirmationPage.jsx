@@ -23,17 +23,17 @@ const BookingConfirmationPage = () => {
       <p><strong>Email:</strong> {bookingDetails.email}</p>
       <p><strong>Phone Number:</strong> {bookingDetails.phoneNumber}</p>
       <p><strong>Street:</strong> {bookingDetails.street}</p>
-      <p><strong>Apt. / Floor No.:</strong> {bookingDetails.apt}</p>
       <p><strong>City:</strong> {bookingDetails.city}</p>
       <p><strong>State:</strong> {bookingDetails.state}</p>
+      <p><strong>Zip Code:</strong> {bookingDetails.zip}</p>
       <p><strong>Car:</strong> {bookingDetails.carYear} {bookingDetails.carMake} {bookingDetails.carModel}</p>
-      <p><strong>Package:</strong> {bookingDetails.package.join(', ')}</p>
+      <p><strong>Package:</strong> {bookingDetails.package.map(pkg => pkg.title).join(', ')}</p>
       <p><strong>Date:</strong> {bookingDetails.date}</p>
       <p><strong>Time:</strong> {bookingDetails.time}</p>
-      <p><strong>Subtotal:</strong> ${bookingDetails.subtotal}</p>
+      {/* <p><strong>Subtotal:</strong> ${bookingDetails.subtotal}</p> */}
       <p><strong>Total:</strong> ${bookingDetails.total}</p>
-      <p><strong>Pay Now:</strong> ${bookingDetails.payNow}</p>
-      <p><strong>Pay Later:</strong> ${bookingDetails.payLater}</p>
+      {/* <p><strong>Pay Now:</strong> ${bookingDetails.payNow}</p>
+      <p><strong>Pay Later:</strong> ${bookingDetails.payLater}</p> */}
       <button onClick={handleHomeRedirect}>Go to Home Page</button>
     </div>
   );
