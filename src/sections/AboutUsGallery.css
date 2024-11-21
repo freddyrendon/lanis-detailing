@@ -1,0 +1,68 @@
+.home-about-left {
+  /* display: flex; */
+  /* justify-content: center; */
+  max-width: 50%;
+  position: relative;
+  margin-right: 10px;
+}
+
+.home-about-top-img-container {
+  position: absolute;
+  left: 120px;
+  top: -58px;
+  z-index: 1;
+}
+
+.home-about-top-img-container img {
+  border-radius: 50%;
+  /* max-width: 50%; */
+  /* max-height: 40%; */
+  /* height: 100%; */
+  width: 185px;
+  height: 185px;
+}
+
+.home-about-btm-img-container {
+  position: relative;
+  max-width: 80%;
+}
+
+.home-about-btm-img-container img {
+  border-radius: 0 055px 0 055px;
+  width: 100%;
+  height: auto;
+}
+
+.home-about-corner-img-container {
+  /* margin: -169px -44px 0px 0px; */
+  position: relative;
+  top: -130px;
+  right: -265px;
+}
+
+.home-about-corner-img-container img {
+  transform: rotateZ(-11deg);
+  border-radius: 24px;
+}
+
+
+@media (max-width: 1085px) {
+
+
+  .home-about-left {
+    max-width: 100%;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+
+
+  .home-about-top-img-container,
+  .home-about-corner-img-container {
+    display: none
+  }
+
+}

@@ -1,0 +1,327 @@
+/* .booking-content {
+    width: 100%;
+} */
+
+
+
+/* CALENDAR */
+.calendar-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-grow: 1;
+    max-width: 70%;
+}
+
+.react-calendar {
+    width: 400px;
+    max-width: 100%;
+    background: #000;
+}
+
+.react-calendar--doubleView {
+    width: 700px;
+}
+
+.react-calendar--doubleView .react-calendar__viewContainer {
+    display: flex;
+    margin: -0.5em;
+}
+
+.react-calendar--doubleView .react-calendar__viewContainer>* {
+    width: 50%;
+    margin: 0.5em;
+}
+
+.react-calendar,
+.react-calendar *,
+.react-calendar *:before,
+.react-calendar *:after {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.react-calendar button {
+    margin: 0;
+    border: 0;
+    outline: none;
+}
+
+.react-calendar button:enabled:hover {
+    background-color: #fff;
+    color: #056ced;
+    cursor: pointer;
+}
+
+.react-calendar__navigation {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1em;
+}
+
+.react-calendar__navigation__arrow {
+    font-size: 26px;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.react-calendar__navigation button {
+    min-width: 30px;
+    background: none;
+}
+
+.react-calendar__navigation__label span {
+    text-wrap: nowrap;
+    font-size: 1.2rem;
+}
+
+.react-calendar__navigation button:disabled {
+    background-color: none;
+    color: #1a1a1a;
+}
+
+.react-calendar__navigation button:enabled:hover,
+.react-calendar__navigation button:enabled:focus,
+.next-button:hover {
+    background-color: #fff;
+    color: #056ced;
+}
+
+.react-calendar__month-view__weekdays {
+
+    text-transform: uppercase;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+    padding: 0.75em;
+}
+
+.react-calendar__month-view__weekNumbers .react-calendar__tile {
+    font: inherit;
+    font-size: 0.75em;
+    font-weight: bold;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth,
+.react-calendar__decade-view__years__year--neighboringDecade,
+.react-calendar__century-view__decades__decade--neighboringCentury {
+    color: #1a1a1a;
+}
+
+.react-calendar__year-view .react-calendar__tile,
+.react-calendar__decade-view .react-calendar__tile,
+.react-calendar__century-view .react-calendar__tile {
+    padding: 0.3em;
+}
+
+.react-calendar__tile {
+    background: none;
+    line-height: 2.5rem;
+    font-size: 1em;
+}
+
+
+.react-calendar__month-view__days__day {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.react-calendar__tile:disabled {
+    color: #1a1a1a;
+}
+
+.react-calendar__month-view__days__day--neighboringMonth:disabled,
+.react-calendar__decade-view__years__year--neighboringDecade:disabled,
+.react-calendar__century-view__decades__decade--neighboringCentury:disabled {
+    color: #1a1a1a;
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+    background-color: #fff;
+}
+
+
+.react-calendar__tile--hasActive {
+    background: #056ced;
+}
+
+.react-calendar__tile--hasActive:enabled:hover,
+.react-calendar__tile--hasActive:enabled:focus {
+    background: #fff;
+}
+
+.react-calendar__tile--active,
+.time-button.selected {
+    background: #056ced;
+    color: white;
+}
+
+.react-calendar__tile--active:enabled:hover,
+.react-calendar__tile--active:enabled:focus {
+    background: #056ced;
+}
+
+.react-calendar--selectRange .react-calendar__tile--hover {
+    background-color: #fff;
+}
+
+
+/* TIME SELECTION */
+
+.time-selection-container {
+    flex-grow: 1;
+    max-width: 40%;
+    /* border: 2px solid yellow; */
+}
+
+.time-selection-header h2 {
+    margin: 20px 0 5px 0;
+}
+
+
+
+.time-selection-header,
+.service-details h2 {
+    text-align: center;
+}
+
+.time-selection {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 1.2rem;
+}
+
+.time-button {
+    margin: 5px;
+    color: white;
+}
+
+
+
+/* SERVICE DETAILS */
+
+
+.service-details {
+    /* border: 2px solid orangered; */
+    text-wrap: nowrap;
+    flex: 1 1 0%;
+    text-align: center;
+}
+
+
+.service-label {
+    font-weight: bold;
+    margin-right: .5rem;
+}
+
+.service-details-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+
+
+.preference-container {
+    margin-bottom: 3rem;
+}
+
+.time-selection-header i {
+    cursor: pointer;
+}
+
+.preference-container select {
+    padding: 4px 10px;
+
+}
+
+.preference-label {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+
+
+.next-button {
+    background-color: #056ced;
+    color: white;
+    width: 80%;
+}
+
+.fa-arrow-right-long {
+    margin-left: 1rem;
+    font-size: 1.2rem;
+}
+
+.modal-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: #000;
+    height: 90vh;
+    width: 90vw;
+}
+
+.modal-content h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #056ced;
+}
+
+.modal-content p {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+
+@media (max-width: 1024px) {
+
+    .booking-content,
+    .calendar-container {
+        /* display: flex; */
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .calendar-container {
+        max-width: 90%;
+    }
+
+    .react-calendar__month-view__weekdays {
+        font-size: .8rem;
+    }
+
+    .time-selection-container {
+        max-width: 90%;
+    }
+
+    .service-details {
+        padding: 0 2%;
+        /* text-align: center; */
+    }
+
+    /* .service-detail-item {
+        width: 60%;
+    } */
+
+    .service-details,
+    .preference-container select {
+        width: 100%;
+        padding: 16px 0px;
+    }
+}

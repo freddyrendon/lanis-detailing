@@ -1,0 +1,166 @@
+.our-story-paragraph {
+	margin: 3rem 0;
+	max-width: 60%;
+	/* text-align: left; */
+	line-height: 2;
+	font-size: 1.15rem;
+	/* padding: 0 1rem; */
+}
+
+.our-mission-paragraph {
+	/* margin: 2rem 0 4rem 0; */
+	line-height: 2;
+	/* max-width: 60%; */
+}
+
+.about-us-top,
+.our-mission-paragraph {
+	margin-top: 2rem;
+}
+
+.about-us-card-section {
+	margin: 3rem 0 8rem 0;
+}
+
+@media (max-width: 768px) {
+	.our-story-paragraph {
+		max-width: 100%;
+	}
+
+	.about-us-card-section {
+		margin: 0;
+	}
+}
+
+/*
+.about-us-title {
+	font-weight: bold;
+} */
+
+/* .about-section {
+	display: flex;
+	align-items: center;
+	margin-bottom: 40px;
+}
+
+.about-section.reverse {
+	flex-direction: row-reverse;
+}
+
+.about-text {
+	flex: 1;
+	padding: 20px;
+}
+
+
+.about-text p {
+	font-size: 16px;
+	line-height: 1.6;
+}
+
+.about-image {
+	flex: 1;
+	padding: 20px;
+
+}
+
+.about-image img {
+	max-width: 100%;
+	height: auto;
+	border-radius: 8px;
+} */
+
+/* Media Queries */
+/* @media (max-width: 1200px) {
+	.about-container {
+		padding: 10px;
+	}
+
+	.about-page .about-title {
+		font-size: 32px;
+	}
+
+	.about-text h2 {
+		font-size: 32px;
+	}
+
+	.about-text p {
+		font-size: 15px;
+	}
+}
+
+@media (max-width: 992px) {
+	.about-page .about-title {
+		font-size: 28px;
+	}
+
+	.about-text h2 {
+		font-size: 28px;
+	}
+
+	.about-text p {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 768px) {
+	.about-section {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.about-section.reverse {
+		flex-direction: column;
+	}
+
+	.about-text,
+	.about-image {
+		padding: 10px;
+	}
+
+	.about-page .about-title {
+		font-size: 24px;
+	}
+
+	.about-text h2 {
+		font-size: 24px;
+	}
+
+	.about-text p {
+		font-size: 14px;
+	}
+} */
+
+/* @media (max-width: 576px) {
+	.about-page .about-title {
+		font-size: 20px;
+	}
+
+	.about-text h2 {
+		font-size: 20px;
+	}
+
+	.about-text p {
+		font-size: 13px;
+	}
+} */
+
+/* @media (max-width: 375px) {
+
+
+	.about-page .about-title {
+		font-size: 18px;
+	}
+
+	.about-text h2 {
+		font-size: 18px;
+	}
+
+	.about-text p {
+		font-size: 12px;
+	}
+
+	.about-image img {
+		border-radius: 4px;
+	}
+} */

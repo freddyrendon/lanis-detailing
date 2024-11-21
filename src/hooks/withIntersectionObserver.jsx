@@ -13,9 +13,7 @@ const withIntersectionObserver = (WrappedComponent) => {
 			const animatedElements = document.querySelectorAll(".animated");
 			if (animatedElements.length > 0) {
 				elementsRef.current = Array.from(animatedElements); // Set elementsRef.current safely
-				console.log("Observed elements:", elementsRef.current);
-			} else {
-				console.warn("No elements found for observation.");
+				// console.log("Observed elements:", elementsRef.current);
 			}
 		}, []);
 

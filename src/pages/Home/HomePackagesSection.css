@@ -1,0 +1,30 @@
+.custom-plan-section {
+  background-color: #1a1a1a;
+  border-radius: 999px 999px 999px 999px;
+  padding: .5rem .5rem .5rem 1rem;
+}
+
+.custom-plan-title {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  margin-right: .4rem;
+}
+
+.custom-phone-number {
+  background-color: #056ced;
+  border-radius: 999px 999px 999px 999px;
+  padding: .3rem 1rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  font-size: 17px;
+  color: black;
+}
+
+.custom-phone-icon {
+  color: transparent;
+  stroke: black;
+  stroke-width: 30;
+  font-size: 25px;
+}

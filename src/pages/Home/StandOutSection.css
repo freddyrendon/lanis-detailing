@@ -1,0 +1,61 @@
+.standout-section-container {
+  background-image: linear-gradient(rgba(0, 0, 0, .7),
+      rgba(0, 0, 0)),
+    url(/images/why-choose-us-BG.png);
+  background-position: top center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.standout-header {
+  text-align: center;
+}
+
+
+
+.standout-gallery {
+  padding-block-start: 0131px;
+  gap: 20px 20px;
+  position: relative;
+}
+
+.standout-gallery>div>img {
+  height: auto;
+  max-width: 100%;
+}
+
+.standout-right-image-container {
+  margin: 051px 0 0;
+}
+
+.standout-center-image-container {
+  left: 315px;
+  top: 333px;
+  z-index: 1;
+  position: absolute;
+}
+
+.standout-left-image-container img,
+.standout-right-image-container img {
+  border-radius: 32px;
+}
+
+.standout-center-image-container img {
+  border-radius: 999px;
+}
+
+@media (max-width: 800px) {
+  .standout-card-container {
+    margin-top: 40px;
+  }
+
+  .standout-card.btm-card {
+    margin: 0;
+  }
+
+  .standout-gallery {
+    padding-block-start: 20px;
+  }
+
+
+}

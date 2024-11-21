@@ -1,0 +1,54 @@
+.topbar-content {
+	/* display: flex; */
+	/* justify-content: space-between; */
+	/* align-items: center; */
+	padding: 5rem 0;
+	background-image: url("/images/Hero-BG.png");
+	background-position: top center;
+	background-repeat: no-repeat;
+	background-size: 81%;
+	gap: 40px;
+}
+
+.topbar-image-container {
+	display: flex;
+	justify-content: flex-start;
+	max-width: 50%;
+}
+
+/* .topbar-description {
+	max-width: 50%;
+	text-align: left;
+	line-height: 1.5;
+	font-size: 1.15rem;
+	padding: 0 1rem;
+
+} */
+
+.topbar-content img {
+	width: 100%;
+	height: auto;
+}
+
+.topbar-button-container {
+	text-align: center;
+}
+
+
+
+@media (max-width: 767px) {
+	.topbar-content {
+		/* flex-direction: column; */
+		/* align-items: center; */
+		/* padding: 2rem 1rem; */
+		text-align: center;
+	}
+
+	.topbar-image-container {
+		max-width: 100%;
+		margin-bottom: 2rem;
+		justify-content: center;
+	}
+
+
+}

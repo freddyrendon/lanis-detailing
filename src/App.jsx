@@ -7,26 +7,29 @@ import {
 } from "react-router-dom";
 
 // Lazy loading components
-const Home = React.lazy(() => import("./components/pages/Home"));
-const Services = React.lazy(() => import("./components/pages/ServicesPage"));
+const Home = React.lazy(() => import("./pages/Home/Home"));
+const Services = React.lazy(() => import("./pages/Services/ServicesPage"));
 
-import "./css/animate.css";
-import "./css/reset.css";
-import About from "./components/pages/About";
-import FAQ from "./components/pages/FAQ";
-import Contact from "./components/pages/Contact";
-import AdminLoginPage from "./components/pages/AdminLoginPage";
-import AdminPage from "./components/pages/AdminPage";
-import { AuthProvider } from "./components/auth/AuthContext";
-import ProtectedRoute from "./components/auth/ProtectedRoute";
-import Navbar from "./components/sections/Navbar";
-import Footer from "./components/sections/Footer";
-import Cart from "./components/cart/Cart";
-import BookingPage from "./components/pages/BookingCalender";
-import BookingDetailsForm from "./components/pages/BookingForm";
-import BookingConfirmationPage from './components/pages/BookingConfirmationPage';
-import TermsAndConditions from "./components/pages/TermsAndConditions";
-import { CartProvider } from "./components/cart/CartContext";
+import AboutUsPage from "./pages/AboutUs/AboutUsPage";
+import FAQPage from "./pages/FAQ/FAQPage";
+import ContactPage from "./pages/ContactUs/ContactPage";
+import AdminLoginPage from "./pages/Admin/AdminLoginPage";
+import AdminPage from "./pages/Admin/AdminPage";
+import { AuthProvider } from "./context/AuthContext";
+import ProtectedRoute from "./auth/ProtectedRoute";
+import Navbar from "./sections/Navbar";
+import Footer from "./sections/Footer";
+import Cart from "./sections/CartModal";
+import BookingCalendar from "./pages/BookingCalendar/BookingCalendar";
+import BookingForm from "./pages/BookingForm/BookingForm";
+import BookingConfirmationPage from "./pages/BookingConfirmation/BookingConfirmationPage";
+import TermsAndConditions from "./pages/T&C/TermsAndConditions";
+import { CartProvider } from "./context/CartContext";
+import LoadingSpinner from "./components/shared-components/LoadingSpinner/LoadingSpinner";
+
+import "./styles/reset.css";
+import "./styles/animate.css";
+import "./styles/general.css";
 
 const ScrollToTop = ({ children }) => {
 	const { pathname } = useLocation();
@@ -48,6 +51,7 @@ const Layout = ({ children }) => {
 		<>
 			{!hideHeaderFooter && <Navbar />}
 			<main>{children}</main>
+
 			{!hideHeaderFooter && <Footer />}
 		</>
 	);
@@ -58,7 +62,7 @@ function App() {
 		<Router basename="/">
 			<CartProvider>
 				<AuthProvider>
-					<Suspense fallback={<div>Loading...</div>}>
+					<Suspense fallback={<LoadingSpinner />}>
 						<ScrollToTop>
 							<Routes>
 								{/* Admin Login and Protected Admin Page */}
@@ -74,15 +78,22 @@ function App() {
 										<Layout>
 											<Routes>
 												<Route path="/" element={<Home />} />
+
 												<Route path="/services" element={<Services />} />
-												<Route path="/about" element={<About />} />
-												<Route path="/faq" element={<FAQ />} />
-												<Route path="/contact" element={<Contact />} />
+												<Route path="/about" element={<AboutUsPage />} />
+												<Route path="/faq" element={<FAQPage />} />
+												<Route path="/contact" element={<ContactPage />} />
 												<Route path="/cart" element={<Cart />} />
-												<Route path="/bookings" element={<BookingPage />}></Route>
-												<Route path="/form" element={<BookingDetailsForm />}></Route>
-												<Route path="/booking-confirmation" element={<BookingConfirmationPage />}></Route>
-												<Route path="/terms-and-conditions" element={<TermsAndConditions />}></Route>
+												<Route
+													path="/bookings"
+													element={<BookingCalendar />}></Route>
+												<Route path="/form" element={<BookingForm />}></Route>
+												<Route
+													path="/booking-confirmation"
+													element={<BookingConfirmationPage />}></Route>
+												<Route
+													path="/terms-and-conditions"
+													element={<TermsAndConditions />}></Route>
 											</Routes>
 										</Layout>
 									}

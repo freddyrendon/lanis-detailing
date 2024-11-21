@@ -1,0 +1,36 @@
+.standout-card-container {
+  gap: 20px;
+}
+
+.standout-card {
+  border-radius: 24px 24px 24px 24px;
+  background-color: #056ced;
+  text-align: center;
+  padding-block-start: 14px;
+  padding-block-end: 14px;
+  padding-inline-start: 14px;
+  padding-inline-end: 14px;
+  height: 220px;
+  width: 220px;
+}
+
+.standout-card.top-card {
+  background-color: #ffffff3d;
+}
+
+.standout-card.btm-card {
+  margin: 48px 0 -48px;
+  color: black;
+}
+
+.standout-card img {
+  width: 30%;
+}
+
+.standout-card-description {
+  margin-top: 30px;
+}
+
+.standout-card-description h2 {
+  margin-bottom: .5rem;
+}

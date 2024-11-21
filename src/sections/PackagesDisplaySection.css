@@ -1,0 +1,233 @@
+.large-img-background>div>svg {
+	fill: #1a1a1a;
+}
+
+
+
+.pricing-section-wrapper {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	/* border: 2px solid orangered; */
+}
+
+
+
+.pricing-packages-container {
+	display: flex;
+	justify-content: center;
+	gap: 25px;
+}
+
+
+.pricing-section-cards {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 25px;
+	width: 100%;
+}
+
+.supreme-card,
+.elite-card,
+.prime-card {
+	border-radius: 24px 24px 24px 24px;
+	padding-block-start: 24px;
+	padding-block-end: 24px;
+	padding-inline-start: 24px;
+	padding-inline-end: 24px;
+	width: 100%;
+}
+
+
+
+.supreme-card {
+	background-color: #056ced;
+	background-image: url(/images/CardPricing-BG.png);
+	background-position: top left;
+	background-repeat: no-repeat;
+	background-size: contain;
+	/* width: 40%; */
+	color: black;
+}
+
+
+.supreme-icon-container img {
+	width: 32%;
+}
+
+.supreme-header {
+	margin-top: 70px;
+}
+
+.supreme-checklist {
+	margin: 35px 0;
+
+}
+
+.supreme-list-item {
+	margin-bottom: 20px;
+}
+
+.checklist-icon {
+	font-size: 16px;
+	margin-right: .5rem;
+}
+
+.bold-list-item {
+	font-weight: bold;
+	text-decoration: underline;
+	text-decoration-style: double;
+	text-underline-offset: 3px;
+}
+
+.package-footer {
+	border-top: 1px solid;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 15px;
+}
+
+.supreme-button {
+	background: black;
+	color: #056ced;
+}
+
+.inCart-supreme-button {
+	border: 2px solid black;
+	color: black;
+}
+
+.supreme-button:hover {
+	color: white;
+}
+
+.supreme-price {
+	font-size: 30px;
+	font-weight: 800;
+	margin-block-start: 0;
+	margin-block-end: 0;
+}
+
+
+
+.elite-prime-container {
+	display: flex;
+	flex-direction: column;
+	gap: 25px;
+	width: 100%;
+}
+
+
+.elite-card {
+	background-color: #1a1a1a9d;
+	background-image: url(/images/CardPricing3.png);
+	background-position: top right;
+	background-repeat: no-repeat;
+}
+
+.elite-top-section {
+	display: flex;
+	text-align: center;
+	gap: 20px;
+	width: 100%;
+}
+
+.elite-icon-container img {
+	border-radius: 50%;
+}
+
+
+.elite-checklist {
+	display: grid;
+	margin: 20px 0;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 10px 30px;
+	text-wrap: nowrap;
+	padding: 0 30px;
+}
+
+.prime-card {
+	background-color: #ffffff3d;
+}
+
+.supreme-content-wrapper {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.prime-header {
+	text-align: center;
+}
+
+
+@media (max-width: 1030px) {
+
+	.pricing-section-header,
+	.pricing-section-cards,
+	.elite-prime-container,
+	.elite-top-section {
+		flex-direction: column;
+		align-items: center;
+	}
+
+
+	.elite-checklist {
+		grid-template-columns: 1fr;
+		text-wrap: wrap;
+	}
+
+	.elite-list-item {
+		text-align: center;
+		width: 100%;
+	}
+
+	.pricing-section-wrapper {
+		justify-content: center;
+	}
+
+	.supreme-card,
+	.elite-card,
+	.prime-card {
+		text-align: center;
+		padding-block-start: 14px;
+		padding-block-end: 14px;
+		padding-inline-start: 14px;
+		padding-inline-end: 14px;
+	}
+
+	.supreme-list-item {
+		margin-bottom: 10px;
+	}
+
+	.supreme-checklist {
+		margin: 20px 0;
+	}
+
+	.supreme-list-item {
+		margin-bottom: 10px;
+	}
+
+	.custom-plan-section {
+		flex-direction: row;
+		margin-bottom: 20px;
+	}
+
+	.custom-phone-number {
+		text-align: center;
+		/* padding: .3rem 1rem; */
+		text-wrap: nowrap;
+
+	}
+
+	.supreme-card {
+		background-size: 80%;
+	}
+
+	.supreme-icon-container img {
+		width: 25%;
+	}
+
+}

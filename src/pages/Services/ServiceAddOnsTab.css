@@ -1,0 +1,89 @@
+.addon-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.625rem, 1fr));
+  gap: 1.25rem;
+  padding: 1.25rem;
+  /* border: 2px solid rebeccapurple; */
+  width: 100%;
+}
+
+
+.addon-card {
+  padding: .625rem;
+  /* background-color: #1a1a1a; */
+  background-color: #ffffff3d;
+  border-radius: 24px 24px 24px 24px;
+}
+
+.addon-icon {
+  width: 3rem;
+  height: 3rem;
+}
+
+.addon-title {
+  margin-top: .625rem;
+  font-size: 1.1rem;
+}
+
+.addon-desc {
+  font-size: 1rem;
+  text-align: center;
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* text-align: center; */
+}
+
+.addon-text {
+  /* text-align: center; */
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.addon-text button {
+  margin-top: 10px;
+}
+
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.card-price {
+  /* color: black; */
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+
+@media (max-width: 768px) {
+  .addon-title {
+    font-size: 0.9rem;
+  }
+
+  .addon-text .addon-price {
+    font-size: 1rem;
+  }
+
+  .addon-text button {
+    padding: .5rem 1.375rem;
+  }
+
+  .addon-card {
+    padding: .5rem;
+    /* background-color: #1a1a1a; */
+
+  }
+
+  /* .addon-icon {
+    display: none;
+  } */
+}

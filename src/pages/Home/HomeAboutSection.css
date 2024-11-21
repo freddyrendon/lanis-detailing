@@ -1,0 +1,51 @@
+.about-us-content {
+  background-image: linear-gradient(rgba(0, 0, 0, .7),
+      rgba(0, 0, 0)),
+    url(/images/Bg-1.png);
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* .home-about-content {
+  padding-top: 5rem;
+  background-image: url(/images/About-Us-BG-1.png);
+  background-position: bottom right;
+  background-repeat: no-repeat;
+  background-size: contain;
+} */
+
+
+.home-about-right {
+  max-width: 50%;
+  text-align: left;
+  line-height: 1.5;
+  font-size: 1.15rem;
+  padding: 0 1rem;
+}
+
+.home-about-title {
+  color: #056ced;
+  text-transform: uppercase;
+}
+
+
+@media (max-width: 767px) {
+  .home-about-content {
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+
+
+  .home-about-right {
+    max-width: 100%;
+    padding: 0;
+    text-align: center;
+  }
+
+
+
+}
