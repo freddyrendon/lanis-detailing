@@ -20,7 +20,7 @@ const socialIcons = [
 
 const footerLinks = links.map((link) => (
 	<li key={link.name} className="footer-link">
-		<Link to={link.path} onClick={() => setMenuOpen(false)}>
+		<Link to={link.path}>
 			{link.name}
 		</Link>
 	</li>
