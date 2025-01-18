@@ -27,11 +27,14 @@
 
 
 .service-card-icon-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   min-width: 30%;
   max-width: 35%;
+  margin: 0 auto;
   align-self: flex-start;
 }
-
 
 .service-card-title {
   font-size: 24px;
@@ -66,6 +69,7 @@
   border-radius: 16px;
   height: auto;
   max-width: 85%;
+  object-fit: contain;
 }
 
 /* Make it responsive for smaller screens */
