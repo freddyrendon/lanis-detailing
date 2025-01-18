@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useEffect }from "react";
 import { useNavigate, useLocation } from "react-router-dom";
+import { useCart } from "context/CartContext"
 import "./BookingConfirmation.css";
 import RedirectToHome from "components/shared-components/RedirectToHome";
 import PageWrapper from "components/shared-components/PageWrapper";
@@ -8,10 +9,14 @@ const BookingConfirmationPage = () => {
 	const navigate = useNavigate();
 	const location = useLocation();
 	const bookingDetails = location.state?.bookingDetails;
+	const { removeAllItemsFromCart } = useCart(); // Destructure removeAllItemsFromCart
 
 	// const handleHomeRedirect = () => {
 	// 	; // Redirect to home page
 	// };
+	useEffect(() => {
+		removeAllItemsFromCart(); // Clear the cart items
+	}, [removeAllItemsFromCart]);
 
 	if (!bookingDetails) {
 		return <p>No booking details found.</p>;
