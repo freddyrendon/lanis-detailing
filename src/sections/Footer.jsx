@@ -14,7 +14,7 @@ import { links } from "data/util";
 const socialIcons = [
 	{ logo: faFacebook, name: "Facebook" },
 	{ logo: faYoutube, name: "Youtube" },
-	{ logo: faTwitter, name: "Twitter" },
+	// { logo: faTwitter, name: "Twitter" },
 	{ logo: faInstagram, name: "Instagram" },
 ];
 
