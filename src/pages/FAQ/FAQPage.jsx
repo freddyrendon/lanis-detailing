@@ -65,5 +65,4 @@ const FAQPage = () => {
 		</BackgroundImageComponent>
 	);
 };
-
 export default FAQPage;
