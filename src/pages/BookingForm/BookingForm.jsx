@@ -270,8 +270,8 @@ const BookingDetailsForm = () => {
 								required
 							/>
 							<label>
-								I agree to the Terms & Conditions{" "}
-								<a href="/terms-and-conditions">Terms of Service</a>
+								I agree to the {" "}
+								<a href="/terms-and-conditions">Terms & Conditions</a>
 							</label>
 						</div>
 					</div>

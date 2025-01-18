@@ -9,7 +9,16 @@
   font-size: 18px;
 }
 
+.terms-box a {
+  color: #056ced;
+  text-decoration: underline;
+  font-weight: bold;
+}
 
+.terms-box a:hover {
+  color: #3789f1;
+  text-decoration: none;
+}
 
 
 .booking-form {
