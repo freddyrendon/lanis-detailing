@@ -11,7 +11,7 @@ const FAQPage = () => {
 	const handleIconClick = (event) => {
 		// Prevent the event from propagating
 		event.stopPropagation();
-
+		console.log(event);
 		// Find the checkbox using the custom data attribute
 		const checkboxId = event.currentTarget.getAttribute("data-target");
 		const checkbox = document.getElementById(checkboxId);
