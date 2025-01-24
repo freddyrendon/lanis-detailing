@@ -2,6 +2,7 @@
 import React from "react";
 import { Helmet } from "react-helmet";
 import { faqs } from "data/util";
+import { Link } from "react-router-dom";
 import "./FAQPage.css";
 import PageWrapper from "components/shared-components/PageWrapper";
 import BackgroundImageComponent from "components/shared-components/BackgroundImageComponent";
@@ -37,7 +38,7 @@ const FAQPage = () => {
 				<h3 className="faq-header">
 					Below you'll find answers to the most common questions you may have on
 					our services. If you still can't fint the answer you're looking for,
-					just <a href="/contact">Contact us!</a>
+					just <Link to="/contact">Contact us!</Link>
 				</h3>
 				<ul className="m-d expand-list faq-item">
 					{faqs.map((item, idx) => (
@@ -64,5 +65,4 @@ const FAQPage = () => {
 		</BackgroundImageComponent>
 	);
 };
-
 export default FAQPage;
