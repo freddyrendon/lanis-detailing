@@ -205,7 +205,7 @@ export const addOns = [
 		icon: "/images/seat.svg",
 		title: "Child Car Seat Cleaning",
 		text: "Steam clean and disinfect with steam and no harsh chemicals.",
-		price: 75.0,
+		price: 25.0,
 	},
 ];
 
