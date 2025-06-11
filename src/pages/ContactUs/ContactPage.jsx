@@ -34,7 +34,7 @@ const ContactPage = () => {
 									<i className="fa fa-phone" aria-hidden="true"></i>
 								</div>
 								<p className="contact-us-icon-label">Phone</p>
-								<a href="tel:718555555">(718) 555-5555</a>
+								<a href="tel:3474586459">(347) 458-6459</a>
 							</div>
 
 							<div className="contact-us-icon-container">

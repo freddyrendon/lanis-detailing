@@ -20,7 +20,7 @@ const HomePackagesSection = () => {
 							<span className="custom-phone-icon">
 								<FontAwesomeIcon icon={faPhone} aria-hidden="true" />
 							</span>
-							<span className="custom-phone-number">(917) 555-5555</span>
+							<span className="custom-phone-number">(347) 458-6459</span>
 						</div>
 					</div>
 				</div>
