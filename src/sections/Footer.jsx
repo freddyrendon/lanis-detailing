@@ -38,6 +38,7 @@ const Footer = () => {
 						sizes="(max-width: 407px) 100vw, 407px"
 					/>
 				</div>
+				<ul className="footer-links">{footerLinks}</ul>
 			</div>
 		</div>
 		// <div className="ekit-template-content-markup ekit-template-content-footer ekit-template-content-theme-support">
