@@ -42,7 +42,7 @@ const ContactPage = () => {
 									<i className="fa fa-envelope" aria-hidden="true"></i>
 								</div>
 								<p className="contact-us-icon-label">Email</p>
-								<a href="mailto:test123@aa.io">test123@aa.io</a>
+								<a href="mailto:lanisdetailing@gmail.com">lanisdetailing@gmail.com</a>
 							</div>
 
 							<div className="contact-us-icon-container">
