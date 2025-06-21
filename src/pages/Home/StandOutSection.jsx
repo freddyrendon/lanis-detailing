@@ -18,7 +18,7 @@ const StandOutSection = () => {
 				</div>
 
 				<StandOutDisplaySection />
-				<div className="standout-gallery center-section">
+				{/* <div className="standout-gallery center-section">
 					<div className="standout-left-image-container animated fadeInLeft">
 						<img
 							loading="lazy"
@@ -51,9 +51,9 @@ const StandOutSection = () => {
 							"
 							sizes="(max-width: 200px) 100vw, 200px"
 						/>
-					</div>
+					</div> */}
 
-					<div className="standout-right-image-container animated fadeInRight">
+					{/* <div className="standout-right-image-container animated fadeInRight">
 						<img
 							loading="lazy"
 							decoding="async"
@@ -68,8 +68,8 @@ const StandOutSection = () => {
 							"
 							sizes="(max-width: 597px) 100vw, 597px"
 						/>
-					</div>
-				</div>
+					</div> */}
+				{/* </div> */}
 			</div>
 		</div>
 	);

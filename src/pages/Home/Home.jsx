@@ -6,6 +6,7 @@ import HomeServicesSection from "./HomeServicesSection";
 import HomePackagesSection from "./HomePackagesSection";
 import StandOutSection from "./StandOutSection";
 import WeatherWidget from "./WeatherWidget";
+import InstagramFeed from "./InstagramWidget";
 
 const Home = () => {
 	return (
@@ -28,6 +29,7 @@ const Home = () => {
 				<HomeServicesSection />
 				<HomePackagesSection />
 				<StandOutSection />
+				<InstagramFeed />
 			</div>
 		</div>
 	);

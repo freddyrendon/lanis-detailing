@@ -1,0 +1,23 @@
+.instagram-widget-wrapper {
+  margin-top: 80px; /* pushes it away from the section above */
+  margin-bottom: 40px;
+  padding: 0 16px;
+  z-index: 0;
+  position: relative;
+}
+
+.elfsight-app-7bf492f4-4aae-4056-97a3-519ebc14e045 {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Not guaranteed to work long-term — for testing only */
+a[href*="elfsight.com"] {
+  display: none !important;
+}
+
+div[class*="eapps-widget-footer"] {
+  display: none !important;
+}
