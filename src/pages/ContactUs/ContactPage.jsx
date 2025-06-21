@@ -45,6 +45,7 @@ const ContactPage = () => {
 								<a href="mailto:lanisdetailing@gmail.com">lanisdetailing@gmail.com</a>
 							</div>
 
+
 							<div className="contact-us-icon-container">
 								<div className="contact-us-icon">
 									<i className="fa fa-clock" aria-hidden="true"></i>
