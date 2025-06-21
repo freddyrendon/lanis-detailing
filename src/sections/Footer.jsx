@@ -38,18 +38,6 @@ const Footer = () => {
 						sizes="(max-width: 407px) 100vw, 407px"
 					/>
 				</div>
-				<ul className="footer-links">{footerLinks}</ul>
-				<div className="footer-social-icons">
-					{socialIcons.map((icon, idx) => (
-						<Link
-							key={idx}
-							className="footer-social-icon"
-							to={`https://${icon.name.toLowerCase()}.com`}>
-							{/* <span className="elementor-screen-only">{icon.name}</span> */}
-							<FontAwesomeIcon icon={icon.logo} aria-hidden="true" />
-						</Link>
-					))}
-				</div>
 			</div>
 		</div>
 		// <div className="ekit-template-content-markup ekit-template-content-footer ekit-template-content-theme-support">
