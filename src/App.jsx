@@ -6,20 +6,26 @@ import {
 	useLocation,
 } from "react-router-dom";
 
-// Lazy loading components
+// Each page is its own chunk, loaded when its route is visited
 const Home = React.lazy(() => import("./pages/Home/Home"));
 const Services = React.lazy(() => import("./pages/Services/ServicesPage"));
+const AboutUsPage = React.lazy(() => import("./pages/AboutUs/AboutUsPage"));
+const FAQPage = React.lazy(() => import("./pages/FAQ/FAQPage"));
+const ContactPage = React.lazy(() => import("./pages/ContactUs/ContactPage"));
+const Cart = React.lazy(() => import("./sections/CartModal"));
+const BookingCalendar = React.lazy(() =>
+	import("./pages/BookingCalendar/BookingCalendar")
+);
+const BookingForm = React.lazy(() => import("./pages/BookingForm/BookingForm"));
+const BookingConfirmationPage = React.lazy(() =>
+	import("./pages/BookingConfirmation/BookingConfirmationPage")
+);
+const TermsAndConditions = React.lazy(() =>
+	import("./pages/T&C/TermsAndConditions")
+);
 
-import AboutUsPage from "./pages/AboutUs/AboutUsPage";
-import FAQPage from "./pages/FAQ/FAQPage";
-import ContactPage from "./pages/ContactUs/ContactPage";
 import Navbar from "./sections/Navbar";
 import Footer from "./sections/Footer";
-import Cart from "./sections/CartModal";
-import BookingCalendar from "./pages/BookingCalendar/BookingCalendar";
-import BookingForm from "./pages/BookingForm/BookingForm";
-import BookingConfirmationPage from "./pages/BookingConfirmation/BookingConfirmationPage";
-import TermsAndConditions from "./pages/T&C/TermsAndConditions";
 import { CartProvider } from "./context/CartContext";
 import LoadingSpinner from "./components/shared-components/LoadingSpinner/LoadingSpinner";
 

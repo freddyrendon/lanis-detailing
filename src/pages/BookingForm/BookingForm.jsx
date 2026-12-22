@@ -7,8 +7,8 @@ import "./BookingForm.css";
 import RedirectToHome from "components/shared-components/RedirectToHome";
 
 import PageWrapper from "components/shared-components/PageWrapper";
-import cities from "cities";
 import { servicedZipCodes } from "data/util";
+import { servicedZipToCity } from "data/servicedZipToCity";
 
 const BookingDetailsForm = () => {
 	const location = useLocation();
@@ -49,7 +49,7 @@ const BookingDetailsForm = () => {
 				date: bookingDetails.date || "",
 				time: bookingDetails.time || "",
 				zip: bookingDetails.zip || "",
-				city: cities.zip_lookup(bookingDetails.zip)?.city,
+				city: servicedZipToCity[bookingDetails.zip],
 				subtotal: subtotal.toFixed(2),
 				total: total.toFixed(2),
 				payLater: (total - prevFormData.payNow).toFixed(2),
@@ -75,7 +75,7 @@ const BookingDetailsForm = () => {
 	}, []);
 
 	const cityList = servicedZipCodes
-		.map((zip) => cities.zip_lookup(zip)?.city) // Map each ZIP to its city
+		.map((zip) => servicedZipToCity[zip]) // Map each ZIP to its city
 		.filter(Boolean); // Remove any undefined values
 
 	// Remove duplicates to get unique city names
