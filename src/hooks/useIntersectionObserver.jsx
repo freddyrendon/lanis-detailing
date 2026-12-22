@@ -19,7 +19,6 @@ const useIntersectionObserver = (options) => {
 				elementsRef.current = Array.from(animatedElements);
 				elementsRef.current.forEach((element) => {
 					if (element) observer.observe(element);
-					// console.log("Observing:", element);
 				});
 			} else {
 				console.warn("No elements found to observe.");
