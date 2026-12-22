@@ -1,4 +1,3 @@
-import React from "react";
 import { services } from "data/util";
 import "./ServicesDisplaySection.css";
 import ItemButton from "components/shared-components/ItemButton";

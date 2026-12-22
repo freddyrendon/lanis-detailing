@@ -20,9 +20,11 @@ module.exports = {
 	plugins: ["react-refresh"],
 	rules: {
 		"react/jsx-no-target-blank": "off",
-		"react-refresh/only-export-components": [
-			"warn",
-			{ allowConstantExport: true },
-		],
+		// The project doesn't use PropTypes
+		"react/prop-types": "off",
+		// Dev-only hot-reload hint. Sections export components wrapped in
+		// withIntersectionObserver() and CartContext exports a hook, which
+		// this rule can't recognize as components.
+		"react-refresh/only-export-components": "off",
 	},
 };

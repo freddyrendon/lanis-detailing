@@ -1,4 +1,3 @@
-import React from "react";
 import "./T&C.css";
 import PageWrapper from "components/shared-components/PageWrapper";
 const TermsAndConditions = () => {
@@ -9,7 +8,7 @@ const TermsAndConditions = () => {
 				<section className="terms-section">
 					<h2>1. Service Overview</h2>
 					<p>
-						At Lani's Auto Detailing, we are dedicated to providing exceptional
+						At Lani&apos;s Auto Detailing, we are dedicated to providing exceptional
 						car detailing services. Our offerings include:
 					</p>
 					<ul>
@@ -152,7 +151,7 @@ const TermsAndConditions = () => {
 			<footer>
 				<p>
 					By using our services, you acknowledge that you have read, understood,
-					and agree to these Terms and Conditions. Thank you for choosing Lani's
+					and agree to these Terms and Conditions. Thank you for choosing Lani&apos;s
 					Auto Detailing!
 				</p>
 			</footer>

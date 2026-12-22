@@ -1,8 +1,7 @@
-import React, { useEffect }from "react";
+import { useEffect }from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useCart } from "context/CartContext"
 import "./BookingConfirmation.css";
-import RedirectToHome from "components/shared-components/RedirectToHome";
 import PageWrapper from "components/shared-components/PageWrapper";
 
 const BookingConfirmationPage = () => {
@@ -60,7 +59,7 @@ const BookingConfirmationPage = () => {
 					</p>
 				</div>
 				<div className="confirmation-item">
-					<p className="detail-item">We'll see you at:</p>
+					<p className="detail-item">We&apos;ll see you at:</p>
 					<p>{bookingDetails.street}</p>
 					<p className="detail-item">
 						{bookingDetails.city},{bookingDetails.state} {bookingDetails.zip}

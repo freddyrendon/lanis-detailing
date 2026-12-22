@@ -1,22 +1,7 @@
-import React from "react";
 import { Link } from "react-router-dom";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-	faFacebook,
-	faYoutube,
-	faTwitter,
-	faInstagram,
-} from "@fortawesome/free-brands-svg-icons";
 
 import "./Footer.css";
 import { links } from "data/util";
-
-const socialIcons = [
-	{ logo: faFacebook, name: "Facebook" },
-	{ logo: faYoutube, name: "Youtube" },
-	// { logo: faTwitter, name: "Twitter" },
-	{ logo: faInstagram, name: "Instagram" },
-];
 
 const footerLinks = links.map((link) => (
 	<li key={link.name} className="footer-link">

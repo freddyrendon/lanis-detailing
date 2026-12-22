@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import withIntersectionObserver from "hooks/withIntersectionObserver";
 
@@ -19,7 +18,7 @@ const HomeAboutSection = () => {
 				</h2>{" "}
 				<div className="animated fadeInRight">
 					<p>
-						At Lani's, we're not just in the business of auto detailing - we're
+						At Lani&apos;s, we&apos;re not just in the business of auto detailing - we&apos;re
 						in the business of passion. Our team of dedicated car enthusiasts
 						brings together years of experience and a shared love for all things
 						automotive. From classic cars to modern marvels, we treat every

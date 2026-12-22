@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet";
 import PackagesDisplaySection from "sections/PackagesDisplaySection";
 import ServicesDisplaySection from "sections/ServicesDisplaySection";
@@ -29,14 +29,14 @@ const ServicesPage = () => {
 		if (location.state?.homeActiveTab) {
 			setActiveTab(location.state.homeActiveTab);
 		}
-	}, []);
+	}, [location.state?.homeActiveTab]);
 
 	return (
 		<BackgroundImageComponent
 			imageUrl={"/images/slider1.jpg"}
 			sectionTitle={"Services"}>
 			<Helmet>
-				<title>Services | Lani's Auto Detailing</title>
+				<title>Services | Lani&apos;s Auto Detailing</title>
 				<meta
 					name="description"
 					content="Explore our range of services to meet your needs."

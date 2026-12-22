@@ -1,6 +1,4 @@
-import React from "react";
 import { addOns } from "data/util";
-import { useCart } from "context/CartContext";
 import "./ServiceAddOnsTab.css";
 import { motion } from "framer-motion";
 import ItemButton from "components/shared-components/ItemButton";

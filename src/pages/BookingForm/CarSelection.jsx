@@ -1,5 +1,5 @@
 import LoadingSpinner from "components/shared-components/LoadingSpinner/LoadingSpinner";
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 const CarSelection = ({ onChange }) => {
 	const [year, setYear] = useState("");

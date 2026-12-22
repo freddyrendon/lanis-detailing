@@ -1,4 +1,4 @@
-import { useContext, useEffect } from "react";
+import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { useCart } from "context/CartContext";
 
@@ -10,7 +10,7 @@ const RedirectToHome = (props) => {
 		if (cartItems.length === 0) {
 			navigate("/");
 		}
-	}, [cartItems]);
+	}, [cartItems, navigate]);
 
 	return props.children;
 };
