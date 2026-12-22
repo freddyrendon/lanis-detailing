@@ -1,4 +1,3 @@
-import React from "react";
 import { standouts } from "data/util";
 import "./StandOutDisplaySection.css";
 

@@ -1,4 +1,3 @@
-import React from "react";
 import withIntersectionObserver from "hooks/withIntersectionObserver";
 
 import "./StandOutSection.css";

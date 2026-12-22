@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "react-router-dom";
 import withIntersectionObserver from "hooks/withIntersectionObserver";
 import "./TopbarSection.css";
@@ -9,7 +8,7 @@ const TopbarSection = () => {
 			<div className="section-wrapper topbar-content just-between-items-center">
 				<div className="topbar-image-container animated fadeInLeft">
 					<img
-						fetchpriority="high"
+						fetchPriority="high"
 						decoding="async"
 						src="/images/blue-ferrari.svg"
 						alt=""
@@ -19,7 +18,7 @@ const TopbarSection = () => {
 
 				<div className="section-paragraph animated fadeInRight">
 					<p>
-						At Lani's, convenience meets luxury as we bring our elite mobile
+						At Lani&apos;s, convenience meets luxury as we bring our elite mobile
 						detailing services directly to your doorstep in Brooklyn and Queens.
 						Experience the finest in automotive care without leaving the comfort
 						of your home or office. From comprehensive interior rejuvenation to

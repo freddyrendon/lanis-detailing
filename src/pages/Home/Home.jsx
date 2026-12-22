@@ -1,4 +1,3 @@
-import React from "react";
 import { Helmet } from "react-helmet";
 import TopbarSection from "./TopbarSection";
 import HomeAboutSection from "./HomeAboutSection";
@@ -12,7 +11,7 @@ const Home = () => {
 	return (
 		<div>
 			<Helmet>
-				<title>Lani's Auto Detailing</title>
+				<title>Lani&apos;s Auto Detailing</title>
 				<meta
 					name="description"
 					content="Welcome to the home page of our website. Discover more about us and our services."

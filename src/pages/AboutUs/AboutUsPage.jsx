@@ -1,4 +1,3 @@
-import React from "react";
 import { Helmet } from "react-helmet";
 import "./AboutUsPage.css";
 import PageWrapper from "components/shared-components/PageWrapper";
@@ -12,7 +11,7 @@ const AboutUsPage = () => {
 			imageUrl={"/images/Bg-1.png"}
 			sectionTitle={"About Us"}>
 			<Helmet>
-				<title>About Us | Lani's Auto Detailing</title>
+				<title>About Us | Lani&apos;s Auto Detailing</title>
 				<meta
 					name="description"
 					content="Learn more about Lani Auto Detailing, our mission, and our team."

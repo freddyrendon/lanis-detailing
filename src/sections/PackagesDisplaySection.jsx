@@ -1,14 +1,11 @@
-import React from "react";
 import withIntersectionObserver from "hooks/withIntersectionObserver";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCheck } from "@fortawesome/free-solid-svg-icons";
 import "./PackagesDisplaySection.css";
 import { supreme, elite, prime } from "data/util";
-import { useCart } from "context/CartContext.jsx";
 import ItemButton from "components/shared-components/ItemButton";
 
 const PackagesDisplaySection = () => {
-	const { addItemToCart } = useCart();
 	return (
 		<div className="pricing-section-cards section-wrapper">
 			<div className="supreme-card animated fadeInLeft">

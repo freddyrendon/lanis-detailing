@@ -1,5 +1,4 @@
 //
-import React from "react";
 import { Helmet } from "react-helmet";
 import { faqs } from "data/util";
 import { Link } from "react-router-dom";
@@ -27,7 +26,7 @@ const FAQPage = () => {
 			sectionTitle={"FAQs"}>
 			<PageWrapper wrapper={"column-section-container"}>
 				<Helmet>
-					<title>FAQ | Lani's Auto Detailing</title>
+					<title>FAQ | Lani&apos;s Auto Detailing</title>
 					<meta
 						name="description"
 						content="Find answers to common questions about our auto detailing services."
@@ -35,8 +34,8 @@ const FAQPage = () => {
 				</Helmet>
 				{/* <h2 className="main-page-title"></h2> */}
 				<h3 className="faq-header">
-					Below you'll find answers to the most common questions you may have on
-					our services. If you still can't fint the answer you're looking for,
+					Below you&apos;ll find answers to the most common questions you may have on
+					our services. If you still can&apos;t fint the answer you&apos;re looking for,
 					just <Link to="/contact">Contact us!</Link>
 				</h3>
 				<ul className="m-d expand-list faq-item">

@@ -1,10 +1,9 @@
-import React, { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import emailjs from "emailjs-com";
 import CarSelection from "./CarSelection";
 import "./BookingForm.css";
 
-import RedirectToHome from "components/shared-components/RedirectToHome";
 
 import PageWrapper from "components/shared-components/PageWrapper";
 import { servicedZipCodes } from "data/util";

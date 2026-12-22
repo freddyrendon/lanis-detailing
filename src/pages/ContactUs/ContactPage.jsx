@@ -1,5 +1,4 @@
 import PageWrapper from "components/shared-components/PageWrapper";
-import React from "react";
 import { Helmet } from "react-helmet";
 import "./ContactPage.css";
 import BackgroundImageComponent from "components/shared-components/BackgroundImageComponent";
@@ -11,7 +10,7 @@ const ContactPage = () => {
 			sectionTitle={"Contact Us"}>
 			<PageWrapper wrapper={"column-section-container"}>
 				<Helmet>
-					<title>Contact Us | Lani's Auto Detailing</title>
+					<title>Contact Us | Lani&apos;s Auto Detailing</title>
 					<meta
 						name="description"
 						content="Get in touch with us for more information about our auto detailing services or to schedule an appointment."
@@ -23,9 +22,9 @@ const ContactPage = () => {
 						<div className="contact-left-header">
 							<h2>Get In Touch</h2>
 							<p>
-								We'd love to hear from you!
+								We&apos;d love to hear from you!
 								<br />
-								<span>Here's how you can reach us...</span>
+								<span>Here&apos;s how you can reach us...</span>
 							</p>
 						</div>
 						<div className="contact-info">

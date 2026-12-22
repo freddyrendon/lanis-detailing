@@ -1,9 +1,8 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import Calendar from "react-calendar";
 import "./BookingCalendar.css";
 import { useNavigate, Link } from "react-router-dom";
 import { useCart } from "context/CartContext";
-import RedirectToHome from "components/shared-components/RedirectToHome";
 import { servicedZipCodes } from "data/util";
 import { motion } from "framer-motion";
 import ModalWrapper from "components/shared-components/ModalWrapper/ModalWrapper";
@@ -13,7 +12,6 @@ const BookingPage = () => {
 	const [time, setTime] = useState("");
 	const [zip, setZip] = useState("");
 	const [serviceDetailsCollapsed, setServiceDetailsCollapsed] = useState(false);
-	const [isZipValid, setIsZipValid] = useState(false);
 	const [modalVisible, setModalVisible] = useState(false);
 
 	const { cartItems } = useCart(); // Access cart items
@@ -23,11 +21,8 @@ const BookingPage = () => {
 		const timer = setTimeout(() => {
 			if (zip.length === 5 && !isZipCodeServiced(zip)) {
 				setModalVisible(true);
-				setIsZipValid(false);
-			} else if (zip.length === 5 && isZipCodeServiced(zip)) {
-				setIsZipValid(true);
 			}
-		}, 300); // waits 500ms after the last keystroke
+		}, 300); // waits 300ms after the last keystroke
 
 		return () => clearTimeout(timer); // clears the timeout if user types again
 	}, [zip]);
@@ -204,7 +199,7 @@ const BookingPage = () => {
 					initial={{ x: "-100%" }}
 					animate={{ x: 0 }}
 					transition={{ duration: 0.5 }}>
-					<h2>We're sorry</h2>
+					<h2>We&apos;re sorry</h2>
 					<p>
 						{" "}
 						This zip code is outside our service area.

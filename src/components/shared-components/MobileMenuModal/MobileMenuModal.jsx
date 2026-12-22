@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import "./MobileMenuModal.css";
 import { links } from "data/util.js";
-import React from "react";
 
 const MobileMenuModal = ({ setMenuOpen }) => {
 	const menuLinks = links.map((link) => (

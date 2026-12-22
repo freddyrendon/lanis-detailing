@@ -1,4 +1,3 @@
-import React from "react";
 
 const PageWrapper = ({ children, wrapper, container }) => {
 	return (
