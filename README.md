@@ -65,10 +65,10 @@ src/
 
 | | Change |
 |---|---|
-| Security | Removed a placeholder admin login with credentials in the frontend ([#11](../../pull/11)), stopped logging customer booking data to the console ([#12](../../pull/12)), fixed all 14 `npm audit` vulnerabilities by upgrading Vite and React Router ([#13](../../pull/13)) |
-| Performance | Main JavaScript bundle **4.6 MB → 392 kB** by replacing a full US ZIP database with a lookup of served ZIPs and lazy-loading every page ([#16](../../pull/16)) |
-| Code quality | ESLint **116 problems → 0** ([#17](../../pull/17)), removed unused dependencies and files ([#14](../../pull/14), [#15](../../pull/15)) |
-| Tooling | CI on every pull request ([#18](../../pull/18)), social link previews ([#19](../../pull/19)) |
+| Security | Removed a placeholder admin login with credentials in the frontend ([#11](https://github.com/freddyrendon/lanis-detailing/pull/11)), stopped logging customer booking data to the console ([#12](https://github.com/freddyrendon/lanis-detailing/pull/12)), fixed all 14 `npm audit` vulnerabilities by upgrading Vite and React Router ([#13](https://github.com/freddyrendon/lanis-detailing/pull/13)) |
+| Performance | Main JavaScript bundle **4.6 MB → 392 kB** by replacing a full US ZIP database with a lookup of served ZIPs and lazy-loading every page ([#16](https://github.com/freddyrendon/lanis-detailing/pull/16)) |
+| Code quality | ESLint **116 problems → 0** ([#17](https://github.com/freddyrendon/lanis-detailing/pull/17)), removed unused dependencies and files ([#14](https://github.com/freddyrendon/lanis-detailing/pull/14), [#15](https://github.com/freddyrendon/lanis-detailing/pull/15)) |
+| Tooling | CI on every pull request ([#18](https://github.com/freddyrendon/lanis-detailing/pull/18)), social link previews ([#19](https://github.com/freddyrendon/lanis-detailing/pull/19)) |
 
 ## Team
 
