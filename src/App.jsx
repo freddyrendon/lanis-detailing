@@ -13,10 +13,6 @@ const Services = React.lazy(() => import("./pages/Services/ServicesPage"));
 import AboutUsPage from "./pages/AboutUs/AboutUsPage";
 import FAQPage from "./pages/FAQ/FAQPage";
 import ContactPage from "./pages/ContactUs/ContactPage";
-import AdminLoginPage from "./pages/Admin/AdminLoginPage";
-import AdminPage from "./pages/Admin/AdminPage";
-import { AuthProvider } from "./context/AuthContext";
-import ProtectedRoute from "./auth/ProtectedRoute";
 import Navbar from "./sections/Navbar";
 import Footer from "./sections/Footer";
 import Cart from "./sections/CartModal";
@@ -41,37 +37,22 @@ const ScrollToTop = ({ children }) => {
 	return children || null;
 };
 
-// Component to conditionally render Navbar and Footer
-const Layout = ({ children }) => {
-	const location = useLocation();
-	const hideHeaderFooter =
-		location.pathname === "/admin" || location.pathname === "/adminpage";
-
-	return (
-		<>
-			{!hideHeaderFooter && <Navbar />}
-			<main>{children}</main>
-
-			{!hideHeaderFooter && <Footer />}
-		</>
-	);
-};
+// Wraps every page with the Navbar and Footer
+const Layout = ({ children }) => (
+	<>
+		<Navbar />
+		<main>{children}</main>
+		<Footer />
+	</>
+);
 
 function App() {
 	return (
 		<Router basename="/">
 			<CartProvider>
-				<AuthProvider>
 					<Suspense fallback={<LoadingSpinner />}>
 						<ScrollToTop>
 							<Routes>
-								{/* Admin Login and Protected Admin Page */}
-								<Route path="/admin" element={<AdminLoginPage />} />
-								<Route
-									path="/adminpage"
-									element={<ProtectedRoute element={AdminPage} />}
-								/>
-								{/* Other Routes */}
 								<Route
 									path="/*"
 									element={
@@ -101,7 +82,6 @@ function App() {
 							</Routes>
 						</ScrollToTop>
 					</Suspense>
-				</AuthProvider>
 			</CartProvider>
 		</Router>
 	);
