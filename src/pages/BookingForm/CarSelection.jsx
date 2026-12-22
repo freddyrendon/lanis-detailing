@@ -27,7 +27,6 @@ const CarSelection = ({ onChange }) => {
 				const data = await response.json();
 				setMakes(data.Results);
 				setLoading(false);
-				// console.log("make",data.Results);
 			} catch (error) {
 				setError(error);
 				setLoading(false);

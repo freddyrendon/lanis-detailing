@@ -112,8 +112,7 @@ const BookingDetailsForm = () => {
 				import.meta.env.VITE_USER_ID
 			)
 			.then(
-				(result) => {
-					console.log("Email successfully sent!", result.text);
+				() => {
 					navigate("/booking-confirmation", {
 						state: { bookingDetails: formData },
 					});
@@ -130,10 +129,8 @@ const BookingDetailsForm = () => {
 		// 	setModalVisible(true);
 		// 	return;
 		// }
-		console.log("Form Data:", formData);
 		sendEmail(e);
 	};
-	console.log(formData.city);
 
 	return (
 		// <RedirectToHome>
