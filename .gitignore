@@ -26,3 +26,5 @@ dist-ssr
 
 
 .env
+# Windows download metadata
+*:Zone.Identifier
