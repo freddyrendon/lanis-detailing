@@ -8,6 +8,14 @@ Website for **Lani's Auto Detailing**, a mobile car detailing business serving B
 
 ![Lani's Auto Detailing homepage](public/images/og-image.jpg)
 
+## The story
+
+Lani's started with a passion my younger brother and I share: detailing cars. For us it was never just a car wash. It's the meticulous work of bringing a vehicle back to showroom condition: deep-cleaning every seat and crevice, restoring the shine on the paint, and getting every detail right before handing the keys back. Seeing someone's face when they see their car looking brand new again is what keeps us doing it.
+
+Booking used to happen through calls and Instagram DMs, so I built this website: a place where customers can see exactly what we offer, choose a package, and book a time that works for them in a few clicks, while we bring the detail to their doorstep anywhere in Brooklyn and Queens.
+
+This project is where my two passions meet. The care we put into every car is the same care I put into this code: getting the details right, keeping it fast, and making it easy to use.
+
 ## Features
 
 - **Service catalog:** detailing packages, individual services and add-ons, with a cart that keeps a running subtotal
@@ -72,4 +80,4 @@ src/
 
 ## Team
 
-Built by [Freddy Rendon](https://github.com/freddyrendon) and [Tara Oliver](https://github.com/Tara-Oliver).
+Built by [Freddy Rendon](https://github.com/freddyrendon) and [Tara Oliver](https://github.com/Tara-Oliver), for the business my brother and I run together.
